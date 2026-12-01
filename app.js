@@ -1118,16 +1118,20 @@ function loadListeningQuestion() {
   listeningOptionsEl.replaceChildren();
   setFeedback(listeningFeedbackEl, "");
 
-  const isVietnameseAnswer = !isExampleMode && listeningAnswerModeEl.value === "vietnamese";
+  const isVietnameseAnswer = listeningAnswerModeEl.value === "vietnamese";
   listeningPromptEl.textContent = isExampleMode
-    ? `Nghe ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} tiếng Trung rồi gõ lại bằng chữ Hán`
+    ? isVietnameseAnswer
+      ? `Nghe ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} tiếng Trung rồi nhập nghĩa tiếng Việt`
+      : `Nghe ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} tiếng Trung rồi gõ lại bằng chữ Hán`
     : isVietnameseAnswer
       ? "Nghe từ tiếng Trung rồi nhập nghĩa tiếng Việt"
       : "Nghe từ tiếng Trung rồi gõ chữ Hán";
   listeningOptionsEl.classList.add("hidden");
-  listeningAnswerModeContainerEl.classList.toggle("hidden", isExampleMode);
+  listeningAnswerModeContainerEl.classList.remove("hidden");
   listeningInputLabelEl.textContent = isVietnameseAnswer
-    ? "Nhập nghĩa tiếng Việt của từ vừa nghe"
+    ? isExampleMode
+      ? `Nhập nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} vừa nghe`
+      : "Nhập nghĩa tiếng Việt của từ vừa nghe"
     : isExampleMode
       ? `Gõ chữ Hán của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} vừa nghe`
       : "Gõ chữ Hán vừa nghe";
@@ -1135,7 +1139,9 @@ function loadListeningQuestion() {
   listeningInputEl.classList.remove("hidden");
   btnCheckListening.classList.remove("hidden");
   listeningInputEl.placeholder = isVietnameseAnswer
-    ? "Nhập nghĩa tiếng Việt..."
+    ? isExampleMode
+      ? `Nhập nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"}...`
+      : "Nhập nghĩa tiếng Việt..."
     : isExampleMode
       ? `Nhập ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} bằng chữ Hán...`
       : "Nhập chữ Hán...";
@@ -1166,7 +1172,7 @@ btnCheckListening.addEventListener("click", () => {
   if (!currentQuestion) return;
 
   const isExampleMode = listeningContentModeEl.value === "example";
-  const isVietnameseAnswer = !isExampleMode && listeningAnswerModeEl.value === "vietnamese";
+  const isVietnameseAnswer = listeningAnswerModeEl.value === "vietnamese";
   const expectedAnswer = isVietnameseAnswer
     ? currentQuestion.meaning
     : isExampleMode
@@ -1654,24 +1660,30 @@ function renderTypingQuestion() {
 
   const isExampleMode = typingContentModeEl.value === "example";
   const vietnameseText = currentQuestion.meaning;
-  const isVietnameseAnswer = !isExampleMode && typingAnswerModeEl.value === "vietnamese";
+  const isVietnameseAnswer = typingAnswerModeEl.value === "vietnamese";
   const chineseText = getTypingChineseText(currentQuestion);
 
-  typingAnswerModeContainerEl.classList.toggle("hidden", isExampleMode);
+  typingAnswerModeContainerEl.classList.remove("hidden");
   typingPromptEl.textContent = isExampleMode
-    ? `Nhìn nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} rồi gõ câu đó bằng chữ Hán`
+    ? isVietnameseAnswer
+      ? `Nhìn câu tiếng Trung rồi nhập nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"}`
+      : `Nhìn nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} rồi gõ câu đó bằng chữ Hán`
     : isVietnameseAnswer
       ? "Nhìn từ tiếng Trung rồi nhập nghĩa tiếng Việt"
       : "Nhìn nghĩa tiếng Việt rồi gõ từ bằng chữ Hán";
   typingInputLabelEl.textContent = isExampleMode
-    ? `Gõ chữ Hán của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"}`
+    ? isVietnameseAnswer
+      ? `Nhập nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"}`
+      : `Gõ chữ Hán của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"}`
     : isVietnameseAnswer
       ? "Nhập nghĩa tiếng Việt của từ"
       : "Gõ từ bằng chữ Hán";
   typingWordEl.textContent = isVietnameseAnswer ? chineseText : vietnameseText;
   typingPhoneticEl.textContent = "";
   typingInputEl.placeholder = isExampleMode
-    ? `Nhập ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} bằng chữ Hán...`
+    ? isVietnameseAnswer
+      ? `Nhập nghĩa tiếng Việt của ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"}...`
+      : `Nhập ${currentQuestion.type === "question" ? "câu hỏi" : "câu trả lời"} bằng chữ Hán...`
     : isVietnameseAnswer
       ? "Nhập nghĩa tiếng Việt..."
       : "Nhập từ bằng chữ Hán...";
@@ -1715,7 +1727,7 @@ btnCheckTyping.addEventListener("click", () => {
   const isExampleMode = typingContentModeEl.value === "example";
   const chineseText = getTypingChineseText(currentQuestion);
   const phoneticText = currentQuestion.pinyin;
-  const isVietnameseAnswer = !isExampleMode && typingAnswerModeEl.value === "vietnamese";
+  const isVietnameseAnswer = typingAnswerModeEl.value === "vietnamese";
   const expectedAnswer = isVietnameseAnswer ? currentQuestion.meaning : chineseText;
   const correctValues = isVietnameseAnswer
     ? [expectedAnswer, ...expectedAnswer.split(/[,，;；/]/)].map(normalizeAnswer).filter(Boolean)

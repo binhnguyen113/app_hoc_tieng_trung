@@ -1944,5 +1944,166 @@
                 "answerMeaning": "Nghe nói tháng sau công ty sắp phát thưởng cuối năm rồi, mọi người đều rất vui."
             }
         ]
+    },
+    {
+        "topic": "Lesson 11",
+        "words": [
+            {
+                "word": "头",
+                "type": "noun",
+                "pinyin": "tóu",
+                "meaning": "đầu",
+                "example": "你坐着看电脑很长时间了，头疼吗？",
+                "examplePinyin": "Nǐ zuòzhe kàn diànnǎo hěn cháng shíjiān le, tóu téng ma?",
+                "exampleMeaning": "Bạn ngồi xem máy tính rất lâu rồi, đầu có đau không?",
+                "answerChinese": "有点儿疼，我休息一下。",
+                "answerPinyin": "Yǒudiǎnr téng, wǒ xiūxi yíxià.",
+                "answerMeaning": "Hơi đau một chút, tôi nghỉ ngơi một lát đây."
+            },
+            {
+                "word": "疼",
+                "type": "adjective",
+                "pinyin": "téng",
+                "meaning": "đau, nhức",
+                "example": "王经理，你的头现在还疼吗？",
+                "examplePinyin": "Wáng jīnglǐ, nǐ de tóu xiànzài hái téng ma?",
+                "exampleMeaning": "Giám đốc Vương, đầu của anh bây giờ còn đau không?",
+                "answerChinese": "好多了，不疼了，我们开始工作吧。",
+                "answerPinyin": "Hǎo duō le, bù téng le, wǒmen kāishǐ gōngzuò ba.",
+                "answerMeaning": "Đỡ nhiều rồi, không đau nữa, chúng ta bắt đầu làm việc thôi."
+            },
+            {
+                "word": "经常",
+                "type": "adverb",
+                "pinyin": "jīngcháng",
+                "meaning": "thường xuyên",
+                "example": "你在公司经常喝咖啡吗？",
+                "examplePinyin": "Nǐ zài gōngsī jīngcháng hē kāfēi ma?",
+                "exampleMeaning": "Ở công ty bạn có thường xuyên uống cà phê không?",
+                "answerChinese": "我不经常喝咖啡，我最喜欢喝茶。",
+                "answerPinyin": "Wǒ bù jīngcháng hē kāfēi, wǒ zuì xǐhuan hē chá.",
+                "answerMeaning": "Tôi không thường xuyên uống cà phê, tôi thích uống trà nhất."
+            },
+            {
+                "word": "动",
+                "type": "verb",
+                "pinyin": "dòng",
+                "meaning": "động đậy, cử động, vận động",
+                "example": "你坐着看电脑两个小时了，怎么不动一动？",
+                "examplePinyin": "Nǐ zuòzhe kàn diànnǎo liǎng gè xiǎoshí le, zěnme bù dòng yi dòng?",
+                "exampleMeaning": "Bạn ngồi xem máy tính hai tiếng rồi, sao không vận động một chút?",
+                "answerChinese": "今天工作最忙，我没时间动。",
+                "answerPinyin": "Jīntiān gōngzuò zuì máng, wǒ méi shíjiān dòng.",
+                "answerMeaning": "Hôm nay công việc bận nhất, tôi không có thời gian cử động luôn."
+            },
+            {
+                "word": "着",
+                "type": "particle",
+                "pinyin": "zhe",
+                "meaning": "đang (biểu thị trạng thái tiếp diễn)",
+                "example": "桌子上放着我的手机没有？",
+                "examplePinyin": "Zhuōzi shàng fàngzhe wǒ de shǒujī méiyǒu?",
+                "exampleMeaning": "Trên bàn có đang để điện thoại của tôi không?",
+                "answerChinese": "没有，桌子上没放着你的手机，放着一杯咖啡。",
+                "answerPinyin": "Méiyǒu, zhuōzi shàng méi fàngzhe nǐ de shǒujī, fàngzhe yì bēi kāfēi.",
+                "answerMeaning": "Không có, trên bàn không để điện thoại của bạn, mà đang để một cốc cà phê."
+            },
+            {
+                "word": "路上",
+                "type": "noun",
+                "pinyin": "lùshang",
+                "meaning": "trên đường",
+                "example": "你今天上班的路上车多不多？",
+                "examplePinyin": "Nǐ jīntiān shàngbān de lùshang chē duō bu duō?",
+                "exampleMeaning": "Hôm nay trên đường đi làm xe có đông không?",
+                "answerChinese": "路上车很多，所以我来晚了。",
+                "answerPinyin": "Lùshang chē hěn duō, suǒyǐ wǒ lái wǎn le.",
+                "answerMeaning": "Trên đường rất nhiều xe, cho nên tôi đến muộn rồi."
+            },
+            {
+                "word": "慢",
+                "type": "adjective",
+                "pinyin": "màn",
+                "meaning": "chậm",
+                "example": "今天上班的路上怎么这么慢？",
+                "examplePinyin": "Jīntiān shàngbān de lùshang zěnme zhème màn?",
+                "exampleMeaning": "Hôm nay trên đường đi làm sao lại chậm thế?",
+                "answerChinese": "因为下雨了，路上的车都开得很慢。",
+                "answerPinyin": "Yīnwèi xiàyǔ le, lùshang de chē dōu kāi de hěn màn.",
+                "answerMeaning": "Vì trời mưa rồi, xe trên đường đều đi rất chậm."
+            },
+            {
+                "word": "进",
+                "type": "verb",
+                "pinyin": "jìn",
+                "meaning": "vào, bước vào",
+                "example": "办公室的门开着，我可以进去吗？",
+                "examplePinyin": "Bàngōngshì de mén kāizhe, wǒ kěyǐ jìnqù ma?",
+                "exampleMeaning": "Cửa văn phòng đang mở, tôi có thể vào không?",
+                "answerChinese": "请进，请在这儿坐着等一下。",
+                "answerPinyin": "Qǐng jìn, qǐng zài zhèr zuòzhe děng yíxià.",
+                "answerMeaning": "Mời vào, mời ngồi đây đợi một lát."
+            },
+            {
+                "word": "药",
+                "type": "noun",
+                "pinyin": "yào",
+                "meaning": "thuốc",
+                "example": "你头疼，吃药了吗？",
+                "examplePinyin": "Nǐ tóu téng, chī yào le ma?",
+                "exampleMeaning": "Bạn đau đầu, đã uống thuốc chưa?",
+                "answerChinese": "吃了，我每天上班都带着药。",
+                "answerPinyin": "Chī le, wǒ měitiān shàngbān dōu dàizhe yào.",
+                "answerMeaning": "Uống rồi, ngày nào đi làm tôi cũng mang theo thuốc."
+            },
+            {
+                "word": "身体",
+                "type": "noun",
+                "pinyin": "shēntǐ",
+                "meaning": "cơ thể, sức khỏe",
+                "example": "你这个月工作很忙，身体怎么样？",
+                "examplePinyin": "Nǐ zhège yuè gōngzuò hěn máng, shēntǐ zěnmeyàng?",
+                "exampleMeaning": "Tháng này bạn làm việc rất bận, sức khỏe thế nào?",
+                "answerChinese": "我的身体很好，因为我经常运动。",
+                "answerPinyin": "Wǒ de shēntǐ hěn hǎo, yīnwèi wǒ jīngcháng yùndòng.",
+                "answerMeaning": "Sức khỏe của tôi rất tốt, vì tôi thường xuyên vận động."
+            },
+            {
+                "word": "时",
+                "type": "noun",
+                "pinyin": "shí",
+                "meaning": "khi, lúc",
+                "example": "你工作时喜欢听音乐吗？",
+                "examplePinyin": "Nǐ gōngzuò shí xǐhuan tīng yīnyuè ma?",
+                "exampleMeaning": "Khi làm việc bạn có thích nghe nhạc không?",
+                "answerChinese": "我工作时不听音乐，休息时最喜欢听。",
+                "answerPinyin": "Wǒ gōngzuò shí bù tīng yīnyuè, xiūxi shí zuì xǐhuan tīng.",
+                "answerMeaning": "Khi làm việc tôi không nghe nhạc, lúc nghỉ ngơi tôi thích nghe nhất."
+            },
+            {
+                "word": "最",
+                "type": "adverb",
+                "pinyin": "zuì",
+                "meaning": "nhất",
+                "example": "你们公司星期几工作最忙？",
+                "examplePinyin": "Nǐmen gōngsī xīngqījǐ gōngzuò zuì máng?",
+                "exampleMeaning": "Công ty các bạn thứ mấy làm việc bận nhất?",
+                "answerChinese": "星期一工作最忙，大家都很累。",
+                "answerPinyin": "Xīngqīyī gōngzuò zuì máng, dàjiā dōu hěn lèi.",
+                "answerMeaning": "Thứ Hai công việc bận nhất, mọi người đều rất mệt."
+            },
+            {
+                "word": "药店",
+                "type": "noun",
+                "pinyin": "yàodiàn",
+                "meaning": "hiệu thuốc, nhà thuốc",
+                "example": "公司旁边有药店吗？现在开着吗？",
+                "examplePinyin": "Gōngsī pángbiān yǒu yàodiàn ma? Xiànzài kāizhe ma?",
+                "exampleMeaning": "Bên cạnh công ty có hiệu thuốc không? Bây giờ có đang mở cửa không?",
+                "answerChinese": "有，旁边那个药店离公司最近，现在还开着。",
+                "answerPinyin": "Yǒu, pángbiān nàge yàodiàn lí gōngsī zuì jìn, xiànzài hái kāizhe.",
+                "answerMeaning": "Có, hiệu thuốc bên cạnh đó gần công ty nhất, bây giờ vẫn đang mở cửa."
+            }
+        ]
     }
 ]
