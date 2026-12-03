@@ -1997,5 +1997,142 @@
                 "answerMeaning": "Có, hiệu thuốc bên cạnh đó gần công ty nhất, bây giờ vẫn đang mở cửa."
             }
         ]
+    },
+    {
+        "topic": "Lesson 12",
+        "words": [
+            {
+                "word": "事情",
+                "type": "noun",
+                "pinyin": "shìqing",
+                "meaning": "sự việc, công việc, chuyện",
+                "example": "小王，你今天的事情比昨天还多吗？",
+                "examplePinyin": "Xiǎo Wáng, nǐ jīntiān de shìqing bǐ zuótiān hái duō ma?",
+                "exampleMeaning": "Tiểu Vương, công việc hôm nay của bạn còn nhiều hơn hôm qua à?",
+                "answerChinese": "是啊，今天的事情比昨天多得多，我下午还要忙一会儿。",
+                "answerPinyin": "Shì a, jīntiān de shìqing bǐ zuótiān duō de duō, wǒ xiàwǔ hái yào máng yíhuìr.",
+                "answerMeaning": "Đúng vậy, công việc hôm nay nhiều hơn hôm qua rất nhiều, buổi chiều tôi còn phải bận thêm một lát nữa."
+            },
+            {
+                "word": "晴",
+                "type": "adjective",
+                "pinyin": "qíng",
+                "meaning": "nắng, quang đãng (thời tiết)",
+                "example": "今天天气晴了，去见客户是不是比昨天下雨舒服多了？",
+                "examplePinyin": "Jīntiān tiānqì qíng le, qù jiàn kèhù shì bu shì bǐ zuótiān xiàyǔ shūfu duō le?",
+                "exampleMeaning": "Hôm nay trời nắng rồi, đi gặp khách hàng có phải dễ chịu hơn trời mưa hôm qua nhiều không?",
+                "answerChinese": "是啊，天晴以后路上车开得比昨天快多了。",
+                "answerPinyin": "Shì a, tiān qíng yǐhòu lùshang chē kāi de bǐ zuótiān kuài duō le.",
+                "answerMeaning": "Đúng vậy, sau khi trời nắng xe trên đường chạy nhanh hơn hôm qua nhiều."
+            },
+            {
+                "word": "正",
+                "type": "adverb",
+                "pinyin": "zhèng",
+                "meaning": "đang (biểu thị hành động đang diễn ra)",
+                "example": "王经理，小李正做什么呢？他写字写得比以前快吗？",
+                "examplePinyin": "Wáng jīnglǐ, Xiǎo Lǐ zhèng zuò shénme ne? Tā xiězì xiě de bǐ yǐqián kuài ma?",
+                "exampleMeaning": "Giám đốc Vương, Tiểu Lý đang làm gì thế? Cậu ấy viết chữ có nhanh hơn trước đây không?",
+                "answerChinese": "他正准备开会的东西呢，现在做事做得比以前好多了。",
+                "answerPinyin": "Tā zhèng zhǔnbèi kāihuì de dōngxi ne, xiànzài zuòshì zuò de bǐ yǐqián hǎo duō le.",
+                "answerMeaning": "Cậu ấy đang chuẩn bị đồ cho cuộc họp đấy, bây giờ làm việc tốt hơn trước đây nhiều rồi."
+            },
+            {
+                "word": "外面",
+                "type": "noun",
+                "pinyin": "wàimiàn",
+                "meaning": "bên ngoài, phía ngoài",
+                "example": "办公室外面是不是正在下雨？今天比昨天下得大吗？",
+                "examplePinyin": "Bàngōngshì wàimiàn shì bu shì zhèngzài xiàyǔ? Jīntiān bǐ zuótiān xià de dà ma?",
+                "exampleMeaning": "Bên ngoài văn phòng có phải đang mưa không? Hôm nay mưa có to hơn hôm qua không?",
+                "answerChinese": "是啊，外面雨下得比昨天大得多，大家下班慢点儿走。",
+                "answerPinyin": "Shì a, wàimiàn yǔ xià de bǐ zuótiān dà de duō, dàjiā xiàbān màn diǎnr zǒu.",
+                "answerMeaning": "Đúng vậy, bên ngoài mưa to hơn hôm qua rất nhiều, mọi người tan làm đi chậm một chút nhé."
+            },
+            {
+                "word": "阴",
+                "type": "adjective",
+                "pinyin": "yīn",
+                "meaning": "râm, âm u, nhiều mây (thời tiết)",
+                "example": "今天天阴了，办公室外面比昨天冷多了吧？",
+                "examplePinyin": "Jīntiān tiān yīn le, bàngōngshì wàimiàn bǐ zuótiān lěng duō le ba?",
+                "exampleMeaning": "Hôm nay trời âm u rồi, bên ngoài văn phòng lạnh hơn hôm qua nhiều nhỉ?",
+                "answerChinese": "对，今天比昨天冷得多，你在办公室里多穿点儿衣服。",
+                "answerPinyin": "Duì, jīntiān bǐ zuótiān lěng de duō, nǐ zài bàngōngshì lǐ duō chuān diǎnr yīfu.",
+                "answerMeaning": "Đúng vậy, hôm nay lạnh hơn hôm qua rất nhiều, bạn ở trong văn phòng mặc thêm chút áo vào."
+            },
+            {
+                "word": "从小",
+                "type": "adverb",
+                "pinyin": "cóngxiǎo",
+                "meaning": "từ nhỏ, từ bé",
+                "example": "张经理说汉语说得真好，他是不是从小就学汉语？",
+                "examplePinyin": "Zhāng jīnglǐ shuō Hànyǔ shuō de zhēn hǎo, tā shì bu shì cóngxiǎo jiù xué Hànyǔ?",
+                "exampleMeaning": "Giám đốc Trương nói tiếng Trung hay thật đấy, có phải anh ấy học tiếng Trung từ nhỏ không?",
+                "answerChinese": "是的，他从小在北京住，所以说汉语说得比我们好得多。",
+                "answerPinyin": "Shì de, tā cóngxiǎo zài Běijīng zhù, suǒyǐ shuō Hànyǔ shuō de bǐ wǒmen hǎo de duō.",
+                "answerMeaning": "Đúng vậy, anh ấy sống ở Bắc Kinh từ nhỏ, cho nên nói tiếng Trung giỏi hơn chúng ta rất nhiều."
+            },
+            {
+                "word": "地铁",
+                "type": "noun",
+                "pinyin": "dìtiě",
+                "meaning": "tàu điện ngầm",
+                "example": "你每天坐地铁上班，坐地铁比坐公共汽车快吗？",
+                "examplePinyin": "Nǐ měitiān zuò dìtiě shàngbān, zuò dìtiě bǐ zuò gōnggòng qìchē kuài ma?",
+                "exampleMeaning": "Mỗi ngày bạn đi tàu điện ngầm đi làm, đi tàu điện ngầm có nhanh hơn đi xe buýt không?",
+                "answerChinese": "快多了，早上去公司坐地铁比坐公共汽车快得多。",
+                "answerPinyin": "Kuài duō le, zǎoshang qù gōngsī zuò dìtiě bǐ zuò gōnggòng qìchē kuài de duō.",
+                "answerMeaning": "Nhanh hơn nhiều, buổi sáng đến công ty đi tàu điện ngầm nhanh hơn đi xe buýt rất nhiều."
+            },
+            {
+                "word": "楼",
+                "type": "noun",
+                "pinyin": "lóu",
+                "meaning": "tòa nhà, lầu, tầng",
+                "example": "公司这个新楼怎么样？比以前的楼高吗？",
+                "examplePinyin": "Gōngsī zhège xīn lóu zěnmeyàng? Bǐ yǐqián de lóu gāo ma?",
+                "exampleMeaning": "Tòa nhà mới này của công ty thế nào? Có cao hơn tòa nhà trước đây không?",
+                "answerChinese": "比以前的楼高多了，办公室也比以前大得多。",
+                "answerPinyin": "Bǐ yǐqián de lóu gāo duō le, bàngōngshì yě bǐ yǐqián dà de duō.",
+                "answerMeaning": "Cao hơn tòa nhà trước đây nhiều, văn phòng cũng rộng hơn trước đây rất nhiều."
+            },
+            {
+                "word": "站",
+                "type": "noun",
+                "pinyin": "zhàn",
+                "meaning": "trạm, ga, bến",
+                "example": "公司楼下面的地铁站离这儿近不近？",
+                "examplePinyin": "Gōngsī lóu xiàmiàn de dìtiězhàn lí zhèr jìn bu jìn?",
+                "exampleMeaning": "Trạm tàu điện ngầm dưới tòa nhà công ty cách đây có gần không?",
+                "answerChinese": "特别近，走过去比以前去公共汽车站近多了。",
+                "answerPinyin": "Tèbié jìn, zǒu guòqù bǐ yǐqián qù gōnggòng qìchēzhàn jìn duō le.",
+                "answerMeaning": "Cực kỳ gần, đi bộ qua đó gần hơn đi ra trạm xe buýt trước đây nhiều."
+            },
+            {
+                "word": "小时候",
+                "type": "noun",
+                "pinyin": "xiǎoshíhou",
+                "meaning": "hồi nhỏ, lúc nhỏ",
+                "example": "李姐，你小时候是不是很喜欢运动？现在跑步跑得这么快！",
+                "examplePinyin": "Lǐ jiě, nǐ xiǎoshíhou shì bu shì hěn xǐhuan yùndòng? Xiànzài pǎobù pǎo de zhème kuài!",
+                "exampleMeaning": "Chị Lý, hồi nhỏ chị có phải rất thích thể thao không? Bây giờ chạy bộ nhanh thế!",
+                "answerChinese": "对，我小时候天天跑步，现在跑得比很多男同事还快。",
+                "answerPinyin": "Duì, wǒ xiǎoshíhou tiāntiān pǎobù, xiànzài pǎo de bǐ hěn duō nán tóngshì hái kuài.",
+                "answerMeaning": "Đúng vậy, hồi nhỏ ngày nào tôi cũng chạy bộ, bây giờ chạy còn nhanh hơn nhiều đồng nghiệp nam."
+            },
+            {
+                "word": "好",
+                "type": "adjective",
+                "pinyin": "hǎo",
+                "meaning": "tốt, hay, giỏi",
+                "example": "新来的小张工作做得怎么样？他比小王做得好吗？",
+                "examplePinyin": "Xīn lái de Xiǎo Zhāng gōngzuò zuò de zěnmeyàng? Tā bǐ Xiǎo Wáng zuò de hǎo ma?",
+                "exampleMeaning": "Tiểu Trương mới đến làm việc thế nào? Cậu ấy làm có tốt hơn Tiểu Vương không?",
+                "answerChinese": "他学东西学得比小王快，现在工作做得比以前好多了。",
+                "answerPinyin": "Tā xué dōngxi xué de bǐ Xiǎo Wáng kuài, xiànzài gōngzuò zuò de bǐ yǐqián hǎo duō le.",
+                "answerMeaning": "Cậu ấy học việc nhanh hơn Tiểu Vương, bây giờ làm việc tốt hơn trước đây nhiều rồi."
+            }
+        ]
     }
 ]
