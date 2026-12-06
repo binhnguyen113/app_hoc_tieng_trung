@@ -2134,5 +2134,166 @@
                 "answerMeaning": "Cậu ấy học việc nhanh hơn Tiểu Vương, bây giờ làm việc tốt hơn trước đây nhiều rồi."
             }
         ]
+    },
+    {
+        "topic": "Lesson 13",
+        "words": [
+            {
+                "word": "新年",
+                "type": "noun",
+                "pinyin": "xīnnián",
+                "meaning": "năm mới, Tết",
+                "example": "新年快要到了，我们送给王经理什么礼物好呢？",
+                "examplePinyin": "Xīnnián kuàiyào dào le, wǒmen sòng gěi Wáng jīnglǐ shénme lǐwù hǎo ne?",
+                "exampleMeaning": "Năm mới sắp đến rồi, chúng ta tặng cho giám đốc Vương món quà gì thì hay nhỉ?",
+                "answerChinese": "王经理喜欢喝茶，我们就送给他一些好茶吧。",
+                "answerPinyin": "Wáng jīnglǐ xǐhuan hē chá, wǒmen jiù sòng gěi tā yìxiē hǎo chá ba.",
+                "answerMeaning": "Giám đốc Vương thích uống trà, chúng ta liền tặng cho anh ấy một ít trà ngon đi."
+            },
+            {
+                "word": "教",
+                "type": "verb",
+                "pinyin": "jiāo",
+                "meaning": "dạy, hướng dẫn",
+                "example": "新来的小张怎么用电脑，是李姐教他还是你教他？",
+                "examplePinyin": "Xīn lái de Xiǎo Zhāng zěnme yòng diànnǎo, shì Lǐ jiě jiāo tā háishi nǐ jiāo tā?",
+                "exampleMeaning": "Cách dùng máy tính của Tiểu Trương mới tới, là chị Lý dạy cậu ấy hay bạn dạy cậu ấy?",
+                "answerChinese": "我教他吧，我比李姐早来公司两年，知道的事情多一点儿。",
+                "answerPinyin": "Wǒ jiāo tā ba, wǒ bǐ Lǐ jiě zǎo lái gōngsī liǎng nián, zhīdào de shìqing duō yìdiǎnr.",
+                "answerMeaning": "Để tôi dạy cậu ấy cho, tôi đến công ty sớm hơn chị Lý hai năm, những việc biết nhiều hơn một chút."
+            },
+            {
+                "word": "花",
+                "type": "noun",
+                "pinyin": "huā",
+                "meaning": "hoa, bông hoa",
+                "example": "今天是李姐的生日，桌上这些花是谁送给她的？",
+                "examplePinyin": "Jīntiān shì Lǐ jiě de shēngrì, zhuō shàng zhèxiē huā shì shéi sòng gěi tā de?",
+                "exampleMeaning": "Hôm nay là sinh nhật chị Lý, mấy bó hoa trên bàn này là ai tặng cho chị ấy thế?",
+                "answerChinese": "是我们大家一起买来送给她的，红花比白花好看一些。",
+                "answerPinyin": "Shì wǒmen dàjiā yìqǐ mǎi lái sòng gěi tā de, hóng huā bǐ bái huā hǎokàn yìxiē.",
+                "answerMeaning": "Là mọi người chúng ta cùng mua tới tặng cho chị ấy đấy, hoa đỏ đẹp hơn hoa trắng một chút."
+            },
+            {
+                "word": "希望",
+                "type": "verb",
+                "pinyin": "xīwàng",
+                "meaning": "hy vọng, mong muốn",
+                "example": "新的工作开始了，王经理对大家有什么希望？",
+                "examplePinyin": "Xīn de gōngzuò kāishǐ le, Wáng jīnglǐ duì dàjiā yǒu shénme xīwàng?",
+                "exampleMeaning": "Công việc mới bắt đầu rồi, giám đốc Vương có mong muốn gì đối với mọi người?",
+                "answerChinese": "经理希望大家这个月比上个月做得更好一点儿。",
+                "answerPinyin": "Jīnglǐ xīwàng dàjiā zhège yuè bǐ shàng gè yuè zuò de gèng hǎo yìdiǎnr.",
+                "answerMeaning": "Giám đốc hy vọng mọi người tháng này làm tốt hơn tháng trước một chút."
+            },
+            {
+                "word": "上面",
+                "type": "noun",
+                "pinyin": "shàngmiàn",
+                "meaning": "bên trên, phía trên",
+                "example": "桌子上放着两本书，上面那本是谁的？",
+                "examplePinyin": "Zhuōzi shàng fàngzhe liǎng běn shū, shàngmiàn nà běn shì shéi de?",
+                "exampleMeaning": "Trên bàn đang đặt hai cuốn sách, cuốn bên trên là của ai thế?",
+                "answerChinese": "是张经理的，你帮我拿给他吧，上面那本比下面那本新一点儿。",
+                "answerPinyin": "Shì Zhāng jīnglǐ de, nǐ bāng wǒ ná gěi tā ba, shàngmiàn nà běn bǐ xiàmiàn nà běn xīn yìdiǎnr.",
+                "answerMeaning": "Là của giám đốc Trương đấy, bạn giúp tôi cầm đưa cho anh ấy đi, cuốn bên trên mới hơn cuốn bên dưới một chút."
+            },
+            {
+                "word": "洗手间",
+                "type": "noun",
+                "pinyin": "xǐshǒujiān",
+                "meaning": "nhà vệ sinh",
+                "example": "请问，公司的洗手间在左边还是右边？",
+                "examplePinyin": "Qǐngwèn, gōngsī de xǐshǒujiān zài zuǒbiān háishi yòubiān?",
+                "exampleMeaning": "Xin hỏi, nhà vệ sinh của công ty ở bên trái hay bên phải ạ?",
+                "answerChinese": "在右边，这层楼的洗手间比二楼的大一些。",
+                "answerPinyin": "Zài yòubiān, zhè céng lóu de xǐshǒujiān bǐ èr lóu de dà yìxiē.",
+                "answerMeaning": "Ở bên phải, nhà vệ sinh tầng này lớn hơn tầng hai một chút."
+            },
+            {
+                "word": "里面",
+                "type": "noun",
+                "pinyin": "lǐmiàn",
+                "meaning": "bên trong, phía trong",
+                "example": "办公室里面怎么这么冷？比外面冷多了！",
+                "examplePinyin": "Bàngōngshì lǐmiàn zěnme zhème lěng? Bǐ wàimiàn lěng duō le!",
+                "exampleMeaning": "Sao bên trong văn phòng lạnh thế? Lạnh hơn bên ngoài nhiều!",
+                "answerChinese": "对，里面比外面冷五度，我拿给你一件衣服吧。",
+                "answerPinyin": "Duì, lǐmiàn bǐ wàimiàn lěng wǔ dù, wǒ ná gěi nǐ yí jiàn yīfu ba.",
+                "answerMeaning": "Đúng vậy, bên trong lạnh hơn bên ngoài năm độ, tôi lấy đưa cho bạn một chiếc áo nhé."
+            },
+            {
+                "word": "笔",
+                "type": "noun",
+                "pinyin": "bǐ",
+                "meaning": "bút",
+                "example": "小李，你桌子上这支新笔是在哪儿买的？",
+                "examplePinyin": "Xiǎo Lǐ, nǐ zhuōzi shàng zhè zhī xīn bǐ shì zài nǎr mǎi de?",
+                "exampleMeaning": "Tiểu Lý, chiếc bút mới trên bàn bạn là mua ở đâu thế?",
+                "answerChinese": "不是买的，是王姐送给我的一支笔，比我以前那支好用一点儿。",
+                "answerPinyin": "Bú shì mǎi de, shì Wáng jiě sòng gěi wǒ de yì zhī bǐ, bǐ wǒ yǐqián nà zhī hǎoyòng yìdiǎnr.",
+                "answerMeaning": "Không phải mua đâu, là một chiếc bút chị Vương tặng cho tôi đấy, dùng thích hơn chiếc trước đây của tôi một chút."
+            },
+            {
+                "word": "可能",
+                "type": "adverb",
+                "pinyin": "kěnéng",
+                "meaning": "có thể, có lẽ",
+                "example": "今天下午下班后，小王可能跟我们一起去吃饭吗？",
+                "examplePinyin": "Jīntiān xiàwǔ xiàbān hòu, Xiǎo Wáng kěnéng gēn wǒmen yìqǐ qù chīfàn ma?",
+                "exampleMeaning": "Chiều nay sau khi tan làm, Tiểu Vương có thể cùng chúng ta đi ăn cơm không?",
+                "answerChinese": "他今天事情比较多，可能比我们晚半个小时下班。",
+                "answerPinyin": "Tā jīntiān shìqing bǐjiào duō, kěnéng bǐ wǒmen wǎn bàn gè xiǎoshí xiàbān.",
+                "answerMeaning": "Hôm nay việc của cậu ấy hơi nhiều, có lẽ tan làm muộn hơn chúng ta nửa tiếng."
+            },
+            {
+                "word": "上网",
+                "type": "verb",
+                "pinyin": "shàngwǎng",
+                "meaning": "lên mạng, truy cập internet",
+                "example": "你平时工作时经常上网找东西吗？",
+                "examplePinyin": "Nǐ píngshí gōngzuò shí jīngcháng shàngwǎng zhǎo dōngxi ma?",
+                "exampleMeaning": "Ngày thường lúc làm việc bạn có thường xuyên lên mạng tìm tài liệu không?",
+                "answerChinese": "经常，现在公司上网比以前快一些，找东西很方便。",
+                "answerPinyin": "Jīngcháng, xiànzài gōngsī shàngwǎng bǐ yǐqián kuài yìxiē, zhǎo dōngxi hěn fāngbiàn.",
+                "answerMeaning": "Thường xuyên chứ, bây giờ lên mạng ở công ty nhanh hơn trước đây một chút, tìm đồ rất tiện."
+            },
+            {
+                "word": "那样",
+                "type": "pronoun",
+                "pinyin": "nàyàng",
+                "meaning": "như thế, như vậy",
+                "example": "这样做工作太慢了，我们那样做是不是好一点儿？",
+                "examplePinyin": "Zhèyàng zuò gōngzuò tài màn le, wǒmen nàyàng zuò shì bu shì hǎo yìdiǎnr?",
+                "exampleMeaning": "Làm việc thế này chậm quá, chúng ta làm như thế kia có phải tốt hơn một chút không?",
+                "answerChinese": "对，那样做比这样快半个小时，我把电脑拿给你看看。",
+                "answerPinyin": "Duì, nàyàng zuò bǐ zhèyàng kuài bàn gè xiǎoshí, wǒ bǎ diànnǎo ná gěi nǐ kànkan.",
+                "answerMeaning": "Đúng vậy, làm như thế kia nhanh hơn thế này nửa tiếng, tôi mang máy tính qua cho bạn xem thử."
+            },
+            {
+                "word": "告诉",
+                "type": "verb",
+                "pinyin": "gàosu",
+                "meaning": "nói cho biết, bảo",
+                "example": "明天开会的时间改了，你告诉张经理了吗？",
+                "examplePinyin": "Míngtiān kāihuì de shíjiān gǎi le, nǐ gàosu Zhāng jīnglǐ le ma?",
+                "exampleMeaning": "Thời gian họp ngày mai đổi rồi, bạn đã báo cho giám đốc Trương chưa?",
+                "answerChinese": "告诉他了，明天比今天早一个小时开会。",
+                "answerPinyin": "Gàosu tā le, míngtiān bǐ jīntiān zǎo yí gè xiǎoshí kāihuì.",
+                "answerMeaning": "Báo cho anh ấy rồi, ngày mai họp sớm hơn hôm nay một tiếng."
+            },
+            {
+                "word": "班",
+                "type": "noun",
+                "pinyin": "bān",
+                "meaning": "lớp, ca làm việc",
+                "example": "公司的汉语班下星期就要开始了，你和李姐都在一个班吗？",
+                "examplePinyin": "Gōngsī de Hànyǔ bān xià xīngqī jiùyào kāishǐ le, nǐ hé Lǐ jiě dōu zài yí gè bān ma?",
+                "exampleMeaning": "Lớp tiếng Trung của công ty tuần sau sắp bắt đầu rồi, bạn và chị Lý đều học cùng một lớp à?",
+                "answerChinese": "不在一个班，我那个班的人比她那个班多三个。",
+                "answerPinyin": "Bú zài yí gè bān, wǒ nàge bān de rén bǐ tā nàge bān duō sān gè.",
+                "answerMeaning": "Không học cùng một lớp, người ở lớp của tôi nhiều hơn lớp của chị ấy ba người."
+            }
+        ]
     }
 ]
