@@ -2295,5 +2295,154 @@
                 "answerMeaning": "Không học cùng một lớp, người ở lớp của tôi nhiều hơn lớp của chị ấy ba người."
             }
         ]
+    },
+    {
+        "topic": "Lesson 14",
+        "words": [
+            {
+                "word": "站",
+                "type": "verb",
+                "pinyin": "zhàn",
+                "meaning": "đứng",
+                "example": "公司门口站着几位客人，你快走出去看看吧！",
+                "examplePinyin": "Gōngsī ménkǒu zhànzhe jǐ wèi kèrén, nǐ kuài zǒu chūqù kànkan ba!",
+                "exampleMeaning": "Cổng công ty đang có mấy vị khách đứng đó, bạn mau đi ra xem thử đi!",
+                "answerChinese": "好的，我这就走过去请他们进来。",
+                "answerPinyin": "Hǎo de, wǒ zhè jiù zǒu guòqù qǐng tāmen jìnlái.",
+                "answerMeaning": "Được, tôi đi qua đó mời họ vào ngay đây."
+            },
+            {
+                "word": "包",
+                "type": "noun",
+                "pinyin": "bāo",
+                "meaning": "túi, cặp xách",
+                "example": "会议室的椅子上放着一个黑色的包，是谁的？",
+                "examplePinyin": "Huìyìshì de yǐzi shàng fàngzhe yí gè hēisè de bāo, shì shéi de?",
+                "exampleMeaning": "Trên ghế phòng họp đang để một chiếc túi màu đen, là của ai thế?",
+                "answerChinese": "是王经理的，他刚才走出去忘拿了，我帮他送过去。",
+                "answerPinyin": "Shì Wáng jīnglǐ de, tā gāngcái zǒu chūqù wàng ná le, wǒ bāng tā sòng guòqù.",
+                "answerMeaning": "Là của giám đốc Vương đấy, vừa nãy anh ấy đi ra ngoài quên cầm theo, tôi mang qua giúp anh ấy."
+            },
+            {
+                "word": "过年",
+                "type": "verb",
+                "pinyin": "guònián",
+                "meaning": "đón Tết, ăn Tết",
+                "example": "快要过年了，公司里大家多高兴啊！你买回家的车票了吗？",
+                "examplePinyin": "Kuàiyào guònián le, gōngsī lǐ dàjiā duō gāoxìng a! Nǐ mǎi huíjiā de chēpiào le ma?",
+                "exampleMeaning": "Sắp đón Tết rồi, mọi người trong công ty vui biết bao! Bạn đã mua vé xe về nhà chưa?",
+                "answerChinese": "买好了，我过年的时候要带礼物回去看爷爷奶奶。",
+                "answerPinyin": "Mǎi hǎo le, wǒ guònián de shíhou yào dài lǐwù huíqù kàn yéye nǎinai.",
+                "answerMeaning": "Mua xong rồi, lúc đón Tết tôi sẽ mang quà về thăm ông bà nội."
+            },
+            {
+                "word": "没意思",
+                "type": "adjective",
+                "pinyin": "méi yìsi",
+                "meaning": "chán, nhạt nhẽo, không thú vị",
+                "example": "中午大家都出去吃饭了，你一个人在办公室多没意思啊！",
+                "examplePinyin": "Zhōngwǔ dàjiā dōu chūqù chīfàn le, nǐ yí gè rén zài bàngōngshì duō méi yìsi a!",
+                "exampleMeaning": "Buổi trưa mọi người đều ra ngoài ăn cơm cả rồi, một mình bạn ở văn phòng chán biết bao!",
+                "answerChinese": "我也想出去，等我写完这个就走下去跟你们一起吃。",
+                "answerPinyin": "Wǒ yě xiǎng chūqù, děng wǒ xiě wán zhège jiù zǒu xiàqù gēn nǐmen yìqǐ chī.",
+                "answerMeaning": "Tôi cũng muốn ra ngoài, đợi tôi viết xong cái này là đi xuống ăn cùng các bạn ngay."
+            },
+            {
+                "word": "位",
+                "type": "measure word",
+                "pinyin": "wèi",
+                "meaning": "vị (lượng từ chỉ người)",
+                "example": "王经理，前面坐着的那位先生是谁？",
+                "examplePinyin": "Wáng jīnglǐ, qiánmiàn zuòzhe de nà wèi xiānsheng shì shéi?",
+                "exampleMeaning": "Giám đốc Vương, vị tiên sinh đang ngồi ở phía trước kia là ai thế?",
+                "answerChinese": "他是新来的李经理，他刚从上海回来。",
+                "answerPinyin": "Tā shì xīn lái de Lǐ jīnglǐ, tā gāng cóng Shànghǎi huílái.",
+                "answerMeaning": "Anh ấy là giám đốc Lý mới tới, anh ấy vừa từ Thượng Hải trở về."
+            },
+            {
+                "word": "前面",
+                "type": "noun",
+                "pinyin": "qiánmiàn",
+                "meaning": "phía trước, đằng trước",
+                "example": "公司楼前面站着很多同事，大家在等什么呢？",
+                "examplePinyin": "Gōngsī lóu qiánmiàn zhànzhe hěn duō tóngshì, dàjiā zài děng shénme ne?",
+                "exampleMeaning": "Phía trước tòa nhà công ty đang có rất nhiều đồng nghiệp đứng đó, mọi người đang đợi gì thế?",
+                "answerChinese": "今天天气多好啊！大家准备一起走出去运动运动。",
+                "answerPinyin": "Jīntiān tiānqì duō hǎo a! Dàjiā zhǔnbèi yìqǐ zǒu chūqù yùndòng yùndòng.",
+                "answerMeaning": "Thời tiết hôm nay đẹp biết bao! Mọi người chuẩn bị cùng nhau đi ra ngoài vận động một chút."
+            },
+            {
+                "word": "房子",
+                "type": "noun",
+                "pinyin": "fángzi",
+                "meaning": "nhà, căn nhà",
+                "example": "听说你新找的房子离公司很近，那个房子怎么样？",
+                "examplePinyin": "Tīngshuō nǐ xīn zhǎo de fángzi lí gōngsī hěn jìn, nàge fángzi zěnmeyàng?",
+                "exampleMeaning": "Nghe nói căn nhà bạn mới tìm cách công ty rất gần, căn nhà đó thế nào?",
+                "answerChinese": "那个房子又大又漂亮，住在里面多舒服啊！",
+                "answerPinyin": "Nàge fángzi yòu dà yòu piàoliang, zhù zài lǐmiàn duō shūfu a!",
+                "answerMeaning": "Căn nhà đó vừa to vừa đẹp, sống ở bên trong thoải mái biết bao!"
+            },
+            {
+                "word": "小孩儿",
+                "type": "noun",
+                "pinyin": "xiǎoháir",
+                "meaning": "trẻ con, em bé, đứa trẻ",
+                "example": "办公室门口站着一个小男孩儿，是谁家的小孩儿？",
+                "examplePinyin": "Bàngōngshì ménkǒu zhànzhe yí gè xiǎo nánháir, shì shéi jiā de xiǎoháir?",
+                "exampleMeaning": "Cửa văn phòng đang có một cậu bé đứng đó, là con nhà ai thế?",
+                "answerChinese": "是李姐的小孩儿，他经常跑上来找妈妈玩。",
+                "answerPinyin": "Shì Lǐ jiě de xiǎoháir, tā jīngcháng pǎo shànglái zhǎo māma wán.",
+                "answerMeaning": "Là con của chị Lý đấy, cậu bé thường xuyên chạy lên đây tìm mẹ chơi."
+            },
+            {
+                "word": "女孩儿",
+                "type": "noun",
+                "pinyin": "nǚháir",
+                "meaning": "bé gái, cô gái",
+                "example": "前面那个穿着白色衣服的女孩儿是新来的同事吗？",
+                "examplePinyin": "Qiánmiàn nàge chuānzhe báisè yīfu de nǚháir shì xīn lái de tóngshì ma?",
+                "exampleMeaning": "Cô gái mặc áo màu trắng ở phía trước kia là đồng nghiệp mới tới à?",
+                "answerChinese": "是的，她刚从外面走进来，我走过去认识一下她。",
+                "answerPinyin": "Shì de, tā gāng cóng wàimiàn zǒu jìnlái, wǒ zǒu guòqù rènshi yíxià tā.",
+                "answerMeaning": "Đúng vậy, cô ấy vừa từ bên ngoài đi vào đây, tôi đi qua làm quen với cô ấy một chút."
+            },
+            {
+                "word": "姓",
+                "type": "verb",
+                "pinyin": "xìng",
+                "meaning": "họ (tên họ)",
+                "example": "前面走过来的那位经理姓什么？",
+                "examplePinyin": "Qiánmiàn zǒu guòlái de nà wèi jīnglǐ xìng shénme?",
+                "exampleMeaning": "Vị giám đốc đang đi qua phía trước kia họ gì thế?",
+                "answerChinese": "他姓张，你有什么事情可以直接走过去找他。",
+                "answerPinyin": "Tā xìng Zhāng, nǐ yǒu shénme shìqing kěyǐ zhíjiē zǒu guòqù zhǎo tā.",
+                "answerMeaning": "Anh ấy họ Trương, bạn có việc gì có thể trực tiếp đi qua tìm anh ấy."
+            },
+            {
+                "word": "眼睛",
+                "type": "noun",
+                "pinyin": "yǎnjing",
+                "meaning": "mắt, đôi mắt",
+                "example": "你坐着看电脑很长时间了，眼睛累不累？",
+                "examplePinyin": "Nǐ zuòzhe kàn diànnǎo hěn cháng shíjiān le, yǎnjing lèi bu lèi?",
+                "exampleMeaning": "Bạn ngồi xem máy tính rất lâu rồi, mắt có mỏi không?",
+                "answerChinese": "有点儿累，我站起来走出去看看外面，休息一会儿。",
+                "answerPinyin": "Yǒudiǎnr lèi, wǒ zhàn qǐlái zǒu chūqù kànkan wàimiàn, xiūxi yíhuìr.",
+                "answerMeaning": "Hơi mỏi một chút, tôi đứng dậy đi ra ngoài ngắm cảnh một chút, nghỉ ngơi một lát."
+            },
+            {
+                "word": "跳舞",
+                "type": "verb",
+                "pinyin": "tiàowǔ",
+                "meaning": "nhảy múa, khiêu vũ",
+                "example": "公司过年的时候，那个正在跳舞的女孩儿是谁？跳得多好啊！",
+                "examplePinyin": "Gōngsī guònián de shíhou, nàge zhèngzài tiàowǔ de nǚháir shì shéi? Tiào de duō hǎo a!",
+                "exampleMeaning": "Lúc công ty đón Tết, cô gái đang nhảy múa kia là ai thế? Nhảy đẹp biết bao!",
+                "answerChinese": "她是新来的小李，大家看着她跳舞都高兴地笑起来了。",
+                "answerPinyin": "Tā shì xīn lái de Xiǎo Lǐ, dàjiā kànzhe tā tiàowǔ dōu gāoxìng de xiào qǐlái le.",
+                "answerMeaning": "Cô ấy là Tiểu Lý mới tới đấy, mọi người nhìn cô ấy nhảy đều vui vẻ cười rộ lên rồi."
+            }
+        ]
     }
 ]

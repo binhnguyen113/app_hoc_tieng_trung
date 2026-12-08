@@ -1026,9 +1026,13 @@ function setFeedback(element, message, isCorrect) {
   element.classList.toggle("is-wrong", isCorrect === false);
 }
 
-function scrollToAnswerResult(result) {
+function scrollToPageBottom() {
   requestAnimationFrame(() => {
-    result.scrollIntoView({ behavior: "smooth", block: "end" });
+    const scrollElement = document.scrollingElement || document.documentElement;
+    window.scrollTo({
+      top: scrollElement.scrollHeight - scrollElement.clientHeight,
+      behavior: "smooth"
+    });
   });
 }
 
@@ -1216,7 +1220,7 @@ btnCheckListening.addEventListener("click", () => {
       ? "Câu trả lời ➡"
       : "Câu tiếp theo ➡";
   updateListeningRetryCount();
-  scrollToAnswerResult(listeningFeedbackEl);
+  scrollToPageBottom();
 });
 
 btnReplayListening.addEventListener("click", () => {
@@ -1768,7 +1772,7 @@ btnCheckTyping.addEventListener("click", () => {
     : isExampleMode && currentQuestion.type === "question"
       ? "Câu trả lời ➡"
       : "Câu tiếp theo ➡";
-  scrollToAnswerResult(typingFeedbackEl);
+  scrollToPageBottom();
 });
 
 function finishTypingPractice() {
