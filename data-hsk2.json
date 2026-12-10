@@ -563,6 +563,126 @@
                 "answerChinese": "有点儿累，我回家洗洗澡、休息休息就好了。",
                 "answerPinyin": "Yǒudiǎnr lèi, wǒ huíjiā xǐxi zǎo, xiūxi xiūxi jiù hǎo le.",
                 "answerMeaning": "Hơi mệt một chút, tôi về nhà tắm rửa một chút, nghỉ ngơi một chút là khỏe ngay."
+            },
+            {
+                "word": "经理",
+                "type": "noun",
+                "pinyin": "jīnglǐ",
+                "meaning": "giám đốc, quản lý"
+            },
+            {
+                "word": "机场",
+                "type": "noun",
+                "pinyin": "jīchǎng",
+                "meaning": "sân bay"
+            },
+            {
+                "word": "刚才",
+                "type": "noun",
+                "pinyin": "gāngcái",
+                "meaning": "vừa nãy, vừa rồi"
+            },
+            {
+                "word": "过去",
+                "type": "verb",
+                "pinyin": "guòqù",
+                "meaning": "qua đó, đi qua"
+            },
+            {
+                "word": "给",
+                "type": "verb",
+                "pinyin": "gěi",
+                "meaning": "cho, đưa cho"
+            },
+            {
+                "word": "懂",
+                "type": "verb",
+                "pinyin": "dǒng",
+                "meaning": "hiểu"
+            },
+            {
+                "word": "以后",
+                "type": "noun",
+                "pinyin": "yǐhòu",
+                "meaning": "sau khi, sau này"
+            },
+            {
+                "word": "开始",
+                "type": "verb",
+                "pinyin": "kāishǐ",
+                "meaning": "bắt đầu"
+            },
+            {
+                "word": "跟",
+                "type": "preposition",
+                "pinyin": "gēn",
+                "meaning": "cùng, với"
+            },
+            {
+                "word": "办公桌",
+                "type": "noun",
+                "pinyin": "bàngōngzhuō",
+                "meaning": "bàn làm việc"
+            },
+            {
+                "word": "用",
+                "type": "verb",
+                "pinyin": "yòng",
+                "meaning": "dùng, sử dụng"
+            },
+            {
+                "word": "干净",
+                "type": "adjective",
+                "pinyin": "gānjìng",
+                "meaning": "sạch sẽ"
+            },
+            {
+                "word": "新",
+                "type": "adjective",
+                "pinyin": "xīn",
+                "meaning": "mới"
+            },
+            {
+                "word": "先",
+                "type": "adverb",
+                "pinyin": "xiān",
+                "meaning": "trước, trước tiên"
+            },
+            {
+                "word": "开会",
+                "type": "verb",
+                "pinyin": "kāihuì",
+                "meaning": "họp, mở cuộc họp"
+            },
+            {
+                "word": "办公室",
+                "type": "noun",
+                "pinyin": "bàngōngshì",
+                "meaning": "văn phòng"
+            },
+            {
+                "word": "把",
+                "type": "preposition",
+                "pinyin": "bǎ",
+                "meaning": "đem, lấy (giới từ)"
+            },
+            {
+                "word": "刚",
+                "type": "adverb",
+                "pinyin": "gāng",
+                "meaning": "vừa, vừa mới"
+            },
+            {
+                "word": "找",
+                "type": "verb",
+                "pinyin": "zhǎo",
+                "meaning": "tìm, tìm kiếm"
+            },
+            {
+                "word": "洗澡",
+                "type": "verb",
+                "pinyin": "xǐzǎo",
+                "meaning": "tắm, tắm rửa"
             }
         ]
     },
@@ -760,6 +880,138 @@
                 "answerChinese": "因为我没穿过红色的，所以这次我想买一件红色的。",
                 "answerPinyin": "Yīnwèi wǒ méi chuān guo hóngsè de, suǒyǐ zhè cì wǒ xiǎng mǎi yí jiàn hóngsè de.",
                 "answerMeaning": "Bởi vì tôi chưa từng mặc cái màu đỏ, cho nên lần này tôi muốn mua một chiếc màu đỏ."
+            },
+            {
+                "word": "公司",
+                "type": "noun",
+                "pinyin": "gōngsī",
+                "meaning": "công ty"
+            },
+            {
+                "word": "旁边",
+                "type": "noun",
+                "pinyin": "pángbiān",
+                "meaning": "bên cạnh"
+            },
+            {
+                "word": "最近",
+                "type": "noun",
+                "pinyin": "zuìjìn",
+                "meaning": "dạo này, gần đây"
+            },
+            {
+                "word": "同事",
+                "type": "noun",
+                "pinyin": "tóngshì",
+                "meaning": "đồng nghiệp"
+            },
+            {
+                "word": "比",
+                "type": "preposition",
+                "pinyin": "bǐ",
+                "meaning": "so với, hơn"
+            },
+            {
+                "word": "别的",
+                "type": "pronoun",
+                "pinyin": "biéde",
+                "meaning": "cái khác, khác"
+            },
+            {
+                "word": "地方",
+                "type": "noun",
+                "pinyin": "dìfang",
+                "meaning": "nơi, chỗ, địa điểm"
+            },
+            {
+                "word": "楼下",
+                "type": "noun",
+                "pinyin": "lóuxià",
+                "meaning": "dưới lầu, tầng dưới"
+            },
+            {
+                "word": "家",
+                "type": "measure word",
+                "pinyin": "jiā",
+                "meaning": "quán, cửa hàng (lượng từ cho cơ sở kinh doanh)"
+            },
+            {
+                "word": "穿",
+                "type": "verb",
+                "pinyin": "chuān",
+                "meaning": "mặc, đi (giày, tất)"
+            },
+            {
+                "word": "次",
+                "type": "measure word",
+                "pinyin": "cì",
+                "meaning": "lần, lượt"
+            },
+            {
+                "word": "舒服",
+                "type": "adjective",
+                "pinyin": "shūfu",
+                "meaning": "thoải mái, dễ chịu"
+            },
+            {
+                "word": "时",
+                "type": "noun",
+                "pinyin": "shí",
+                "meaning": "khi, lúc"
+            },
+            {
+                "word": "白",
+                "type": "adjective",
+                "pinyin": "bái",
+                "meaning": "trắng"
+            },
+            {
+                "word": "常",
+                "type": "adverb",
+                "pinyin": "cháng",
+                "meaning": "thường, thường xuyên"
+            },
+            {
+                "word": "以前",
+                "type": "noun",
+                "pinyin": "yǐqián",
+                "meaning": "trước đây, trước kia"
+            },
+            {
+                "word": "坏",
+                "type": "adjective",
+                "pinyin": "huài",
+                "meaning": "hỏng, xấu"
+            },
+            {
+                "word": "过生日",
+                "type": "verb phrase",
+                "pinyin": "guò shēngrì",
+                "meaning": "đón sinh nhật, mừng sinh nhật"
+            },
+            {
+                "word": "件",
+                "type": "measure word",
+                "pinyin": "jiàn",
+                "meaning": "chiếc, cái (lượng từ cho quần áo)"
+            },
+            {
+                "word": "饭馆",
+                "type": "noun",
+                "pinyin": "fànguǎn",
+                "meaning": "quán ăn, nhà hàng nhỏ"
+            },
+            {
+                "word": "经常",
+                "type": "adverb",
+                "pinyin": "jīngcháng",
+                "meaning": "thường xuyên"
+            },
+            {
+                "word": "楼上",
+                "type": "noun",
+                "pinyin": "lóushàng",
+                "meaning": "trên lầu, tầng trên"
             }
         ]
     },
@@ -969,6 +1221,138 @@
                 "answerChinese": "已经去了，接到人就直接送回酒店去。",
                 "answerPinyin": "Yǐjīng qù le, jiē dào rén jiù zhíjiē sòng huí jiǔdiàn qù.",
                 "answerMeaning": "Đi rồi, đón được người là đưa thẳng về khách sạn luôn."
+            },
+            {
+                "word": "会议室",
+                "type": "noun",
+                "pinyin": "huìyìshì",
+                "meaning": "phòng họp"
+            },
+            {
+                "word": "马上",
+                "type": "adverb",
+                "pinyin": "mǎshàng",
+                "meaning": "ngay lập tức, lập tức"
+            },
+            {
+                "word": "上楼",
+                "type": "verb",
+                "pinyin": "shànglóu",
+                "meaning": "lên lầu, lên tầng"
+            },
+            {
+                "word": "从",
+                "type": "preposition",
+                "pinyin": "cóng",
+                "meaning": "từ"
+            },
+            {
+                "word": "门口",
+                "type": "noun",
+                "pinyin": "ménkǒu",
+                "meaning": "cổng, cửa ra vào"
+            },
+            {
+                "word": "楼",
+                "type": "noun",
+                "pinyin": "lóu",
+                "meaning": "tầng, lầu, tòa nhà"
+            },
+            {
+                "word": "让",
+                "type": "verb",
+                "pinyin": "ràng",
+                "meaning": "bảo, để, cho phép"
+            },
+            {
+                "word": "进",
+                "type": "verb",
+                "pinyin": "jìn",
+                "meaning": "vào, bước vào"
+            },
+            {
+                "word": "考试",
+                "type": "noun",
+                "pinyin": "kǎoshì",
+                "meaning": "kỳ thi, bài kiểm tra"
+            },
+            {
+                "word": "半",
+                "type": "numeral",
+                "pinyin": "bàn",
+                "meaning": "nửa, rưỡi"
+            },
+            {
+                "word": "小时",
+                "type": "noun",
+                "pinyin": "xiǎoshí",
+                "meaning": "tiếng đồng hồ, giờ"
+            },
+            {
+                "word": "到",
+                "type": "verb",
+                "pinyin": "dào",
+                "meaning": "đến, tới"
+            },
+            {
+                "word": "下楼",
+                "type": "verb",
+                "pinyin": "xiàlóu",
+                "meaning": "xuống lầu, xuống tầng"
+            },
+            {
+                "word": "后",
+                "type": "noun",
+                "pinyin": "hòu",
+                "meaning": "sau, sau khi"
+            },
+            {
+                "word": "平时",
+                "type": "noun",
+                "pinyin": "píngshí",
+                "meaning": "ngày thường, bình thường"
+            },
+            {
+                "word": "生日",
+                "type": "noun",
+                "pinyin": "shēngrì",
+                "meaning": "sinh nhật"
+            },
+            {
+                "word": "一早",
+                "type": "noun",
+                "pinyin": "yìzǎo",
+                "meaning": "sáng sớm"
+            },
+            {
+                "word": "见",
+                "type": "verb",
+                "pinyin": "jiàn",
+                "meaning": "gặp, gặp mặt"
+            },
+            {
+                "word": "出来",
+                "type": "verb",
+                "pinyin": "chūlái",
+                "meaning": "ra, ra ngoài"
+            },
+            {
+                "word": "题",
+                "type": "noun",
+                "pinyin": "tí",
+                "meaning": "câu hỏi, đề bài"
+            },
+            {
+                "word": "接",
+                "type": "verb",
+                "pinyin": "jiē",
+                "meaning": "đón"
+            },
+            {
+                "word": "直接",
+                "type": "adverb",
+                "pinyin": "zhíjiē",
+                "meaning": "trực tiếp, thẳng"
             }
         ]
     },
@@ -1142,6 +1526,150 @@
                 "answerChinese": "非常舒服，大家每天都舒舒服服地坐在办公室里工作。",
                 "answerPinyin": "Fēicháng shūfu, dàjiā měitiān dōu shūshūfúfú de zuò zài bàngōngshì lǐ gōngzuò.",
                 "answerMeaning": "Vô cùng thoải mái, ngày nào mọi người cũng thoải mái ngồi trong văn phòng làm việc."
+            },
+            {
+                "word": "什么的",
+                "type": "pronoun",
+                "pinyin": "shénme de",
+                "meaning": "các thứ, vân vân"
+            },
+            {
+                "word": "正在",
+                "type": "adverb",
+                "pinyin": "zhèngzài",
+                "meaning": "đang"
+            },
+            {
+                "word": "纸",
+                "type": "noun",
+                "pinyin": "zhǐ",
+                "meaning": "giấy"
+            },
+            {
+                "word": "图",
+                "type": "noun",
+                "pinyin": "tú",
+                "meaning": "hình vẽ, sơ đồ"
+            },
+            {
+                "word": "笔",
+                "type": "noun",
+                "pinyin": "bǐ",
+                "meaning": "bút"
+            },
+            {
+                "word": "好用",
+                "type": "adjective",
+                "pinyin": "hǎoyòng",
+                "meaning": "dễ dùng, dùng tốt"
+            },
+            {
+                "word": "啊",
+                "type": "particle",
+                "pinyin": "a",
+                "meaning": "à, nhé, đấy (trợ từ ngữ khí)"
+            },
+            {
+                "word": "吃饭",
+                "type": "verb",
+                "pinyin": "chīfàn",
+                "meaning": "ăn cơm"
+            },
+            {
+                "word": "客户",
+                "type": "noun",
+                "pinyin": "kèhù",
+                "meaning": "khách hàng"
+            },
+            {
+                "word": "箱子",
+                "type": "noun",
+                "pinyin": "xiāngzi",
+                "meaning": "thùng, hộp, va li"
+            },
+            {
+                "word": "里面",
+                "type": "noun",
+                "pinyin": "lǐmiàn",
+                "meaning": "bên trong, phía trong"
+            },
+            {
+                "word": "轻",
+                "type": "adjective",
+                "pinyin": "qīng",
+                "meaning": "nhẹ, nhẹ nhàng"
+            },
+            {
+                "word": "点",
+                "type": "verb",
+                "pinyin": "diǎn",
+                "meaning": "gọi (món ăn, đồ uống)"
+            },
+            {
+                "word": "一边",
+                "type": "adverb",
+                "pinyin": "yìbiān",
+                "meaning": "vừa... vừa..."
+            },
+            {
+                "word": "周",
+                "type": "noun",
+                "pinyin": "zhōu",
+                "meaning": "tuần"
+            },
+            {
+                "word": "周末",
+                "type": "noun",
+                "pinyin": "zhōumò",
+                "meaning": "cuối tuần"
+            },
+            {
+                "word": "打算",
+                "type": "verb",
+                "pinyin": "dǎsuàn",
+                "meaning": "dự định, tính"
+            },
+            {
+                "word": "两",
+                "type": "numeral",
+                "pinyin": "liǎng",
+                "meaning": "hai"
+            },
+            {
+                "word": "天",
+                "type": "noun",
+                "pinyin": "tiān",
+                "meaning": "ngày"
+            },
+            {
+                "word": "不用",
+                "type": "adverb",
+                "pinyin": "búyòng",
+                "meaning": "không cần, không phải"
+            },
+            {
+                "word": "外地",
+                "type": "noun",
+                "pinyin": "wàidì",
+                "meaning": "nơi khác, tỉnh khác (đi công tác)"
+            },
+            {
+                "word": "房间",
+                "type": "noun",
+                "pinyin": "fángjiān",
+                "meaning": "căn phòng, phòng"
+            },
+            {
+                "word": "张",
+                "type": "measure word",
+                "pinyin": "zhāng",
+                "meaning": "chiếc, cái (lượng từ cho giường, bàn)"
+            },
+            {
+                "word": "特别",
+                "type": "adverb",
+                "pinyin": "tèbié",
+                "meaning": "đặc biệt, cực kỳ"
             }
         ]
     },
@@ -1327,6 +1855,96 @@
                 "answerChinese": "经理一到就开始，大家快坐好吧。",
                 "answerPinyin": "Jīnglǐ yí dào jiù kāishǐ, dàjiā kuài zuò hǎo ba.",
                 "answerMeaning": "Giám đốc vừa đến là bắt đầu ngay, mọi người mau ngồi ngay ngắn đi."
+            },
+            {
+                "word": "会议",
+                "type": "noun",
+                "pinyin": "huìyì",
+                "meaning": "cuộc họp, hội nghị"
+            },
+            {
+                "word": "知道",
+                "type": "verb",
+                "pinyin": "zhīdào",
+                "meaning": "biết"
+            },
+            {
+                "word": "但是",
+                "type": "conjunction",
+                "pinyin": "dànshì",
+                "meaning": "nhưng, nhưng mà"
+            },
+            {
+                "word": "还可以",
+                "type": "adjective",
+                "pinyin": "hái kěyǐ",
+                "meaning": "cũng được, tạm ổn"
+            },
+            {
+                "word": "回到",
+                "type": "verb",
+                "pinyin": "huídào",
+                "meaning": "về đến, quay về tới"
+            },
+            {
+                "word": "身体",
+                "type": "noun",
+                "pinyin": "shēntǐ",
+                "meaning": "cơ thể, sức khỏe"
+            },
+            {
+                "word": "踢球",
+                "type": "verb",
+                "pinyin": "tīqiú",
+                "meaning": "đá bóng"
+            },
+            {
+                "word": "听说",
+                "type": "verb",
+                "pinyin": "tīngshuō",
+                "meaning": "nghe nói"
+            },
+            {
+                "word": "打球",
+                "type": "verb",
+                "pinyin": "dǎqiú",
+                "meaning": "chơi bóng"
+            },
+            {
+                "word": "学",
+                "type": "verb",
+                "pinyin": "xué",
+                "meaning": "học"
+            },
+            {
+                "word": "越来越",
+                "type": "adverb",
+                "pinyin": "yuèláiyuè",
+                "meaning": "ngày càng"
+            },
+            {
+                "word": "夏天",
+                "type": "noun",
+                "pinyin": "xiàtiān",
+                "meaning": "mùa hè"
+            },
+            {
+                "word": "比赛",
+                "type": "noun",
+                "pinyin": "bǐsài",
+                "meaning": "trận đấu, cuộc thi"
+            },
+            {
+                "word": "姐",
+                "type": "noun",
+                "pinyin": "jiě",
+                "meaning": "chị"
+            },
+            {
+                "word": "会",
+                "type": "noun",
+                "pinyin": "huì",
+                "meaning": "cuộc họp"
             }
         ]
     },
@@ -1500,6 +2118,36 @@
                 "answerChinese": "虽然那家饭馆的菜比公司贵一点儿，但是更好吃。",
                 "answerPinyin": "Suīrán nà jiā fànguǎn de cài bǐ gōngsī guì yìdiǎnr, dànshì gèng hǎochī.",
                 "answerMeaning": "Tuy món ăn ở quán đó đắt hơn công ty một chút, nhưng ngon hơn."
+            },
+            {
+                "word": "难",
+                "type": "adjective",
+                "pinyin": "nán",
+                "meaning": "khó"
+            },
+            {
+                "word": "好喝",
+                "type": "adjective",
+                "pinyin": "hǎohē",
+                "meaning": "ngon (đồ uống)"
+            },
+            {
+                "word": "旧",
+                "type": "adjective",
+                "pinyin": "jiù",
+                "meaning": "cũ"
+            },
+            {
+                "word": "红",
+                "type": "adjective",
+                "pinyin": "hóng",
+                "meaning": "đỏ"
+            },
+            {
+                "word": "远",
+                "type": "adjective",
+                "pinyin": "yuǎn",
+                "meaning": "xa"
             }
         ]
     },
@@ -1661,6 +2309,48 @@
                 "answerChinese": "还有一周，我每天都要学习一个小时。",
                 "answerPinyin": "Hái yǒu yì zhōu, wǒ měitiān dōu yào xuéxí yí gè xiǎoshí.",
                 "answerMeaning": "Còn một tuần nữa, ngày nào tôi cũng phải học một tiếng đồng hồ."
+            },
+            {
+                "word": "就是",
+                "type": "adverb",
+                "pinyin": "jiùshì",
+                "meaning": "chỉ là, chính là"
+            },
+            {
+                "word": "这儿",
+                "type": "pronoun",
+                "pinyin": "zhèr",
+                "meaning": "ở đây, chỗ này"
+            },
+            {
+                "word": "点儿",
+                "type": "numeral",
+                "pinyin": "diǎnr",
+                "meaning": "chút, một ít"
+            },
+            {
+                "word": "哪儿",
+                "type": "pronoun",
+                "pinyin": "nǎr",
+                "meaning": "ở đâu, chỗ nào"
+            },
+            {
+                "word": "公共汽车",
+                "type": "noun",
+                "pinyin": "gōnggòng qìchē",
+                "meaning": "xe buýt"
+            },
+            {
+                "word": "坐车",
+                "type": "verb",
+                "pinyin": "zuòchē",
+                "meaning": "đi xe, ngồi xe"
+            },
+            {
+                "word": "还是",
+                "type": "conjunction",
+                "pinyin": "háishi",
+                "meaning": "hay là"
             }
         ]
     },
@@ -1834,6 +2524,42 @@
                 "answerChinese": "经理说我们今天工作做得很好，下午可以早点儿回家！",
                 "answerPinyin": "Jīnglǐ shuō wǒmen jīntiān gōngzuò zuò de hěn hǎo, xiàwǔ kěyǐ zǎodiǎnr huíjiā!",
                 "answerMeaning": "Giám đốc nói hôm nay chúng ta làm việc rất tốt, buổi chiều có thể về nhà sớm một chút!"
+            },
+            {
+                "word": "孩子",
+                "type": "noun",
+                "pinyin": "háizi",
+                "meaning": "con, trẻ con"
+            },
+            {
+                "word": "就要",
+                "type": "adverb",
+                "pinyin": "jiùyào",
+                "meaning": "sắp, sắp sửa"
+            },
+            {
+                "word": "关",
+                "type": "verb",
+                "pinyin": "guān",
+                "meaning": "đóng, tắt"
+            },
+            {
+                "word": "写字",
+                "type": "verb",
+                "pinyin": "xiězì",
+                "meaning": "viết chữ"
+            },
+            {
+                "word": "黑",
+                "type": "adjective",
+                "pinyin": "hēi",
+                "meaning": "đen"
+            },
+            {
+                "word": "电话号码",
+                "type": "noun",
+                "pinyin": "diànhuà hàomǎ",
+                "meaning": "số điện thoại"
             }
         ]
     },
@@ -1995,6 +2721,12 @@
                 "answerChinese": "有，旁边那个药店离公司最近，现在还开着。",
                 "answerPinyin": "Yǒu, pángbiān nàge yàodiàn lí gōngsī zuì jìn, xiànzài hái kāizhe.",
                 "answerMeaning": "Có, hiệu thuốc bên cạnh đó gần công ty nhất, bây giờ vẫn đang mở cửa."
+            },
+            {
+                "word": "音乐",
+                "type": "noun",
+                "pinyin": "yīnyuè",
+                "meaning": "âm nhạc"
             }
         ]
     },
@@ -2132,6 +2864,24 @@
                 "answerChinese": "他学东西学得比小王快，现在工作做得比以前好多了。",
                 "answerPinyin": "Tā xué dōngxi xué de bǐ Xiǎo Wáng kuài, xiànzài gōngzuò zuò de bǐ yǐqián hǎo duō le.",
                 "answerMeaning": "Cậu ấy học việc nhanh hơn Tiểu Vương, bây giờ làm việc tốt hơn trước đây nhiều rồi."
+            },
+            {
+                "word": "做事",
+                "type": "verb",
+                "pinyin": "zuòshì",
+                "meaning": "làm việc"
+            },
+            {
+                "word": "天天",
+                "type": "noun",
+                "pinyin": "tiāntiān",
+                "meaning": "hằng ngày, mỗi ngày"
+            },
+            {
+                "word": "男",
+                "type": "adjective",
+                "pinyin": "nán",
+                "meaning": "nam, con trai"
             }
         ]
     },
@@ -2293,6 +3043,48 @@
                 "answerChinese": "不在一个班，我那个班的人比她那个班多三个。",
                 "answerPinyin": "Bú zài yí gè bān, wǒ nàge bān de rén bǐ tā nàge bān duō sān gè.",
                 "answerMeaning": "Không học cùng một lớp, người ở lớp của tôi nhiều hơn lớp của chị ấy ba người."
+            },
+            {
+                "word": "请问",
+                "type": "verb",
+                "pinyin": "qǐngwèn",
+                "meaning": "xin hỏi"
+            },
+            {
+                "word": "层",
+                "type": "measure word",
+                "pinyin": "céng",
+                "meaning": "tầng"
+            },
+            {
+                "word": "度",
+                "type": "measure word",
+                "pinyin": "dù",
+                "meaning": "độ (nhiệt độ)"
+            },
+            {
+                "word": "支",
+                "type": "measure word",
+                "pinyin": "zhī",
+                "meaning": "chiếc, cây (lượng từ cho bút)"
+            },
+            {
+                "word": "比较",
+                "type": "adverb",
+                "pinyin": "bǐjiào",
+                "meaning": "khá, tương đối"
+            },
+            {
+                "word": "方便",
+                "type": "adjective",
+                "pinyin": "fāngbiàn",
+                "meaning": "thuận tiện, tiện lợi"
+            },
+            {
+                "word": "改",
+                "type": "verb",
+                "pinyin": "gǎi",
+                "meaning": "sửa, thay đổi"
             }
         ]
     },
@@ -2442,6 +3234,251 @@
                 "answerChinese": "她是新来的小李，大家看着她跳舞都高兴地笑起来了。",
                 "answerPinyin": "Tā shì xīn lái de Xiǎo Lǐ, dàjiā kànzhe tā tiàowǔ dōu gāoxìng de xiào qǐlái le.",
                 "answerMeaning": "Cô ấy là Tiểu Lý mới tới đấy, mọi người nhìn cô ấy nhảy đều vui vẻ cười rộ lên rồi."
+            },
+            {
+                "word": "客人",
+                "type": "noun",
+                "pinyin": "kèrén",
+                "meaning": "khách, khách hàng"
+            },
+            {
+                "word": "车票",
+                "type": "noun",
+                "pinyin": "chēpiào",
+                "meaning": "vé xe, vé tàu"
+            },
+            {
+                "word": "多",
+                "type": "adverb",
+                "pinyin": "duō",
+                "meaning": "biết bao, thật là (dùng trong câu cảm thán)"
+            },
+            {
+                "word": "上海",
+                "type": "proper noun",
+                "pinyin": "Shànghǎi",
+                "meaning": "Thượng Hải"
+            },
+            {
+                "word": "又……又……",
+                "type": "conjunction",
+                "pinyin": "yòu... yòu...",
+                "meaning": "vừa... vừa..."
+            },
+            {
+                "word": "玩",
+                "type": "verb",
+                "pinyin": "wán",
+                "meaning": "chơi"
+            },
+            {
+                "word": "过来",
+                "type": "verb",
+                "pinyin": "guòlái",
+                "meaning": "qua đây, lại đây"
+            },
+            {
+                "word": "起来",
+                "type": "verb",
+                "pinyin": "qǐlái",
+                "meaning": "lên, dậy (bổ ngữ xu hướng)"
+            },
+            {
+                "word": "跳",
+                "type": "verb",
+                "pinyin": "tiào",
+                "meaning": "nhảy"
+            }
+        ]
+    },
+    {
+        "topic": "Lesson 15",
+        "words": [
+            {
+                "word": "姓名",
+                "type": "noun",
+                "pinyin": "xìngmíng",
+                "meaning": "họ và tên",
+                "example": "纸上有十多个新同事的姓名，王经理看过一次了吗？",
+                "examplePinyin": "Zhǐ shàng yǒu shí duō gè xīn tóngshì de xìngmíng, Wáng jīnglǐ kàn guo yí cì le ma?",
+                "exampleMeaning": "Trên giấy có hơn mười họ tên đồng nghiệp mới, giám đốc Vương đã xem qua một lần chưa?",
+                "answerChinese": "看过一次了，他一会儿想找他们一次。",
+                "answerPinyin": "Kàn guo yí cì le, tā yíhuìr xiǎng zhǎo tāmen yí cì.",
+                "answerMeaning": "Xem qua một lần rồi, lát nữa anh ấy muốn tìm gặp họ một lần."
+            },
+            {
+                "word": "出国",
+                "type": "verb",
+                "pinyin": "chūguó",
+                "meaning": "ra nước ngoài, xuất ngoại",
+                "example": "李经理，你有两年没出国工作了吧？",
+                "examplePinyin": "Lǐ jīnglǐ, nǐ yǒu liǎng nián méi chūguó gōngzuò le ba?",
+                "exampleMeaning": "Giám đốc Lý, anh có đến hai năm không ra nước ngoài công tác rồi nhỉ?",
+                "answerChinese": "是啊，我以前去过两次中国，今年公司又让我出国一次。",
+                "answerPinyin": "Shì a, wǒ yǐqián qù guo liǎng cì Zhōngguó, jīnnián gōngsī yòu ràng wǒ chūguó yí cì.",
+                "answerMeaning": "Đúng vậy, trước đây tôi từng đi Trung Quốc hai lần, năm nay công ty lại cử tôi ra nước ngoài một lần."
+            },
+            {
+                "word": "门票",
+                "type": "noun",
+                "pinyin": "ménpiào",
+                "meaning": "vé vào cửa",
+                "example": "公司周末去玩，门票有五十块钱一张吗？",
+                "examplePinyin": "Gōngsī zhōumò qù wán, ménpiào yǒu wǔshí kuài qián yì zhāng ma?",
+                "exampleMeaning": "Cuối tuần công ty đi chơi, vé vào cửa có đến năm mươi tệ một vé không?",
+                "answerChinese": "没有，我去年买过一次门票，一张三十块钱。",
+                "answerPinyin": "Méiyǒu, wǒ qùnián mǎi guo yí cì ménpiào, yì zhāng sānshí kuài qián.",
+                "answerMeaning": "Không đến đâu, năm ngoái tôi từng mua vé vào cửa một lần, ba mươi tệ một vé."
+            },
+            {
+                "word": "高中",
+                "type": "noun",
+                "pinyin": "gāozhōng",
+                "meaning": "trung học phổ thông, cấp ba",
+                "example": "听说你和小王是高中同学，你们认识有十年了吧？",
+                "examplePinyin": "Tīngshuō nǐ hé Xiǎo Wáng shì gāozhōng tóngxué, nǐmen rènshi yǒu shí nián le ba?",
+                "exampleMeaning": "Nghe nói bạn và Tiểu Vương là bạn học cấp ba, hai người quen nhau có đến mười năm rồi nhỉ?",
+                "answerChinese": "对，有十年了！来公司以后，我们一起吃过三次午饭了。",
+                "answerPinyin": "Duì, yǒu shí nián le! Lái gōngsī yǐhòu, wǒmen yìqǐ chī guo sān cì wǔfàn le.",
+                "answerMeaning": "Đúng, có mười năm rồi! Từ sau khi vào công ty, chúng tôi đã cùng nhau ăn cơm trưa ba lần rồi."
+            },
+            {
+                "word": "出门",
+                "type": "verb",
+                "pinyin": "chūmén",
+                "meaning": "ra khỏi cửa, ra ngoài",
+                "example": "你出门有半个小时了吧？到客户公司了吗？",
+                "examplePinyin": "Nǐ chūmén yǒu bàn gè xiǎoshí le ba? Dào kèhù gōngsī le ma?",
+                "exampleMeaning": "Bạn ra khỏi cửa có đến nửa tiếng rồi nhỉ? Đã đến công ty khách hàng chưa?",
+                "answerChinese": "快到了，我上个月去过一次客户公司，认识那儿的路。",
+                "answerPinyin": "Kuài dào le, wǒ shàng gè yuè qù guo yí cì kèhù gōngsī, rènshi nàr de lù.",
+                "answerMeaning": "Sắp đến rồi, tháng trước tôi từng đi công ty khách hàng một lần, biết đường ở đó."
+            },
+            {
+                "word": "路",
+                "type": "noun",
+                "pinyin": "lù",
+                "meaning": "đường, con đường",
+                "example": "去新办公室的路你走过几次？",
+                "examplePinyin": "Qù xīn bàngōngshì de lù nǐ zǒu guo jǐ cì?",
+                "exampleMeaning": "Con đường đến văn phòng mới bạn đã đi qua mấy lần rồi?",
+                "answerChinese": "我只走过一次，从地铁站走过去有二十分钟。",
+                "answerPinyin": "Wǒ zhǐ zǒu guo yí cì, cóng dìtiězhàn zǒu guòqù yǒu èrshí fēnzhōng.",
+                "answerMeaning": "Tôi mới chỉ đi qua một lần, từ trạm tàu điện ngầm đi bộ qua đó mất tận hai mươi phút."
+            },
+            {
+                "word": "颐和园",
+                "type": "proper noun",
+                "pinyin": "Yíhéyuán",
+                "meaning": "Di Hòa Viên",
+                "example": "你在北京工作有三年了吧？去过几次颐和园？",
+                "examplePinyin": "Nǐ zài Běijīng gōngzuò yǒu sān nián le ba? Qù guo jǐ cì Yíhéyuán?",
+                "exampleMeaning": "Bạn làm việc ở Bắc Kinh có đến ba năm rồi nhỉ? Đã đi Di Hòa Viên mấy lần rồi?",
+                "answerChinese": "我去过两次颐和园，周末想再带同事去玩一次。",
+                "answerPinyin": "Wǒ qù guo liǎng cì Yíhéyuán, zhōumò xiǎng zài dài tóngshì qù wán yí cì.",
+                "answerMeaning": "Tôi đã đi Di Hòa Viên hai lần rồi, cuối tuần muốn dẫn đồng nghiệp đi chơi thêm một lần nữa."
+            },
+            {
+                "word": "机场",
+                "type": "noun",
+                "pinyin": "jīchǎng",
+                "meaning": "sân bay",
+                "example": "这个月你去过几次机场接客户？",
+                "examplePinyin": "Zhège yuè nǐ qù guo jǐ cì jīchǎng jiē kèhù?",
+                "exampleMeaning": "Tháng này bạn đã đi sân bay đón khách hàng mấy lần rồi?",
+                "answerChinese": "我去过三次机场，每次从公司坐车去都有一个小时。",
+                "answerPinyin": "Wǒ qù guo sān cì jīchǎng, měi cì cóng gōngsī zuòchē qù dōu yǒu yí gè xiǎoshí.",
+                "answerMeaning": "Tôi đã đi sân bay ba lần rồi, mỗi lần đi xe từ công ty ra đó đều mất tận một tiếng đồng hồ."
+            },
+            {
+                "word": "机票",
+                "type": "noun",
+                "pinyin": "jīpiào",
+                "meaning": "vé máy bay",
+                "example": "去上海工作的机票你买好了吗？有一千块钱吗？",
+                "examplePinyin": "Qù Shànghǎi gōngzuò de jīpiào nǐ mǎi hǎo le ma? Yǒu yìqiān kuài qián ma?",
+                "exampleMeaning": "Vé máy bay đi Thượng Hải làm việc bạn mua xong chưa? Có đến một nghìn tệ không?",
+                "answerChinese": "买好了，有八百多块钱，我刚才在网上看了一次时间。",
+                "answerPinyin": "Mǎi hǎo le, yǒu bābǎi duō kuài qián, wǒ gāngcái zài wǎngshang kàn le yí cì shíjiān.",
+                "answerMeaning": "Mua xong rồi, có hơn tám trăm tệ, vừa nãy tôi đã xem lại giờ một lần trên mạng rồi."
+            },
+            {
+                "word": "飞",
+                "type": "verb",
+                "pinyin": "fēi",
+                "meaning": "bay",
+                "example": "从这里飞去北京有三个小时吗？",
+                "examplePinyin": "Cóng zhèlǐ fēi qù Běijīng yǒu sān gè xiǎoshí ma?",
+                "exampleMeaning": "Bay từ đây đi Bắc Kinh có đến ba tiếng đồng hồ không?",
+                "answerChinese": "没有，两个小时就到了，我今年飞过两次北京。",
+                "answerPinyin": "Méiyǒu, liǎng gè xiǎoshí jiù dào le, wǒ jīnnián fēi guo liǎng cì Běijīng.",
+                "answerMeaning": "Không đến đâu, hai tiếng là tới rồi, năm nay tôi đã bay đi Bắc Kinh hai lần rồi."
+            },
+            {
+                "word": "好像",
+                "type": "adverb",
+                "pinyin": "hǎoxiàng",
+                "meaning": "hình như, dường như",
+                "example": "王经理好像找过你一次，你知道有什么事吗？",
+                "examplePinyin": "Wáng jīnglǐ hǎoxiàng zhǎo guo nǐ yí cì, nǐ zhīdào yǒu shénme shì ma?",
+                "exampleMeaning": "Giám đốc Vương hình như đã tìm bạn một lần rồi, bạn có biết có việc gì không?",
+                "answerChinese": "我刚才问过他一次，他说下星期开会的人有三十多个。",
+                "answerPinyin": "Wǒ gāngcái wèn guo tā yí cì, tā shuō xià xīngqī kāihuì de rén yǒu sānshí duō gè.",
+                "answerMeaning": "Vừa nãy tôi đã hỏi anh ấy một lần rồi, anh ấy nói người họp tuần sau có hơn ba mươi người."
+            },
+            {
+                "word": "鸟",
+                "type": "noun",
+                "pinyin": "niǎo",
+                "meaning": "chim",
+                "example": "公司旁边公园里的鸟真多，好像有几十只！",
+                "examplePinyin": "Gōngsī pángbiān gōngyuán lǐ de niǎo zhēn duō, hǎoxiàng yǒu jǐshí zhī!",
+                "exampleMeaning": "Chim trong công viên bên cạnh công ty thật nhiều, hình như có đến mấy chục con!",
+                "answerChinese": "是啊，我每天走路来公司，这个星期已经去看过两次了。",
+                "answerPinyin": "Shì a, wǒ měitiān zǒulù lái gōngsī, zhège xīngqī yǐjīng qù kàn guo liǎng cì le.",
+                "answerMeaning": "Đúng vậy, mỗi ngày tôi đi bộ đến công ty, tuần này đã qua xem hai lần rồi."
+            },
+            {
+                "word": "又",
+                "type": "adverb",
+                "pinyin": "yòu",
+                "meaning": "lại (lặp lại hành động)"
+            },
+            {
+                "word": "去年",
+                "type": "noun",
+                "pinyin": "qùnián",
+                "meaning": "năm ngoái"
+            },
+            {
+                "word": "只",
+                "type": "adverb",
+                "pinyin": "zhǐ",
+                "meaning": "chỉ"
+            },
+            {
+                "word": "千",
+                "type": "numeral",
+                "pinyin": "qiān",
+                "meaning": "nghìn"
+            },
+            {
+                "word": "百",
+                "type": "numeral",
+                "pinyin": "bǎi",
+                "meaning": "trăm"
+            },
+            {
+                "word": "公园",
+                "type": "noun",
+                "pinyin": "gōngyuán",
+                "meaning": "công viên"
+            },
+            {
+                "word": "只",
+                "type": "measure word",
+                "pinyin": "zhī",
+                "meaning": "con (lượng từ cho chim, động vật nhỏ)"
             }
         ]
     }
