@@ -1,0 +1,733 @@
+[
+    {
+        "topic": "Lesson 1",
+        "words": [
+            {
+                "word": "以为",
+                "type": "verb",
+                "pinyin": "yǐwéi",
+                "meaning": "cho rằng, tưởng rằng",
+                "example": "你认识刚才站在服务台旁边的那个穿黑衣服的年轻人吗？",
+                "examplePinyin": "Nǐ rènshi gāngcái zhàn zài fúwùtái pángbiān de nàge chuān hēi yīfu de niánqīngrén ma?",
+                "exampleMeaning": "Bạn có quen người trẻ mặc đồ đen vừa nãy đứng bên cạnh quầy dịch vụ không?",
+                "answerChinese": "我以为他是新来的同事，仔细一看，好像是哪位客户吧。",
+                "answerPinyin": "Wǒ yǐwéi tā shì xīn lái de tóngshì, zǐxì yí kàn, hǎoxiàng shì nǎ wèi kèhù ba.",
+                "answerMeaning": "Tôi tưởng anh ấy là đồng nghiệp mới tới, nhìn kỹ một chút thì hình như là vị khách hàng nào đó thì phải."
+            },
+            {
+                "word": "像",
+                "type": "verb",
+                "pinyin": "xiàng",
+                "meaning": "giống, giống như",
+                "example": "前面走过来的那位留着短头发的客户，看上去是不是很像我们上周见过的那位？",
+                "examplePinyin": "Qiánmiàn zǒu guòlái de nà wèi liúzhe duǎn tóufa de kèhù, kàn shàngqu shì bu shì hěn xiàng wǒmen shàng zhōu jiàn guo de nà wèi?",
+                "exampleMeaning": "Vị khách hàng để tóc ngắn đang đi tới phía trước kia, trông có vẻ rất giống vị mà chúng ta gặp tuần trước phải không?",
+                "answerChinese": "确实很像，不过这个人看上去好像比上周那位更瘦一点儿。",
+                "answerPinyin": "Quèshí hěn xiàng, búguò zhège rén kàn shàngqu hǎoxiàng bǐ shàng zhōu nà wèi gèng shòu yìdiǎnr.",
+                "answerMeaning": "Đúng là rất giống, nhưng người này trông hình như gầy hơn vị tuần trước một chút."
+            },
+            {
+                "word": "长",
+                "type": "verb",
+                "pinyin": "zhǎng",
+                "meaning": "trông, có ngoại hình; lớn lên",
+                "example": "你去机场接的那个新同事长什么样？",
+                "examplePinyin": "Nǐ qù jīchǎng jiē de nàge xīn tóngshì zhǎng shénme yàng?",
+                "exampleMeaning": "Người đồng nghiệp mới mà bạn ra sân bay đón trông như thế nào?",
+                "answerChinese": "我听小李说，他长得很高，看起来是个很精神的年轻人。",
+                "answerPinyin": "Wǒ tīng Xiǎo Lǐ shuō, tā zhǎng de hěn gāo, kàn qǐlái shì gè hěn jīngshen de niánqīngrén.",
+                "answerMeaning": "Tôi nghe Tiểu Lý nói, anh ấy trông rất cao, có vẻ là một người trẻ rất nhanh nhẹn, tươi tỉnh."
+            },
+            {
+                "word": "身高",
+                "type": "noun",
+                "pinyin": "shēngāo",
+                "meaning": "chiều cao",
+                "example": "今天来报到的那个瘦瘦的新员工，身高大概有多少？",
+                "examplePinyin": "Jīntiān lái bàodào de nàge shòushòu de xīn yuángōng, shēngāo dàgài yǒu duōshao?",
+                "exampleMeaning": "Nhân viên mới gầy gầy hôm nay đến nhận việc, chiều cao khoảng bao nhiêu?",
+                "answerChinese": "他看起来身高有一米八，站在同事们中间非常容易认出来。",
+                "answerPinyin": "Tā kàn qǐlái shēngāo yǒu yì mǐ bā, zhàn zài tóngshìmen zhōngjiān fēicháng róngyì rèn chūlái.",
+                "answerMeaning": "Anh ấy trông cao khoảng 1m8, đứng giữa các đồng nghiệp rất dễ nhận ra."
+            },
+            {
+                "word": "米",
+                "type": "measure word",
+                "pinyin": "mǐ",
+                "meaning": "mét",
+                "example": "你帮我去接的那个客户有多高？我怕人太多认不出来。",
+                "examplePinyin": "Nǐ bāng wǒ qù jiē de nàge kèhù yǒu duō gāo? Wǒ pà rén tài duō rèn bu chūlái.",
+                "exampleMeaning": "Vị khách hàng bạn giúp tôi ra đón cao bao nhiêu? Tôi sợ đông người quá không nhận ra được.",
+                "answerChinese": "他身高一米八五左右，长得瘦瘦的，看起来挺年轻的。",
+                "answerPinyin": "Tā shēngāo yì mǐ bāwǔ zuǒyòu, zhǎng de shòushòu de, kàn qǐlái tǐng niánqīng de.",
+                "answerMeaning": "Anh ấy cao khoảng 1m85, người gầy gầy, trông khá trẻ."
+            },
+            {
+                "word": "瘦",
+                "type": "adjective",
+                "pinyin": "shòu",
+                "meaning": "gầy",
+                "example": "最近为了准备这个大项目，小张是不是太累了？",
+                "examplePinyin": "Zuìjìn wèile zhǔnbèi zhège dà xiàngmù, Xiǎo Zhāng shì bu shì tài lèi le?",
+                "exampleMeaning": "Dạo này vì chuẩn bị dự án lớn này, Tiểu Trương có phải mệt quá rồi không?",
+                "answerChinese": "是啊，她最近看上去瘦了不少，我们今天应该劝她早点儿下班休息。",
+                "answerPinyin": "Shì a, tā zuìjìn kàn shàngqu shòu le bùshǎo, wǒmen jīntiān yīnggāi quàn tā zǎodiǎnr xiàbān xiūxi.",
+                "answerMeaning": "Đúng vậy, dạo này cô ấy trông gầy đi không ít, hôm nay chúng ta nên khuyên cô ấy tan làm sớm nghỉ ngơi."
+            },
+            {
+                "word": "接",
+                "type": "verb",
+                "pinyin": "jiē",
+                "meaning": "đón, nhận",
+                "example": "你今天下午去机场接的那个重要客户到了吗？",
+                "examplePinyin": "Nǐ jīntiān xiàwǔ qù jīchǎng jiē de nàge zhòngyào kèhù dào le ma?",
+                "exampleMeaning": "Vị khách hàng quan trọng chiều nay bạn ra sân bay đón đã tới chưa?",
+                "answerChinese": "接到了，不过他看上去好像在找什么东西，我们先去服务台问一下。",
+                "answerPinyin": "Jiē dào le, búguò tā kàn shàngqu hǎoxiàng zài zhǎo shénme dōngxi, wǒmen xiān qù fúwùtái wèn yíxià.",
+                "answerMeaning": "Đón được rồi, nhưng ông ấy trông hình như đang tìm thứ gì đó, chúng ta ra quầy dịch vụ hỏi thử trước nhé."
+            },
+            {
+                "word": "行李",
+                "type": "noun",
+                "pinyin": "xíngli",
+                "meaning": "hành lý",
+                "example": "客户刚下飞机，怎么一直站在机场出口旁边不动？",
+                "examplePinyin": "Kèhù gāng xià fēijī, zěnme yìzhí zhàn zài jīchǎng chūkǒu pángbiān bú dòng?",
+                "exampleMeaning": "Khách hàng vừa xuống máy bay, sao cứ đứng yên bên cạnh lối ra sân bay mãi thế?",
+                "answerChinese": "他刚发现自己的行李不见了一件，好像丢在哪儿了吧，看起来很着急。",
+                "answerPinyin": "Tā gāng fāxiàn zìjǐ de xíngli bújiàn le yí jiàn, hǎoxiàng diū zài nǎr le ba, kàn qǐlái hěn zháojí.",
+                "answerMeaning": "Ông ấy vừa phát hiện hành lý của mình bị mất một kiện, hình như để quên hay thất lạc ở đâu đó rồi, trông rất sốt ruột."
+            },
+            {
+                "word": "丢",
+                "type": "verb",
+                "pinyin": "diū",
+                "meaning": "mất, đánh mất",
+                "example": "小王，你昨天出差带去的那个黑色电脑包怎么不见了？",
+                "examplePinyin": "Xiǎo Wáng, nǐ zuótiān chūchāi dài qù de nàge hēisè diànnǎobāo zěnme bújiàn le?",
+                "exampleMeaning": "Tiểu Vương, chiếc túi đựng laptop màu đen hôm qua bạn mang đi công tác sao không thấy đâu rồi?",
+                "answerChinese": "别着急，我以为是丢了，后来才想起好像放在哪个会议室里了。",
+                "answerPinyin": "Bié zháojí, wǒ yǐwéi shì diū le, hòulái cái xiǎngqǐ hǎoxiàng fàng zài nǎge huìyìshì lǐ le.",
+                "answerMeaning": "Đừng lo lắng, tôi tưởng là mất rồi, sau mới nhớ ra hình như đã để trong phòng họp nào đó rồi."
+            },
+            {
+                "word": "箱子",
+                "type": "noun",
+                "pinyin": "xiāngzi",
+                "meaning": "va li, thùng, hộp",
+                "example": "昨天寄来的装着合同的那个黑色箱子到了吗？",
+                "examplePinyin": "Zuótiān jì lái de zhuāngzhe hétong de nàge hēisè xiāngzi dào le ma?",
+                "exampleMeaning": "Chiếc thùng màu đen đựng hợp đồng được gửi đến hôm qua đã tới chưa?",
+                "answerChinese": "到了，前台刚签收，就放在楼下服务台旁边呢。",
+                "answerPinyin": "Dào le, qiántái gāng qiānshōu, jiù fàng zài lóuxià fúwùtái pángbiān ne.",
+                "answerMeaning": "Tới rồi, lễ tân vừa ký nhận, đang để ngay bên cạnh quầy dịch vụ dưới lầu đấy."
+            },
+            {
+                "word": "号码",
+                "type": "noun",
+                "pinyin": "hàomǎ",
+                "meaning": "số, mã số",
+                "example": "不好意思，我的行李好像不见了，你能帮我查一下托运号码吗？",
+                "examplePinyin": "Bù hǎoyìsi, wǒ de xíngli hǎoxiàng bújiàn le, nǐ néng bāng wǒ chá yíxià tuōyùn hàomǎ ma?",
+                "exampleMeaning": "Xin lỗi, hành lý của tôi hình như bị thất lạc rồi, bạn có thể giúp tôi tra số ký gửi không?",
+                "answerChinese": "没问题，您把行李单给我吧，我帮您在电脑上查一下这个号码。",
+                "answerPinyin": "Méi wèntí, nín bǎ xínglidān gěi wǒ ba, wǒ bāng nín zài diànnǎo shàng chá yíxià zhège hàomǎ.",
+                "answerMeaning": "Không vấn đề gì, anh đưa phiếu gửi hành lý cho tôi nhé, tôi giúp anh tra số này trên máy tính."
+            },
+            {
+                "word": "好像",
+                "type": "adverb",
+                "pinyin": "hǎoxiàng",
+                "meaning": "hình như, có vẻ như",
+                "example": "王经理，你桌上那份非常重要的合同怎么找不到了？",
+                "examplePinyin": "Wáng jīnglǐ, nǐ zhuō shàng nà fèn fēicháng zhòngyào de hétong zěnme zhǎo bu dào le?",
+                "exampleMeaning": "Giám đốc Vương, bản hợp đồng rất quan trọng trên bàn anh sao không tìm thấy đâu thế?",
+                "answerChinese": "我刚才还看到呢，好像被谁拿去楼上会议室了吧。",
+                "answerPinyin": "Wǒ gāngcái hái kàn dào ne, hǎoxiàng bèi shéi ná qù lóushàng huìyìshì le ba.",
+                "answerMeaning": "Vừa nãy tôi vẫn còn nhìn thấy mà, hình như bị ai đó mang lên phòng họp tầng trên rồi thì phải."
+            },
+            {
+                "word": "重要",
+                "type": "adjective",
+                "pinyin": "zhòngyào",
+                "meaning": "quan trọng",
+                "example": "李姐，你刚才放进包里的那个白色本子是什么？",
+                "examplePinyin": "Lǐ jiě, nǐ gāngcái fàng jìn bāo lǐ de nàge báisè běnzi shì shénme?",
+                "exampleMeaning": "Chị Lý, quyển sổ màu trắng vừa nãy chị bỏ vào túi là gì thế?",
+                "answerChinese": "里面写着明天开会要用的重要资料，千万不能丢在什么地方。",
+                "answerPinyin": "Lǐmiàn xiězhe míngtiān kāihuì yào yòng de zhòngyào zīliào, qiānwàn bù néng diū zài shénme dìfang.",
+                "answerMeaning": "Bên trong ghi chép tài liệu quan trọng cần dùng cho cuộc họp ngày mai, tuyệt đối không được để mất ở đâu đó."
+            },
+            {
+                "word": "着急",
+                "type": "adjective",
+                "pinyin": "zháojí",
+                "meaning": "lo lắng, sốt ruột",
+                "example": "小李，你怎么看上去这么着急？发生什么事了吗？",
+                "examplePinyin": "Xiǎo Lǐ, nǐ zěnme kàn shàngqu zhème zháojí? Fāshēng shénme shì le ma?",
+                "exampleMeaning": "Tiểu Lý, sao trông bạn sốt ruột thế? Có chuyện gì xảy ra à?",
+                "answerChinese": "明天就要出国出差了，我刚才突然发现护照不见了，好像丢在哪儿了。",
+                "answerPinyin": "Míngtiān jiùyào chūguó chūchāi le, wǒ gāngcái tūrán fāxiàn hùzhào bújiàn le, hǎoxiàng diū zài nǎr le.",
+                "answerMeaning": "Ngày mai đã phải ra nước ngoài công tác rồi, vừa nãy tôi đột nhiên phát hiện hộ chiếu không thấy đâu, hình như mất ở đâu đó rồi."
+            },
+            {
+                "word": "护照",
+                "type": "noun",
+                "pinyin": "hùzhào",
+                "meaning": "hộ chiếu",
+                "example": "出发去机场之前，你检查好要带的护照和文件了吗？",
+                "examplePinyin": "Chūfā qù jīchǎng zhīqián, nǐ jiǎnchá hǎo yào dài de hùzhào hé wénjiàn le ma?",
+                "exampleMeaning": "Trước khi xuất phát ra sân bay, bạn đã kiểm tra kỹ hộ chiếu và tài liệu cần mang theo chưa?",
+                "answerChinese": "检查好了，护照就放在这个小包里，应该不会丢在什么地方。",
+                "answerPinyin": "Jiǎnchá hǎo le, hùzhào jiù fàng zài zhège xiǎo bāo lǐ, yīnggāi bú huì diū zài shénme dìfang.",
+                "answerMeaning": "Kiểm tra xong rồi, hộ chiếu để ngay trong chiếc túi nhỏ này, chắc sẽ không bị rơi mất ở chỗ nào đâu."
+            },
+            {
+                "word": "服务台",
+                "type": "noun",
+                "pinyin": "fúwùtái",
+                "meaning": "quầy dịch vụ, quầy hỗ trợ",
+                "example": "我的黑色行李箱找不到了，我们现在应该去哪儿问一下？",
+                "examplePinyin": "Wǒ de hēisè xínglixiāng zhǎo bu dào le, wǒmen xiànzài yīnggāi qù nǎr wèn yíxià?",
+                "exampleMeaning": "Va li màu đen của tôi tìm không thấy nữa, bây giờ chúng ta nên ra đâu hỏi thử?",
+                "answerChinese": "别着急，我们先去前面那个站着两位工作人员的服务台问问吧。",
+                "answerPinyin": "Bié zháojí, wǒmen xiān qù qiánmiàn nàge zhànzhe liǎng wèi gōngzuò rényuán de fúwùtái wènwen ba.",
+                "answerMeaning": "Đừng sốt ruột, chúng ta ra quầy dịch vụ phía trước có hai nhân viên đang đứng hỏi thử trước đi."
+            },
+            {
+                "word": "应该",
+                "type": "verb",
+                "pinyin": "yīnggāi",
+                "meaning": "nên, phải",
+                "example": "我刚才发现手机好像忘在出租车上了，现在应该怎么办？",
+                "examplePinyin": "Wǒ gāngcái fāxiàn shǒujī hǎoxiàng wàng zài chūzūchē shàng le, xiànzài yīnggāi zěnme bàn?",
+                "exampleMeaning": "Vừa nãy tôi phát hiện điện thoại hình như để quên trên taxi rồi, bây giờ phải làm sao đây?",
+                "answerChinese": "你先别着急，我们赶紧找谁帮忙查一下订单号码吧。",
+                "answerPinyin": "Nǐ xiān bié zháojí, wǒmen gǎnjǐn zhǎo shéi bāngmáng chá yíxià dìngdān hàomǎ ba.",
+                "answerMeaning": "Bạn đừng lo lắng vội, chúng ta mau tìm ai đó giúp tra thử mã đơn đặt xe đi."
+            },
+            {
+                "word": "站",
+                "type": "verb",
+                "pinyin": "zhàn",
+                "meaning": "đứng",
+                "example": "照片里站在会议室门口中间的那个高个子男生是谁？",
+                "examplePinyin": "Zhàopiàn lǐ zhàn zài huìyìshì ménkǒu zhōngjiān de nàge gāogèzi nánshēng shì shéi?",
+                "exampleMeaning": "Bạn nam cao ráo đứng chính giữa cửa phòng họp trong bức ảnh là ai thế?",
+                "answerChinese": "他是我们部门新来的技术员，看上去好像刚毕业，非常年轻。",
+                "answerPinyin": "Tā shì wǒmen bùmén xīn lái de jìshùyuán, kàn shàngqu hǎoxiàng gāng bìyè, fēicháng niánqīng.",
+                "answerMeaning": "Cậu ấy là nhân viên kỹ thuật mới tới bộ phận chúng ta, trông hình như vừa mới tốt nghiệp, rất trẻ."
+            },
+            {
+                "word": "中间",
+                "type": "noun",
+                "pinyin": "zhōngjiān",
+                "meaning": "ở giữa, chính giữa",
+                "example": "去年拍的公司照片里，站在中间的那位女经理是谁？",
+                "examplePinyin": "Qùnián pāi de gōngsī zhàopiàn lǐ, zhàn zài zhōngjiān de nà wèi nǚ jīnglǐ shì shéi?",
+                "exampleMeaning": "Trong bức ảnh công ty chụp năm ngoái, vị nữ quản lý đứng ở giữa kia là ai thế?",
+                "answerChinese": "她是我们公司的市场部经理，虽然看上去很年轻，但是工作经验非常丰富。",
+                "answerPinyin": "Tā shì wǒmen gōngsī de shìchǎngbù jīnglǐ, suīrán kàn shàngqu hěn niánqīng, dànshì gōngzuò jīngyàn fēicháng fēngfù.",
+                "answerMeaning": "Cô ấy là trưởng phòng marketing công ty chúng ta, tuy trông rất trẻ nhưng kinh nghiệm làm việc rất dày dặn."
+            },
+            {
+                "word": "短",
+                "type": "adjective",
+                "pinyin": "duǎn",
+                "meaning": "ngắn",
+                "example": "今天来公司谈工作的那位客户，你记得她长什么样吗？",
+                "examplePinyin": "Jīntiān lái gōngsī tán gōngzuò de nà wèi kèhù, nǐ jìde tā zhǎng shénme yàng ma?",
+                "exampleMeaning": "Vị khách hàng hôm nay đến công ty trao đổi công việc, bạn còn nhớ cô ấy trông thế nào không?",
+                "answerChinese": "我记得她是留着短头发的那个瘦瘦的年轻人，看起来非常精神。",
+                "answerPinyin": "Wǒ jìde tā shì liúzhe duǎn tóufa de nàge shòushòu de niánqīngrén, kàn qǐlái fēicháng jīngshen.",
+                "answerMeaning": "Tôi nhớ cô ấy là người trẻ gầy gầy để tóc ngắn kia, trông rất năng động và tươi tỉnh."
+            },
+            {
+                "word": "头发",
+                "type": "noun",
+                "pinyin": "tóufa",
+                "meaning": "tóc",
+                "example": "刚才坐在服务台旁边等经理的那位长头发女士是哪位客户？",
+                "examplePinyin": "Gāngcái zuò zài fúwùtái pángbiān děng jīnglǐ de nà wèi cháng tóufa nǚshì shì nǎ wèi kèhù?",
+                "exampleMeaning": "Vị nữ khách tóc dài vừa nãy ngồi bên cạnh quầy dịch vụ đợi quản lý là khách hàng nào thế?",
+                "answerChinese": "她不是客户，是我们新请来的翻译，今天刚来公司报到。",
+                "answerPinyin": "Tā bú shì kèhù, shì wǒmen xīn qǐng lái de fānyì, jīntiān gāng lái gōngsī bàodào.",
+                "answerMeaning": "Cô ấy không phải khách hàng đâu, là phiên dịch viên công ty mới tuyển, hôm nay vừa mới tới trình diện."
+            },
+            {
+                "word": "年轻",
+                "type": "adjective",
+                "pinyin": "niánqīng",
+                "meaning": "trẻ, trẻ tuổi",
+                "example": "我们部门新来的那位经理看上去很年轻，大概多大了？",
+                "examplePinyin": "Wǒmen bùmén xīn lái de nà wèi jīnglǐ kàn shàngqu hěn niánqīng, dàgài duō dà le?",
+                "exampleMeaning": "Vị quản lý mới tới bộ phận chúng ta trông rất trẻ, khoảng bao nhiêu tuổi rồi?",
+                "answerChinese": "他今年好像才二十八岁吧，虽然年轻，但是做事非常认真。",
+                "answerPinyin": "Tā jīnnián hǎoxiàng cái èrshíbā suì ba, suīrán niánqīng, dànshì zuòshì fēicháng rènzhēn.",
+                "answerMeaning": "Anh ấy năm nay hình như mới 28 tuổi thôi, tuy trẻ tuổi nhưng làm việc rất nghiêm túc."
+            },
+            {
+                "word": "发现",
+                "type": "verb",
+                "pinyin": "fāxiàn",
+                "meaning": "phát hiện",
+                "example": "刚才开会的时候，小张是不是发现了文件里的什么问题？",
+                "examplePinyin": "Gāngcái kāihuì de shíhou, Xiǎo Zhāng shì bu shì fāxiàn le wénjiàn lǐ de shénme wèntí?",
+                "exampleMeaning": "Lúc họp vừa nãy, Tiểu Trương có phải đã phát hiện ra vấn đề gì đó trong tài liệu không?",
+                "answerChinese": "是的，她发现少了一页重要的数据，好像是谁忘打印了吧。",
+                "answerPinyin": "Shì de, tā fāxiàn shǎo le yí yè zhòngyào de shùjù, hǎoxiàng shì shéi wàng dǎyìn le ba.",
+                "answerMeaning": "Đúng vậy, cô ấy phát hiện bị thiếu mất một trang số liệu quan trọng, hình như là ai đó quên in rồi thì phải."
+            },
+            {
+                "word": "不见",
+                "type": "verb",
+                "pinyin": "bújiàn",
+                "meaning": "không thấy, biến mất",
+                "example": "不好意思，你刚才看到我放在桌上的蓝色文件袋了吗？突然不见了！",
+                "examplePinyin": "Bù hǎoyìsi, nǐ gāngcái kàn dào wǒ fàng zài zhuō shàng de lánsè wénjiàndài le ma? Tūrán bújiàn le!",
+                "exampleMeaning": "Xin lỗi, bạn vừa nãy có thấy túi đựng tài liệu màu xanh dương tôi để trên bàn không? Tự nhiên không thấy đâu nữa!",
+                "answerChinese": "别着急，刚才好像被谁拿去经理办公室了，你去那儿找找吧。",
+                "answerPinyin": "Bié zháojí, gāngcái hǎoxiàng bèi shéi ná qù jīnglǐ bàngōngshì le, nǐ qù nàr zhǎozhao ba.",
+                "answerMeaning": "Đừng lo lắng, vừa nãy hình như bị ai đó mang tới văn phòng quản lý rồi, bạn qua đó tìm thử xem."
+            },
+            {
+                "word": "带",
+                "type": "verb",
+                "pinyin": "dài",
+                "meaning": "mang theo, dẫn theo",
+                "example": "明天去机场接外国客户的时候，我们需要带什么东西吗？",
+                "examplePinyin": "Míngtiān qù jīchǎng jiē wàiguó kèhù de shíhou, wǒmen xūyào dài shénme dōngxi ma?",
+                "exampleMeaning": "Ngày mai khi ra sân bay đón khách hàng nước ngoài, chúng ta cần mang theo những gì không?",
+                "answerChinese": "你带上公司资料和写着客户名字的牌子，再带张他的照片吧。",
+                "answerPinyin": "Nǐ dài shang gōngsī zīliào hé xiězhe kèhù míngzi de páizi, zài dài zhāng tā de zhàopiàn ba.",
+                "answerMeaning": "Bạn mang theo tài liệu công ty và bảng tên khách hàng, cầm thêm một tấm ảnh của ông ấy nữa nhé."
+            },
+            {
+                "word": "帮助",
+                "type": "verb",
+                "pinyin": "bāngzhù",
+                "meaning": "giúp đỡ",
+                "example": "你一个人搬这么多行李箱去楼上，需要我找谁来帮助你吗？",
+                "examplePinyin": "Nǐ yí gè rén bān zhème duō xínglixiāng qù lóushàng, xūyào wǒ zhǎo shéi lái bāngzhù nǐ ma?",
+                "exampleMeaning": "Một mình bạn bê chừng này va li lên lầu, có cần tôi tìm ai đó tới giúp bạn không?",
+                "answerChinese": "谢谢你，有你帮助我就够了，要是太重的话我们再叫个同事吧。",
+                "answerPinyin": "Xièxie nǐ, yǒu nǐ bāngzhù wǒ jiù gòu le, yàoshi tài zhòng de huà wǒmen zài jiào gè tóngshì ba.",
+                "answerMeaning": "Cảm ơn bạn, có bạn giúp tôi là đủ rồi, nếu nặng quá thì chúng ta gọi thêm đồng nghiệp nhé."
+            },
+            {
+                "word": "照片",
+                "type": "noun",
+                "pinyin": "zhàopiàn",
+                "meaning": "ảnh, bức ảnh",
+                "example": "你手机里有新来的员工小刘的照片吗？我一会儿要去门口接她。",
+                "examplePinyin": "Nǐ shǒujī lǐ yǒu xīn lái de yuángōng Xiǎo Liú de zhàopiàn ma? Wǒ yíhuìr yào qù ménkǒu jiē tā.",
+                "exampleMeaning": "Trong điện thoại bạn có ảnh của nhân viên mới Tiểu Lưu không? Lát nữa tôi phải ra cổng đón cô ấy.",
+                "answerChinese": "有啊，就是这张，站在前面那个穿着白衬衫的短头发女孩儿就是她。",
+                "answerPinyin": "Yǒu a, jiùshì zhè zhāng, zhàn zài qiánmiàn nàge chuānzhe bái chènshān de duǎn tóufa nǚháir jiùshì tā.",
+                "answerMeaning": "Có chứ, chính là tấm này, cô gái tóc ngắn mặc áo sơ mi trắng đứng phía trước kia chính là cô ấy."
+            },
+            {
+                "word": "仔细",
+                "type": "adjective",
+                "pinyin": "zǐxì",
+                "meaning": "kỹ càng, cẩn thận"
+            },
+            {
+                "word": "留",
+                "type": "verb",
+                "pinyin": "liú",
+                "meaning": "để (tóc), lưu lại"
+            },
+            {
+                "word": "确实",
+                "type": "adverb",
+                "pinyin": "quèshí",
+                "meaning": "đúng là, quả thực"
+            },
+            {
+                "word": "不过",
+                "type": "conjunction",
+                "pinyin": "búguò",
+                "meaning": "nhưng, tuy nhiên"
+            },
+            {
+                "word": "精神",
+                "type": "adjective",
+                "pinyin": "jīngshen",
+                "meaning": "tươi tỉnh, nhanh nhẹn, tràn đầy năng lượng"
+            },
+            {
+                "word": "报到",
+                "type": "verb",
+                "pinyin": "bàodào",
+                "meaning": "trình diện, đến nhận việc"
+            },
+            {
+                "word": "员工",
+                "type": "noun",
+                "pinyin": "yuángōng",
+                "meaning": "nhân viên"
+            },
+            {
+                "word": "大概",
+                "type": "adverb",
+                "pinyin": "dàgài",
+                "meaning": "khoảng chừng, đại khái"
+            },
+            {
+                "word": "容易",
+                "type": "adjective",
+                "pinyin": "róngyì",
+                "meaning": "dễ, dễ dàng"
+            },
+            {
+                "word": "认出来",
+                "type": "verb phrase",
+                "pinyin": "rèn chūlái",
+                "meaning": "nhận ra"
+            },
+            {
+                "word": "怕",
+                "type": "verb",
+                "pinyin": "pà",
+                "meaning": "sợ, e rằng"
+            },
+            {
+                "word": "左右",
+                "type": "noun",
+                "pinyin": "zuǒyòu",
+                "meaning": "khoảng chừng, xấp xỉ"
+            },
+            {
+                "word": "挺",
+                "type": "adverb",
+                "pinyin": "tǐng",
+                "meaning": "khá, rất"
+            },
+            {
+                "word": "为了",
+                "type": "preposition",
+                "pinyin": "wèile",
+                "meaning": "để, vì"
+            },
+            {
+                "word": "项目",
+                "type": "noun",
+                "pinyin": "xiàngmù",
+                "meaning": "dự án"
+            },
+            {
+                "word": "劝",
+                "type": "verb",
+                "pinyin": "quàn",
+                "meaning": "khuyên"
+            },
+            {
+                "word": "出口",
+                "type": "noun",
+                "pinyin": "chūkǒu",
+                "meaning": "lối ra, cửa ra"
+            },
+            {
+                "word": "一直",
+                "type": "adverb",
+                "pinyin": "yìzhí",
+                "meaning": "luôn, suốt"
+            },
+            {
+                "word": "出差",
+                "type": "verb",
+                "pinyin": "chūchāi",
+                "meaning": "đi công tác"
+            },
+            {
+                "word": "想起",
+                "type": "verb",
+                "pinyin": "xiǎngqǐ",
+                "meaning": "nhớ ra"
+            },
+            {
+                "word": "装",
+                "type": "verb",
+                "pinyin": "zhuāng",
+                "meaning": "đựng, chứa"
+            },
+            {
+                "word": "合同",
+                "type": "noun",
+                "pinyin": "hétong",
+                "meaning": "hợp đồng"
+            },
+            {
+                "word": "寄",
+                "type": "verb",
+                "pinyin": "jì",
+                "meaning": "gửi (bưu phẩm, thư)"
+            },
+            {
+                "word": "前台",
+                "type": "noun",
+                "pinyin": "qiántái",
+                "meaning": "quầy lễ tân, lễ tân"
+            },
+            {
+                "word": "签收",
+                "type": "verb",
+                "pinyin": "qiānshōu",
+                "meaning": "ký nhận"
+            },
+            {
+                "word": "查",
+                "type": "verb",
+                "pinyin": "chá",
+                "meaning": "tra, kiểm tra"
+            },
+            {
+                "word": "托运",
+                "type": "verb",
+                "pinyin": "tuōyùn",
+                "meaning": "ký gửi (hành lý)"
+            },
+            {
+                "word": "行李单",
+                "type": "noun",
+                "pinyin": "xínglidān",
+                "meaning": "phiếu gửi hành lý"
+            },
+            {
+                "word": "份",
+                "type": "measure word",
+                "pinyin": "fèn",
+                "meaning": "bản, phần (lượng từ cho hợp đồng, tài liệu)"
+            },
+            {
+                "word": "被",
+                "type": "preposition",
+                "pinyin": "bèi",
+                "meaning": "bị, được (câu bị động)"
+            },
+            {
+                "word": "资料",
+                "type": "noun",
+                "pinyin": "zīliào",
+                "meaning": "tài liệu"
+            },
+            {
+                "word": "千万",
+                "type": "adverb",
+                "pinyin": "qiānwàn",
+                "meaning": "nhất định, tuyệt đối"
+            },
+            {
+                "word": "发生",
+                "type": "verb",
+                "pinyin": "fāshēng",
+                "meaning": "xảy ra"
+            },
+            {
+                "word": "突然",
+                "type": "adverb",
+                "pinyin": "tūrán",
+                "meaning": "đột nhiên, bất ngờ"
+            },
+            {
+                "word": "出发",
+                "type": "verb",
+                "pinyin": "chūfā",
+                "meaning": "xuất phát, lên đường"
+            },
+            {
+                "word": "之前",
+                "type": "noun",
+                "pinyin": "zhīqián",
+                "meaning": "trước khi"
+            },
+            {
+                "word": "检查",
+                "type": "verb",
+                "pinyin": "jiǎnchá",
+                "meaning": "kiểm tra"
+            },
+            {
+                "word": "文件",
+                "type": "noun",
+                "pinyin": "wénjiàn",
+                "meaning": "tài liệu, văn bản"
+            },
+            {
+                "word": "工作人员",
+                "type": "noun",
+                "pinyin": "gōngzuò rényuán",
+                "meaning": "nhân viên làm việc, nhân viên phục vụ"
+            },
+            {
+                "word": "出租车",
+                "type": "noun",
+                "pinyin": "chūzūchē",
+                "meaning": "xe taxi"
+            },
+            {
+                "word": "赶紧",
+                "type": "adverb",
+                "pinyin": "gǎnjǐn",
+                "meaning": "mau chóng, khẩn trương"
+            },
+            {
+                "word": "订单",
+                "type": "noun",
+                "pinyin": "dìngdān",
+                "meaning": "đơn hàng, đơn đặt xe"
+            },
+            {
+                "word": "高个子",
+                "type": "noun",
+                "pinyin": "gāogèzi",
+                "meaning": "người cao, dáng cao"
+            },
+            {
+                "word": "男生",
+                "type": "noun",
+                "pinyin": "nánshēng",
+                "meaning": "bạn nam, chàng trai"
+            },
+            {
+                "word": "部门",
+                "type": "noun",
+                "pinyin": "bùmén",
+                "meaning": "bộ phận, phòng ban"
+            },
+            {
+                "word": "技术员",
+                "type": "noun",
+                "pinyin": "jìshùyuán",
+                "meaning": "nhân viên kỹ thuật"
+            },
+            {
+                "word": "毕业",
+                "type": "verb",
+                "pinyin": "bìyè",
+                "meaning": "tốt nghiệp"
+            },
+            {
+                "word": "拍",
+                "type": "verb",
+                "pinyin": "pāi",
+                "meaning": "chụp (ảnh)"
+            },
+            {
+                "word": "市场部",
+                "type": "noun",
+                "pinyin": "shìchǎngbù",
+                "meaning": "phòng marketing"
+            },
+            {
+                "word": "经验",
+                "type": "noun",
+                "pinyin": "jīngyàn",
+                "meaning": "kinh nghiệm"
+            },
+            {
+                "word": "丰富",
+                "type": "adjective",
+                "pinyin": "fēngfù",
+                "meaning": "phong phú, dày dặn"
+            },
+            {
+                "word": "谈",
+                "type": "verb",
+                "pinyin": "tán",
+                "meaning": "bàn, trao đổi"
+            },
+            {
+                "word": "翻译",
+                "type": "noun",
+                "pinyin": "fānyì",
+                "meaning": "phiên dịch viên"
+            },
+            {
+                "word": "才",
+                "type": "adverb",
+                "pinyin": "cái",
+                "meaning": "mới (nhấn mạnh muộn hoặc số lượng nhỏ)"
+            },
+            {
+                "word": "认真",
+                "type": "adjective",
+                "pinyin": "rènzhēn",
+                "meaning": "nghiêm túc, chăm chỉ"
+            },
+            {
+                "word": "页",
+                "type": "measure word",
+                "pinyin": "yè",
+                "meaning": "trang"
+            },
+            {
+                "word": "数据",
+                "type": "noun",
+                "pinyin": "shùjù",
+                "meaning": "số liệu"
+            },
+            {
+                "word": "打印",
+                "type": "verb",
+                "pinyin": "dǎyìn",
+                "meaning": "in ấn"
+            },
+            {
+                "word": "蓝色",
+                "type": "noun",
+                "pinyin": "lánsè",
+                "meaning": "màu xanh dương"
+            },
+            {
+                "word": "文件袋",
+                "type": "noun",
+                "pinyin": "wénjiàndài",
+                "meaning": "túi đựng tài liệu"
+            },
+            {
+                "word": "需要",
+                "type": "verb",
+                "pinyin": "xūyào",
+                "meaning": "cần"
+            },
+            {
+                "word": "牌子",
+                "type": "noun",
+                "pinyin": "páizi",
+                "meaning": "bảng, biển tên"
+            },
+            {
+                "word": "搬",
+                "type": "verb",
+                "pinyin": "bān",
+                "meaning": "bê, khuân, chuyển"
+            },
+            {
+                "word": "够",
+                "type": "verb",
+                "pinyin": "gòu",
+                "meaning": "đủ"
+            },
+            {
+                "word": "要是",
+                "type": "conjunction",
+                "pinyin": "yàoshi",
+                "meaning": "nếu, nếu như"
+            },
+            {
+                "word": "重",
+                "type": "adjective",
+                "pinyin": "zhòng",
+                "meaning": "nặng"
+            },
+            {
+                "word": "衬衫",
+                "type": "noun",
+                "pinyin": "chènshān",
+                "meaning": "áo sơ mi"
+            }
+        ]
+    }
+]
