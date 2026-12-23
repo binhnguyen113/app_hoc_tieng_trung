@@ -561,12 +561,6 @@
                 "meaning": "nhân viên làm việc, nhân viên phục vụ"
             },
             {
-                "word": "出租车",
-                "type": "noun",
-                "pinyin": "chūzūchē",
-                "meaning": "xe taxi"
-            },
-            {
                 "word": "赶紧",
                 "type": "adverb",
                 "pinyin": "gǎnjǐn",
@@ -583,18 +577,6 @@
                 "type": "noun",
                 "pinyin": "gāogèzi",
                 "meaning": "người cao, dáng cao"
-            },
-            {
-                "word": "男生",
-                "type": "noun",
-                "pinyin": "nánshēng",
-                "meaning": "bạn nam, chàng trai"
-            },
-            {
-                "word": "部门",
-                "type": "noun",
-                "pinyin": "bùmén",
-                "meaning": "bộ phận, phòng ban"
             },
             {
                 "word": "技术员",
@@ -727,6 +709,587 @@
                 "type": "noun",
                 "pinyin": "chènshān",
                 "meaning": "áo sơ mi"
+            }
+        ]
+    },
+    {
+        "topic": "Lesson 2",
+        "words": [
+            {
+                "word": "菜单",
+                "type": "noun",
+                "pinyin": "càidān",
+                "meaning": "thực đơn, menu",
+                "example": "服务员，麻烦把菜单拿给我看看，我们公司今天中午点什么菜？",
+                "examplePinyin": "Fúwùyuán, máfan bǎ càidān ná gěi wǒ kànkan, wǒmen gōngsī jīntiān zhōngwǔ diǎn shénme cài?",
+                "exampleMeaning": "Nhân viên phục vụ ơi, phiền mang thực đơn cho tôi xem một chút, trưa nay công ty chúng tôi gọi món gì đây?",
+                "answerChinese": "经理，您想点什么就点什么，这家饭馆的菜又便宜又好吃。",
+                "answerPinyin": "Jīnglǐ, nín xiǎng diǎn shénme jiù diǎn shénme, zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.",
+                "answerMeaning": "Giám đốc ơi, anh muốn gọi gì thì cứ gọi nấy, món ăn ở quán này vừa rẻ vừa ngon."
+            },
+            {
+                "word": "又",
+                "type": "adverb",
+                "pinyin": "yòu",
+                "meaning": "vừa... vừa...; lại",
+                "example": "今天上午开了三个小时会，你现在饿不饿、渴不渴？",
+                "examplePinyin": "Jīntiān shàngwǔ kāi le sān gè xiǎoshí huì, nǐ xiànzài è bu è, kě bu kě?",
+                "exampleMeaning": "Sáng nay họp suốt ba tiếng đồng hồ, bây giờ bạn có đói, có khát không?",
+                "answerChinese": "别提了，我现在又饿又渴，我们赶紧去点外卖吧。",
+                "answerPinyin": "Bié tí le, wǒ xiànzài yòu è yòu kě, wǒmen gǎnjǐn qù diǎn wàimài ba.",
+                "answerMeaning": "Đừng nhắc nữa, bây giờ tôi vừa đói vừa khát, chúng ta mau đi đặt đồ ăn giao tận nơi thôi."
+            },
+            {
+                "word": "饿",
+                "type": "adjective",
+                "pinyin": "è",
+                "meaning": "đói",
+                "example": "都已经下午一点半了，大家是不是都饿了？",
+                "examplePinyin": "Dōu yǐjīng xiàwǔ yì diǎn bàn le, dàjiā shì bu shì dōu è le?",
+                "exampleMeaning": "Đã một rưỡi chiều rồi, mọi người có phải đều đói rồi không?",
+                "answerChinese": "大家都饿坏了，随便吃什么都行，快点餐吧。",
+                "answerPinyin": "Dàjiā dōu è huài le, suíbiàn chī shénme dōu xíng, kuài diǎncān ba.",
+                "answerMeaning": "Mọi người đều đói lả rồi, ăn gì cũng được, mau gọi món đi."
+            },
+            {
+                "word": "渴",
+                "type": "adjective",
+                "pinyin": "kě",
+                "meaning": "khát",
+                "example": "刚谈完两个小时的项目，李经理是不是渴了？",
+                "examplePinyin": "Gāng tán wán liǎng gè xiǎoshí de xiàngmù, Lǐ jīnglǐ shì bu shì kě le?",
+                "exampleMeaning": "Vừa bàn xong dự án suốt hai tiếng, giám đốc Lý có phải khát nước rồi không?",
+                "answerChinese": "是啊，他又忙又渴，你快帮他拿杯饮料过去吧。",
+                "answerPinyin": "Shì a, tā yòu máng yòu kě, nǐ kuài bāng tā ná bēi yǐnliào guòqù ba.",
+                "answerMeaning": "Đúng vậy, anh ấy vừa bận vừa khát, bạn mau giúp anh ấy mang cốc đồ uống qua đó nhé."
+            },
+            {
+                "word": "客气",
+                "type": "adjective",
+                "pinyin": "kèqi",
+                "meaning": "khách sáo, lịch sự",
+                "example": "王经理，今天中午您请部门同事吃饭，大家都觉得太不好意思了。",
+                "examplePinyin": "Wáng jīnglǐ, jīntiān zhōngwǔ nín qǐng bùmén tóngshì chīfàn, dàjiā dōu juéde tài bù hǎoyìsi le.",
+                "exampleMeaning": "Giám đốc Vương, trưa nay anh mời đồng nghiệp trong bộ phận ăn cơm, mọi người đều thấy ngại quá.",
+                "answerChinese": "大家别客气，想吃什么就点什么，上个月大家辛苦了。",
+                "answerPinyin": "Dàjiā bié kèqi, xiǎng chī shénme jiù diǎn shénme, shàng gè yuè dàjiā xīnkǔ le.",
+                "answerMeaning": "Mọi người đừng khách sáo, muốn ăn gì thì cứ gọi nấy, tháng trước mọi người vất vả rồi."
+            },
+            {
+                "word": "饮料",
+                "type": "noun",
+                "pinyin": "yǐnliào",
+                "meaning": "đồ uống, nước giải khát",
+                "example": "下午开会要准备什么饮料？大家喜欢喝什么？",
+                "examplePinyin": "Xiàwǔ kāihuì yào zhǔnbèi shénme yǐnliào? Dàjiā xǐhuan hē shénme?",
+                "exampleMeaning": "Cuộc họp chiều nay cần chuẩn bị đồ uống gì? Mọi người thích uống gì?",
+                "answerChinese": "王经理喜欢喝什么，我就买什么；其实咖啡、茶、果汁，大家喝什么都行。",
+                "answerPinyin": "Wáng jīnglǐ xǐhuan hē shénme, wǒ jiù mǎi shénme; qíshí kāfēi, chá, guǒzhī, dàjiā hē shénme dōu xíng.",
+                "answerMeaning": "Giám đốc Vương thích uống gì thì tôi mua nấy; thật ra cà phê, trà hay nước ép, mọi người uống gì cũng được."
+            },
+            {
+                "word": "好久",
+                "type": "noun",
+                "pinyin": "hǎojiǔ",
+                "meaning": "lâu rồi, rất lâu",
+                "example": "好久没跟张经理一起吃午饭了，我们今天去上次那家饭馆吧？",
+                "examplePinyin": "Hǎojiǔ méi gēn Zhāng jīnglǐ yìqǐ chī wǔfàn le, wǒmen jīntiān qù shàng cì nà jiā fànguǎn ba?",
+                "exampleMeaning": "Lâu rồi không ăn trưa cùng giám đốc Trương, hôm nay chúng ta đến quán cơm lần trước nhé?",
+                "answerChinese": "好啊，你定在哪儿，我们就去哪儿，那里的菜一直很不错。",
+                "answerPinyin": "Hǎo a, nǐ dìng zài nǎr, wǒmen jiù qù nǎr, nàlǐ de cài yìzhí hěn búcuò.",
+                "answerMeaning": "Được chứ, bạn chọn ở đâu thì chúng ta đi đến đó, món ăn ở đó trước giờ luôn rất ổn."
+            },
+            {
+                "word": "服务",
+                "type": "verb",
+                "pinyin": "fúwù",
+                "meaning": "phục vụ",
+                "example": "上次客户来公司吃饭的那家饭馆怎么样？服务好不好？",
+                "examplePinyin": "Shàng cì kèhù lái gōngsī chīfàn de nà jiā fànguǎn zěnmeyàng? Fúwù hǎo bu hǎo?",
+                "exampleMeaning": "Quán ăn lần trước khách hàng đến công ty ăn thế nào? Phục vụ có tốt không?",
+                "answerChinese": "那里又干净又安静，服务员服务得也很热情，下次还可以再去。",
+                "answerPinyin": "Nàlǐ yòu gānjìng yòu ānjìng, fúwùyuán fúwù de yě hěn rèqíng, xià cì hái kěyǐ zài qù.",
+                "answerMeaning": "Chỗ đó vừa sạch sẽ vừa yên tĩnh, nhân viên phục vụ cũng rất nhiệt tình, lần sau lại có thể tới tiếp."
+            },
+            {
+                "word": "员",
+                "type": "noun",
+                "pinyin": "yuán",
+                "meaning": "viên, nhân viên (từ tố tạo danh từ chỉ người, vd: 服务员, 外卖员, 员工)",
+                "example": "刚才把外卖送到楼下的外卖员服务怎么样？",
+                "examplePinyin": "Gāngcái bǎ wàimài sòng dào lóuxià de wàimàiyuán fúwù zěnmeyàng?",
+                "exampleMeaning": "Nhân viên giao đồ ăn vừa nãy mang đồ xuống lầu phục vụ thế nào?",
+                "answerChinese": "这个外卖员又准时又热情，以后哪家店有他这样的员工，我都愿意点。",
+                "answerPinyin": "Zhège wàimàiyuán yòu zhǔnshí yòu rèqíng, yǐhòu nǎ jiā diàn yǒu tā zhèyàng de yuángōng, wǒ dōu yuànyì diǎn.",
+                "answerMeaning": "Nhân viên giao hàng này vừa đúng giờ vừa nhiệt tình, sau này quán nào có nhân viên như anh ấy tôi cũng sẵn sàng đặt."
+            },
+            {
+                "word": "双",
+                "type": "measure word",
+                "pinyin": "shuāng",
+                "meaning": "đôi (lượng từ cho đũa, giày...)",
+                "example": "小李，部门聚餐要准备几双筷子？",
+                "examplePinyin": "Xiǎo Lǐ, bùmén jùcān yào zhǔnbèi jǐ shuāng kuàizi?",
+                "exampleMeaning": "Tiểu Lý, bữa liên hoan bộ phận cần chuẩn bị mấy đôi đũa?",
+                "answerChinese": "桌上放着十二双筷子，谁来了都够用，不用再拿了。",
+                "answerPinyin": "Zhuō shàng fàngzhe shí'èr shuāng kuàizi, shéi lái le dōu gòu yòng, búyòng zài ná le.",
+                "answerMeaning": "Trên bàn đang để sẵn mười hai đôi đũa, ai đến cũng đủ dùng, không cần lấy thêm nữa đâu."
+            },
+            {
+                "word": "筷子",
+                "type": "noun",
+                "pinyin": "kuàizi",
+                "meaning": "đũa",
+                "example": "今天来的那位外国客户会用筷子吗？",
+                "examplePinyin": "Jīntiān lái de nà wèi wàiguó kèhù huì yòng kuàizi ma?",
+                "exampleMeaning": "Vị khách hàng nước ngoài đến hôm nay có biết dùng đũa không?",
+                "answerChinese": "他什么都会用，筷子和勺子都用得很好，一点儿也不用担心。",
+                "answerPinyin": "Tā shénme dōu huì yòng, kuàizi hé sháozi dōu yòng de hěn hǎo, yìdiǎnr yě búyòng dānxīn.",
+                "answerMeaning": "Ông ấy gì cũng biết dùng, đũa và thìa đều dùng rất thành thạo, chẳng cần lo lắng chút nào."
+            },
+            {
+                "word": "勺子",
+                "type": "noun",
+                "pinyin": "sháozi",
+                "meaning": "thìa, muỗng",
+                "example": "不好意思，我们点了汤和蛋糕，您能帮我们拿几个勺子吗？",
+                "examplePinyin": "Bù hǎoyìsi, wǒmen diǎn le tāng hé dàngāo, nín néng bāng wǒmen ná jǐ gè sháozi ma?",
+                "exampleMeaning": "Xin lỗi, chúng tôi gọi súp và bánh ngọt, anh có thể giúp chúng tôi lấy vài cái thìa không?",
+                "answerChinese": "没问题，我马上送过去，您还需要什么，我就给您拿什么。",
+                "answerPinyin": "Méi wèntí, wǒ mǎshàng sòng guòqù, nín hái xūyào shénme, wǒ jiù gěi nín ná shénme.",
+                "answerMeaning": "Không vấn đề gì, tôi mang qua ngay, anh còn cần gì thì tôi lấy nấy cho anh."
+            },
+            {
+                "word": "碗",
+                "type": "noun",
+                "pinyin": "wǎn",
+                "meaning": "bát, chén",
+                "example": "茶水间的柜子里怎么放着这么多碗？",
+                "examplePinyin": "Cháshuǐjiān de guìzi lǐ zěnme fàngzhe zhème duō wǎn?",
+                "exampleMeaning": "Trong tủ khu vực pantry sao lại để nhiều bát thế?",
+                "answerChinese": "这些碗又干净又漂亮，哪个部门开会喝汤都能用。",
+                "answerPinyin": "Zhèxiē wǎn yòu gānjìng yòu piàoliang, nǎge bùmén kāihuì hē tāng dōu néng yòng.",
+                "answerMeaning": "Mấy chiếc bát này vừa sạch sẽ vừa đẹp mắt, bộ phận nào họp hành ăn súp cũng đều dùng được."
+            },
+            {
+                "word": "马上",
+                "type": "adverb",
+                "pinyin": "mǎshàng",
+                "meaning": "ngay lập tức",
+                "example": "服务员，我们还有十五分钟就要开会了，菜什么时候能好？",
+                "examplePinyin": "Fúwùyuán, wǒmen hái yǒu shíwǔ fēnzhōng jiùyào kāihuì le, cài shénme shíhou néng hǎo?",
+                "exampleMeaning": "Phục vụ ơi, chúng tôi còn 15 phút nữa là phải họp rồi, khi nào món ăn xong thế?",
+                "answerChinese": "您别着急，厨师做好了什么，我就马上送什么上来。",
+                "answerPinyin": "Nín bié zháojí, chúshī zuò hǎo le shénme, wǒ jiù mǎshàng sòng shénme shànglái.",
+                "answerMeaning": "Anh đừng sốt ruột, đầu bếp làm xong món nào thì tôi mang ngay món đó lên."
+            },
+            {
+                "word": "热情",
+                "type": "adjective",
+                "pinyin": "rèqíng",
+                "meaning": "nhiệt tình",
+                "example": "上次我们接待客户的那个酒店服务怎么样？",
+                "examplePinyin": "Shàng cì wǒmen jiēdài kèhù de nàge jiǔdiàn fúwù zěnmeyàng?",
+                "exampleMeaning": "Dịch vụ của khách sạn lần trước chúng ta tiếp đón khách hàng thế nào?",
+                "answerChinese": "那里的服务员又热情又仔细，哪位客户去了都觉得很满意。",
+                "answerPinyin": "Nàlǐ de fúwùyuán yòu rèqíng yòu zǐxì, nǎ wèi kèhù qù le dōu juéde hěn mǎnyì.",
+                "answerMeaning": "Nhân viên ở đó vừa nhiệt tình vừa chu đáo, vị khách nào đến cũng thấy rất hài lòng."
+            },
+            {
+                "word": "尝",
+                "type": "verb",
+                "pinyin": "cháng",
+                "meaning": "nếm, thử",
+                "example": "这是市场部同事带来的北京点心，王经理要不要尝一下？",
+                "examplePinyin": "Zhè shì shìchǎngbù tóngshì dài lái de Běijīng diǎnxin, Wáng jīnglǐ yào bu yào cháng yíxià?",
+                "exampleMeaning": "Đây là bánh ngọt Bắc Kinh đồng nghiệp phòng marketing mang tới, giám đốc Vương có muốn nếm thử không?",
+                "answerChinese": "好啊，你买什么我就尝什么，看起来又好吃又精致。",
+                "answerPinyin": "Hǎo a, nǐ mǎi shénme wǒ jiù cháng shénme, kàn qǐlái yòu hǎochī yòu jīngzhì.",
+                "answerMeaning": "Được chứ, bạn mua gì thì tôi nếm nấy, trông vừa ngon mắt vừa tinh tế."
+            },
+            {
+                "word": "记",
+                "type": "verb",
+                "pinyin": "jì",
+                "meaning": "ghi chép, ghi lại; nhớ",
+                "example": "大家想点的饮料和菜太多了，你记清楚了吗？",
+                "examplePinyin": "Dàjiā xiǎng diǎn de yǐnliào hé cài tài duō le, nǐ jì qīngchu le ma?",
+                "exampleMeaning": "Đồ uống và món ăn mọi người muốn gọi nhiều quá, bạn ghi rõ ràng hết chưa?",
+                "answerChinese": "放心吧，经理说什么，我就记什么，肯定不会记错。",
+                "answerPinyin": "Fàngxīn ba, jīnglǐ shuō shénme, wǒ jiù jì shénme, kěndìng bú huì jì cuò.",
+                "answerMeaning": "Yên tâm đi, giám đốc nói gì thì tôi ghi nấy, chắc chắn sẽ không ghi nhầm."
+            },
+            {
+                "word": "用",
+                "type": "verb",
+                "pinyin": "yòng",
+                "meaning": "dùng, sử dụng",
+                "example": "这次招待客户，茶水间里哪种杯子都可以用吗？",
+                "examplePinyin": "Zhè cì zhāodài kèhù, cháshuǐjiān lǐ nǎ zhǒng bēizi dōu kěyǐ yòng ma?",
+                "exampleMeaning": "Lần này tiếp đãi khách hàng, trong pantry loại cốc nào cũng dùng được à?",
+                "answerChinese": "对，新的杯子又干净又好看，客户想用哪个，就用哪个。",
+                "answerPinyin": "Duì, xīn de bēizi yòu gānjìng yòu hǎokàn, kèhù xiǎng yòng nǎge, jiù yòng nǎge.",
+                "answerMeaning": "Đúng vậy, cốc mới vừa sạch sẽ vừa đẹp, khách hàng muốn dùng cái nào thì cứ dùng cái đó."
+            },
+            {
+                "word": "鸡",
+                "type": "noun",
+                "pinyin": "jī",
+                "meaning": "gà, thịt gà",
+                "example": "今天中午我们聚餐，要不要点一只烤鸡？",
+                "examplePinyin": "Jīntiān zhōngwǔ wǒmen jùcān, yào bu yào diǎn yì zhī kǎojī?",
+                "exampleMeaning": "Trưa nay chúng ta liên hoan, có muốn gọi một con gà quay không?",
+                "answerChinese": "好啊，上次吃的那家烤鸡又香又嫩，谁吃了都说好。",
+                "answerPinyin": "Hǎo a, shàng cì chī de nà jiā kǎojī yòu xiāng yòu nèn, shéi chī le dōu shuō hǎo.",
+                "answerMeaning": "Được chứ, gà quay của quán ăn lần trước vừa thơm vừa mềm, ai ăn cũng khen ngon."
+            },
+            {
+                "word": "张",
+                "type": "measure word",
+                "pinyin": "zhāng",
+                "meaning": "chiếc, cái, tờ (lượng từ cho bàn, thực đơn, giấy...)",
+                "example": "小王，下周客户来开会，这张会议桌坐得下吗？",
+                "examplePinyin": "Xiǎo Wáng, xià zhōu kèhù lái kāihuì, zhè zhāng huìyìzhuō zuò de xià ma?",
+                "exampleMeaning": "Tiểu Vương, tuần sau khách hàng đến họp, chiếc bàn họp này có ngồi đủ không?",
+                "answerChinese": "坐得下，这张桌子又大又宽，坐哪儿都很舒服。",
+                "answerPinyin": "Zuò de xià, zhè zhāng zhuōzi yòu dà yòu kuān, zuò nǎr dōu hěn shūfu.",
+                "answerMeaning": "Ngồi đủ chứ, chiếc bàn này vừa to vừa rộng, ngồi chỗ nào cũng rất thoải mái."
+            },
+            {
+                "word": "不用",
+                "type": "adverb",
+                "pinyin": "búyòng",
+                "meaning": "không cần, không phải",
+                "example": "李姐，要不要再帮大家准备一些一次性的碗和筷子？",
+                "examplePinyin": "Lǐ jiě, yào bu yào zài bāng dàjiā zhǔnbèi yìxiē yícìxìng de wǎn hé kuàizi?",
+                "exampleMeaning": "Chị Lý, có cần chuẩn bị thêm cho mọi người một ít bát và đũa dùng một lần không?",
+                "answerChinese": "不用了，大家都带着呢，你缺什么，我就给你拿什么。",
+                "answerPinyin": "Búyòng le, dàjiā dōu dàizhe ne, nǐ quē shénme, wǒ jiù gěi nǐ ná shénme.",
+                "answerMeaning": "Không cần đâu, mọi người đều mang theo cả rồi, bạn thiếu gì thì tôi lấy nấy cho bạn."
+            },
+            {
+                "word": "选",
+                "type": "verb",
+                "pinyin": "xuǎn",
+                "meaning": "chọn, lựa chọn",
+                "example": "菜单上有这么多菜，我们要选哪些菜？",
+                "examplePinyin": "Càidān shàng yǒu zhème duō cài, wǒmen yào xuǎn nǎxiē cài?",
+                "exampleMeaning": "Trên thực đơn có nhiều món thế này, chúng ta nên chọn những món nào?",
+                "answerChinese": "大家别客气，想吃什么就选什么，怎么点都行。",
+                "answerPinyin": "Dàjiā bié kèqi, xiǎng chī shénme jiù xuǎn shénme, zěnme diǎn dōu xíng.",
+                "answerMeaning": "Mọi người đừng khách sáo, muốn ăn gì thì chọn nấy, gọi thế nào cũng được."
+            },
+            {
+                "word": "外卖",
+                "type": "noun",
+                "pinyin": "wàimài",
+                "meaning": "đồ ăn giao tận nơi, đồ đặt mang về",
+                "example": "今天中午下雨了，我们是出去吃还是点外卖？",
+                "examplePinyin": "Jīntiān zhōngwǔ xiàyǔ le, wǒmen shì chūqù chī háishi diǎn wàimài?",
+                "exampleMeaning": "Trưa nay trời mưa rồi, chúng ta ra ngoài ăn hay gọi đồ giao tận nơi?",
+                "answerChinese": "点外卖吧，现在点外卖又快又方便，哪家饭馆的菜都能送到。",
+                "answerPinyin": "Diǎn wàimài ba, xiànzài diǎn wàimài yòu kuài yòu fāngbiàn, nǎ jiā fànguǎn de cài dōu néng sòng dào.",
+                "answerMeaning": "Đặt đồ giao tận nơi đi, bây giờ đặt đồ ăn vừa nhanh vừa tiện, món ở quán nào cũng đều giao tới được."
+            },
+            {
+                "word": "方便",
+                "type": "adjective",
+                "pinyin": "fāngbiàn",
+                "meaning": "tiện lợi, thuận tiện",
+                "example": "你觉得公司在网上订午饭方便不方便？",
+                "examplePinyin": "Nǐ juéde gōngsī zài wǎngshang dìng wǔfàn fāngbiàn bu fāngbiàn?",
+                "exampleMeaning": "Bạn thấy công ty đặt cơm trưa trên mạng có tiện lợi không?",
+                "answerChinese": "特别方便，手机上点又快又省事，每个人想吃什么就选什么。",
+                "answerPinyin": "Tèbié fāngbiàn, shǒujī shàng diǎn yòu kuài yòu shěngshì, měi gè rén xiǎng chī shénme jiù xuǎn shénme.",
+                "answerMeaning": "Đặc biệt tiện lợi, đặt trên điện thoại vừa nhanh vừa đỡ tốn công, mỗi người muốn ăn gì thì tự chọn nấy."
+            },
+            {
+                "word": "蛋糕",
+                "type": "noun",
+                "pinyin": "dàngāo",
+                "meaning": "bánh kem, bánh ngọt",
+                "example": "下个月部门有两位同事过生日，我们要不要订一个大蛋糕？",
+                "examplePinyin": "Xià gè yuè bùmén yǒu liǎng wèi tóngshì guò shēngrì, wǒmen yào bu yào dìng yí gè dà dàngāo?",
+                "exampleMeaning": "Tháng sau trong bộ phận có hai đồng nghiệp sinh nhật, chúng ta có nên đặt một chiếc bánh kem lớn không?",
+                "answerChinese": "好啊，上次买的那家蛋糕店又便宜又好吃，大家喜欢吃什么味道，我就订什么味道。",
+                "answerPinyin": "Hǎo a, shàng cì mǎi de nà jiā dàngāodiàn yòu piányi yòu hǎochī, dàjiā xǐhuan chī shénme wèidào, wǒ jiù dìng shénme wèidào.",
+                "answerMeaning": "Được chứ, tiệm bánh lần trước mua vừa rẻ vừa ngon, mọi người thích ăn vị nào thì tôi đặt vị đó."
+            },
+            {
+                "word": "只",
+                "type": "adverb",
+                "pinyin": "zhǐ",
+                "meaning": "chỉ",
+                "example": "小张，晚上加班这么累，你怎么只点了一个小蛋糕？",
+                "examplePinyin": "Xiǎo Zhāng, wǎnshang jiābān zhème lèi, nǐ zěnme zhǐ diǎn le yí gè xiǎo dàngāo?",
+                "exampleMeaning": "Tiểu Trương, tối tăng ca mệt thế này, sao bạn chỉ gọi có một chiếc bánh nhỏ thôi?",
+                "answerChinese": "我刚才吃过水果了，晚上不饿，吃什么都行，简单吃一点儿就行了。",
+                "answerPinyin": "Wǒ gāngcái chī guo shuǐguǒ le, wǎnshang bú è, chī shénme dōu xíng, jiǎndān chī yìdiǎnr jiù xíng le.",
+                "answerMeaning": "Vừa nãy tôi ăn hoa quả rồi, tối nay không đói, ăn gì cũng được, ăn đơn giản chút là ổn."
+            },
+            {
+                "word": "方便面",
+                "type": "noun",
+                "pinyin": "fāngbiànmiàn",
+                "meaning": "mì ăn liền, mì gói",
+                "example": "已经晚上九点了，你加班怎么还在吃方便面？",
+                "examplePinyin": "Yǐjīng wǎnshang jiǔ diǎn le, nǐ jiābān zěnme hái zài chī fāngbiànmiàn?",
+                "exampleMeaning": "Đã chín giờ tối rồi, bạn tăng ca mà sao vẫn đang ăn mì gói thế?",
+                "answerChinese": "太晚了，哪家饭馆都关门了，吃碗方便面又快又简单。",
+                "answerPinyin": "Tài wǎn le, nǎ jiā fànguǎn dōu guānmén le, chī wǎn fāngbiànmiàn yòu kuài yòu jiǎndān.",
+                "answerMeaning": "Muộn quá rồi, quán ăn nào cũng đóng cửa hết, ăn bát mì gói vừa nhanh vừa đơn giản."
+            },
+            {
+                "word": "简单",
+                "type": "adjective",
+                "pinyin": "jiǎndān",
+                "meaning": "đơn giản",
+                "example": "明天中午给新员工准备的午饭，我们要订什么菜？",
+                "examplePinyin": "Míngtiān zhōngwǔ gěi xīn yuángōng zhǔnbèi de wǔfàn, wǒmen yào dìng shénme cài?",
+                "exampleMeaning": "Bữa trưa ngày mai chuẩn bị cho nhân viên mới, chúng ta nên đặt món gì?",
+                "answerChinese": "简单一点儿就行，他们想吃什么，我们就订什么，方便大家早点儿休息。",
+                "answerPinyin": "Jiǎndān yìdiǎnr jiù xíng, tāmen xiǎng chī shénme, wǒmen jiù dìng shénme, fāngbiàn dàjiā zǎodiǎnr xiūxi.",
+                "answerMeaning": "Đơn giản một chút là được, họ muốn ăn gì thì chúng ta đặt nấy, để mọi người sớm được nghỉ ngơi."
+            },
+            {
+                "word": "麻烦",
+                "type": "verb",
+                "pinyin": "máfan",
+                "meaning": "làm phiền, phiền"
+            },
+            {
+                "word": "别提了",
+                "type": "verb phrase",
+                "pinyin": "bié tí le",
+                "meaning": "đừng nhắc nữa"
+            },
+            {
+                "word": "随便",
+                "type": "adverb",
+                "pinyin": "suíbiàn",
+                "meaning": "tùy tiện, tùy ý, gì cũng được"
+            },
+            {
+                "word": "行",
+                "type": "verb",
+                "pinyin": "xíng",
+                "meaning": "được, ổn"
+            },
+            {
+                "word": "辛苦",
+                "type": "adjective",
+                "pinyin": "xīnkǔ",
+                "meaning": "vất vả"
+            },
+            {
+                "word": "其实",
+                "type": "adverb",
+                "pinyin": "qíshí",
+                "meaning": "thật ra, thực ra"
+            },
+            {
+                "word": "果汁",
+                "type": "noun",
+                "pinyin": "guǒzhī",
+                "meaning": "nước ép trái cây"
+            },
+            {
+                "word": "定",
+                "type": "verb",
+                "pinyin": "dìng",
+                "meaning": "quyết định, ấn định"
+            },
+            {
+                "word": "安静",
+                "type": "adjective",
+                "pinyin": "ānjìng",
+                "meaning": "yên tĩnh"
+            },
+            {
+                "word": "准时",
+                "type": "adjective",
+                "pinyin": "zhǔnshí",
+                "meaning": "đúng giờ"
+            },
+            {
+                "word": "愿意",
+                "type": "verb",
+                "pinyin": "yuànyì",
+                "meaning": "sẵn lòng, đồng ý, muốn"
+            },
+            {
+                "word": "聚餐",
+                "type": "verb",
+                "pinyin": "jùcān",
+                "meaning": "liên hoan, tụ tập ăn uống"
+            },
+            {
+                "word": "放",
+                "type": "verb",
+                "pinyin": "fàng",
+                "meaning": "đặt, để"
+            },
+            {
+                "word": "担心",
+                "type": "verb",
+                "pinyin": "dānxīn",
+                "meaning": "lo lắng"
+            },
+            {
+                "word": "汤",
+                "type": "noun",
+                "pinyin": "tāng",
+                "meaning": "canh, súp"
+            },
+            {
+                "word": "餐具",
+                "type": "noun",
+                "pinyin": "cānjù",
+                "meaning": "bộ đồ ăn (bát, đũa, thìa)"
+            },
+            {
+                "word": "茶水间",
+                "type": "noun",
+                "pinyin": "cháshuǐjiān",
+                "meaning": "khu vực pantry, phòng pha trà"
+            },
+            {
+                "word": "柜子",
+                "type": "noun",
+                "pinyin": "guìzi",
+                "meaning": "tủ"
+            },
+            {
+                "word": "厨师",
+                "type": "noun",
+                "pinyin": "chúshī",
+                "meaning": "đầu bếp"
+            },
+            {
+                "word": "接待",
+                "type": "verb",
+                "pinyin": "jiēdài",
+                "meaning": "tiếp đón"
+            },
+            {
+                "word": "满意",
+                "type": "adjective",
+                "pinyin": "mǎnyì",
+                "meaning": "hài lòng"
+            },
+            {
+                "word": "点心",
+                "type": "noun",
+                "pinyin": "diǎnxin",
+                "meaning": "điểm tâm, bánh ngọt"
+            },
+            {
+                "word": "精致",
+                "type": "adjective",
+                "pinyin": "jīngzhì",
+                "meaning": "tinh tế, đẹp mắt"
+            },
+            {
+                "word": "清楚",
+                "type": "adjective",
+                "pinyin": "qīngchu",
+                "meaning": "rõ ràng"
+            },
+            {
+                "word": "放心",
+                "type": "verb",
+                "pinyin": "fàngxīn",
+                "meaning": "yên tâm"
+            },
+            {
+                "word": "肯定",
+                "type": "adverb",
+                "pinyin": "kěndìng",
+                "meaning": "chắc chắn"
+            },
+            {
+                "word": "招待",
+                "type": "verb",
+                "pinyin": "zhāodài",
+                "meaning": "chiêu đãi, tiếp đãi"
+            },
+            {
+                "word": "种",
+                "type": "measure word",
+                "pinyin": "zhǒng",
+                "meaning": "loại, kiểu"
+            },
+            {
+                "word": "烤鸡",
+                "type": "noun",
+                "pinyin": "kǎojī",
+                "meaning": "gà quay, gà nướng"
+            },
+            {
+                "word": "香",
+                "type": "adjective",
+                "pinyin": "xiāng",
+                "meaning": "thơm"
+            },
+            {
+                "word": "嫩",
+                "type": "adjective",
+                "pinyin": "nèn",
+                "meaning": "mềm (thịt)"
+            },
+            {
+                "word": "下周",
+                "type": "noun",
+                "pinyin": "xià zhōu",
+                "meaning": "tuần sau"
+            },
+            {
+                "word": "会议桌",
+                "type": "noun",
+                "pinyin": "huìyìzhuō",
+                "meaning": "bàn họp"
+            },
+            {
+                "word": "宽",
+                "type": "adjective",
+                "pinyin": "kuān",
+                "meaning": "rộng"
+            },
+            {
+                "word": "一次性",
+                "type": "adjective",
+                "pinyin": "yícìxìng",
+                "meaning": "dùng một lần"
+            },
+            {
+                "word": "缺",
+                "type": "verb",
+                "pinyin": "quē",
+                "meaning": "thiếu"
+            },
+            {
+                "word": "订",
+                "type": "verb",
+                "pinyin": "dìng",
+                "meaning": "đặt (món, bánh, hàng)"
+            },
+            {
+                "word": "省事",
+                "type": "adjective",
+                "pinyin": "shěngshì",
+                "meaning": "đỡ tốn công, tiện"
+            },
+            {
+                "word": "味道",
+                "type": "noun",
+                "pinyin": "wèidào",
+                "meaning": "hương vị, vị"
+            },
+            {
+                "word": "加班",
+                "type": "verb",
+                "pinyin": "jiābān",
+                "meaning": "tăng ca, làm thêm giờ"
             }
         ]
     }
