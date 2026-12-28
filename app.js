@@ -4,6 +4,7 @@ const DATA_SOURCES = [
   { id: "hsk2", label: "HSK2 3.0", file: "./data-hsk2.json" },
   { id: "hsk3", label: "HSK3 3.0", file: "./data-hsk3.json" },
   { id: "hskcongso", label: "Từ vựng công sở", file: "./data-tuvungcongso.json" },
+  { id: "hskvanphongxuong", label: "Từ vựng văn phòng/xưởng", file: "./data-tuvungvanphongxuong.json" },
   { id: "topic", label: "Ôn theo chủ đề", file: "./data-topic.json" }
 ];
 const RADICAL_DATA_FILE = "./data/data-214bothu.json";
