@@ -2311,5 +2311,1533 @@
                 "meaning": "siêu thị"
             }
         ]
-    }
+    },
+    {
+        "topic": "Lesson 4",
+        "words": [
+            {
+                "word": "假期",
+                "type": "noun",
+                "pinyin": "jiàqī",
+                "meaning": "kỳ nghỉ, ngày nghỉ",
+                "example": "这个月的假期，咱们车间打算组织大家去哪儿玩？",
+                "examplePinyin": "Zhège yuè de jiàqī, zánmen chējiān dǎsuàn zǔzhī dàjiā qù nǎr wán?",
+                "exampleMeaning": "Kỳ nghỉ tháng này, phân xưởng mình định tổ chức cho mọi người đi đâu chơi?",
+                "answerChinese": "除了几个值班的同事以外，大家都投票去海边，厂长也同意了。",
+                "answerPinyin": "Chúle jǐ gè zhíbān de tóngshì yǐwài, dàjiā dōu tóupiào qù hǎibiān, chǎngzhǎng yě tóngyì le.",
+                "answerMeaning": "Ngoài mấy đồng nghiệp trực ca ra, mọi người đều bỏ phiếu đi biển, giám đốc xưởng cũng đồng ý rồi."
+            },
+            {
+                "word": "海",
+                "type": "noun",
+                "pinyin": "hǎi",
+                "meaning": "biển",
+                "example": "上次公司去海边团建，海风大不大？住得习惯吗？",
+                "examplePinyin": "Shàng cì gōngsī qù hǎibiān tuánjiàn, hǎifēng dà bu dà? Zhù de xíguàn ma?",
+                "exampleMeaning": "Lần trước công ty đi biển team building, gió biển có to không? Ở có quen không?",
+                "answerChinese": "那边一点儿也不冷，海跟照片里一样蓝，大家都玩得不想回厂了。",
+                "answerPinyin": "Nàbiān yìdiǎnr yě bù lěng, hǎi gēn zhàopiàn lǐ yíyàng lán, dàjiā dōu wán de bù xiǎng huí chǎng le.",
+                "answerMeaning": "Bên đó chẳng lạnh chút nào, biển xanh y như trong ảnh, mọi người đều chơi đến mức không muốn quay về xưởng nữa."
+            },
+            {
+                "word": "草原",
+                "type": "noun",
+                "pinyin": "cǎoyuán",
+                "meaning": "thảo nguyên, đồng cỏ",
+                "example": "今年的旅游计划，你们部门选了海还是草原？",
+                "examplePinyin": "Jīnnián de lǚyóu jìhuà, nǐmen bùmén xuǎn le hǎi háishi cǎoyuán?",
+                "exampleMeaning": "Kế hoạch du lịch năm nay, bộ phận bạn chọn biển hay thảo nguyên?",
+                "answerChinese": "除了我以外，部门同事都想去看草原，说草原跟海一样美。",
+                "answerPinyin": "Chúle wǒ yǐwài, bùmén tóngshì dōu xiǎng qù kàn cǎoyuán, shuō cǎoyuán gēn hǎi yíyàng měi.",
+                "answerMeaning": "Trừ tôi ra, đồng nghiệp trong bộ phận đều muốn đi ngắm thảo nguyên, nói thảo nguyên đẹp ngang biển."
+            },
+            {
+                "word": "注意",
+                "type": "verb",
+                "pinyin": "zhùyì",
+                "meaning": "chú ý, lưu ý",
+                "example": "车间搬运重货的时候，大家一定要注意安全，千万别出意外。",
+                "examplePinyin": "Chējiān bānyùn zhònghuò de shíhou, dàjiā yídìng yào zhùyì ānquán, qiānwàn bié chū yìwài.",
+                "exampleMeaning": "Lúc vận chuyển hàng nặng trong xưởng, mọi người nhất định phải chú ý an toàn, tuyệt đối đừng để xảy ra sự cố.",
+                "answerChinese": "放心吧，除了注意机器以外，我们还一直提醒大家戴安全帽，一点儿也不能马虎。",
+                "answerPinyin": "Fàngxīn ba, chúle zhùyì jīqì yǐwài, wǒmen hái yìzhí tíxǐng dàjiā dài ānquánmào, yìdiǎnr yě bù néng mǎhu.",
+                "answerMeaning": "Yên tâm đi, ngoài chú ý máy móc ra, chúng tôi còn luôn nhắc mọi người đội mũ bảo hộ, một chút cũng không được lơ là."
+            },
+            {
+                "word": "马",
+                "type": "noun",
+                "pinyin": "mǎ",
+                "meaning": "ngựa",
+                "example": "听说上个假期你们部门去草原团建，大家都会骑马了吗？",
+                "examplePinyin": "Tīngshuō shàng gè jiàqī nǐmen bùmén qù cǎoyuán tuánjiàn, dàjiā dōu huì qímǎ le ma?",
+                "exampleMeaning": "Nghe nói kỳ nghỉ trước bộ phận bạn đi thảo nguyên team building, mọi người đều biết cưỡi ngựa rồi à?",
+                "answerChinese": "除了小王不敢骑以外，其他人都试了，那匹马跑得跟车一样快，特别好玩。",
+                "answerPinyin": "Chúle Xiǎo Wáng bù gǎn qí yǐwài, qítā rén dōu shì le, nà pǐ mǎ pǎo de gēn chē yíyàng kuài, tèbié hǎowán.",
+                "answerMeaning": "Trừ Tiểu Vương không dám cưỡi ra, những người khác đều thử cả rồi, con ngựa đó chạy nhanh như ô tô, vui cực kỳ."
+            },
+            {
+                "word": "羊",
+                "type": "noun",
+                "pinyin": "yáng",
+                "meaning": "cừu, dê",
+                "example": "你们去草原拍的照片里，怎么有那么多白色的羊？",
+                "examplePinyin": "Nǐmen qù cǎoyuán pāi de zhàopiàn lǐ, zěnme yǒu nàme duō báisè de yáng?",
+                "exampleMeaning": "Trong ảnh các bạn chụp khi đi thảo nguyên, sao có nhiều cừu trắng thế?",
+                "answerChinese": "那边除了羊以外，还有不少牛呢，远远看去跟云朵一样白。",
+                "answerPinyin": "Nàbiān chúle yáng yǐwài, hái yǒu bùshǎo niú ne, yuǎnyuǎn kànqù gēn yúnduǒ yíyàng bái.",
+                "answerMeaning": "Bên đó ngoài cừu ra còn có không ít bò nữa, nhìn từ xa trắng như đám mây vậy."
+            },
+            {
+                "word": "月亮",
+                "type": "noun",
+                "pinyin": "yuèliang",
+                "meaning": "mặt trăng, trăng",
+                "example": "今天晚上加班到九点，你出来看天上的月亮了吗？",
+                "examplePinyin": "Jīntiān wǎnshang jiābān dào jiǔ diǎn, nǐ chūlái kàn tiānshàng de yuèliang le ma?",
+                "exampleMeaning": "Tối nay tăng ca đến chín giờ, bạn có ra ngoài ngắm mặt trăng trên trời không?",
+                "answerChinese": "看了，今晚的月亮又圆又亮，跟咱们宿舍楼下花园的灯一样亮。",
+                "answerPinyin": "Kàn le, jīnwǎn de yuèliang yòu yuán yòu liàng, gēn zánmen sùshèlóu xià huāyuán de dēng yíyàng liàng.",
+                "answerMeaning": "Xem rồi, trăng tối nay vừa tròn vừa sáng, sáng như đèn ở vườn hoa dưới tòa ký túc xá mình vậy."
+            },
+            {
+                "word": "一定",
+                "type": "adverb",
+                "pinyin": "yídìng",
+                "meaning": "nhất định, chắc chắn",
+                "example": "明天总公司的客户来验厂，咱们一定要把车间打扫干净吗？",
+                "examplePinyin": "Míngtiān zǒnggōngsī de kèhù lái yànchǎng, zánmen yídìng yào bǎ chējiān dǎsǎo gānjìng ma?",
+                "exampleMeaning": "Ngày mai khách hàng từ tổng công ty qua đánh giá xưởng, chúng ta nhất định phải dọn phân xưởng thật sạch sẽ à?",
+                "answerChinese": "那当然，一点儿灰尘也不能有，要让客户跟上次一样满意。",
+                "answerPinyin": "Nà dāngrán, yìdiǎnr huīchén yě bù néng yǒu, yào ràng kèhù gēn shàng cì yíyàng mǎnyì.",
+                "answerMeaning": "Tất nhiên rồi, một chút bụi bẩn cũng không được có, phải khiến khách hàng hài lòng y như lần trước."
+            },
+            {
+                "word": "刻",
+                "type": "noun",
+                "pinyin": "kè",
+                "meaning": "khắc (15 phút)",
+                "example": "从宾馆出发去机场，我们现在走还来得及吗？",
+                "examplePinyin": "Cóng bīnguǎn chūfā qù jīchǎng, wǒmen xiànzài zǒu hái láidejí ma?",
+                "exampleMeaning": "Từ khách sạn xuất phát ra sân bay, bây giờ chúng ta đi còn kịp không?",
+                "answerChinese": "别着急，已经八点一刻了，司机的车在门口停着，一分钟也别再耽误了。",
+                "answerPinyin": "Bié zháojí, yǐjīng bā diǎn yí kè le, sījī de chē zài ménkǒu tíngzhe, yì fēnzhōng yě bié zài dānwu le.",
+                "answerMeaning": "Đừng lo, đã tám giờ mười lăm phút rồi, xe của tài xế đang đỗ ngoài cổng, một phút cũng đừng chậm trễ thêm nữa."
+            },
+            {
+                "word": "起飞",
+                "type": "verb",
+                "pinyin": "qǐfēi",
+                "meaning": "cất cánh",
+                "example": "客户坐的那班飞机几点起飞？我们应该几点安排司机去接？",
+                "examplePinyin": "Kèhù zuò de nà bān fēijī jǐ diǎn qǐfēi? Wǒmen yīnggāi jǐ diǎn ānpái sījī qù jiē?",
+                "exampleMeaning": "Chuyến bay khách hàng đi mấy giờ cất cánh? Chúng ta nên sắp xếp tài xế mấy giờ đi đón?",
+                "answerChinese": "原来是九点起飞，但听说因为下雨晚点了，一架飞机都没按时飞走。",
+                "answerPinyin": "Yuánlái shì jiǔ diǎn qǐfēi, dàn tīngshuō yīnwèi xiàyǔ wǎndiǎn le, yí jià fēijī dōu méi ànshí fēizǒu.",
+                "answerMeaning": "Ban đầu là chín giờ cất cánh, nhưng nghe nói vì trời mưa nên bị trễ giờ rồi, không một chiếc máy bay nào cất cánh đúng giờ cả."
+            },
+            {
+                "word": "宾馆",
+                "type": "noun",
+                "pinyin": "bīnguǎn",
+                "meaning": "khách sạn, nhà nghỉ",
+                "example": "厂里给新来的日本客户订的那家宾馆，住起来舒服吗？",
+                "examplePinyin": "Chǎng lǐ gěi xīn lái de Rìběn kèhù dìng de nà jiā bīnguǎn, zhù qǐlái shūfu ma?",
+                "exampleMeaning": "Khách sạn xưởng đặt cho vị khách hàng Nhật Bản mới tới, ở có thoải mái không?",
+                "answerChinese": "挺好的，这间宾馆跟总部旁边那家一样干净，而且价格一点儿也不贵。",
+                "answerPinyin": "Tǐng hǎo de, zhè jiān bīnguǎn gēn zǒngbù pángbiān nà jiā yíyàng gānjìng, érqiě jiàgé yìdiǎnr yě bú guì.",
+                "answerMeaning": "Khá ổn, khách sạn này sạch sẽ ngang với chỗ bên cạnh trụ sở chính, vả lại giá cả chẳng đắt chút nào."
+            },
+            {
+                "word": "特别",
+                "type": "adverb",
+                "pinyin": "tèbié",
+                "meaning": "đặc biệt, cực kỳ",
+                "example": "今天食堂做的午餐怎么样？新来的工程师喜欢吃吗？",
+                "examplePinyin": "Jīntiān shítáng zuò de wǔcān zěnmeyàng? Xīn lái de gōngchéngshī xǐhuan chī ma?",
+                "exampleMeaning": "Bữa trưa hôm nay căng tin nấu thế nào? Kỹ sư mới tới có thích ăn không?",
+                "answerChinese": "他特别满意，说这里的菜一点儿也不油，跟他在家里吃的一样香。",
+                "answerPinyin": "Tā tèbié mǎnyì, shuō zhèlǐ de cài yìdiǎnr yě bù yóu, gēn tā zài jiā lǐ chī de yíyàng xiāng.",
+                "answerMeaning": "Anh ấy đặc biệt hài lòng, nói món ăn ở đây chẳng nhiều dầu mỡ chút nào, thơm y như ăn ở nhà anh ấy vậy."
+            },
+            {
+                "word": "别的",
+                "type": "pronoun",
+                "pinyin": "biéde",
+                "meaning": "khác, cái khác",
+                "example": "除了这份采购清单以外，行政部还有别的资料需要打印吗？",
+                "examplePinyin": "Chúle zhè fèn cǎigòu qīngdān yǐwài, xíngzhèngbù hái yǒu biéde zīliào xūyào dǎyìn ma?",
+                "exampleMeaning": "Ngoài bản danh sách thu mua này ra, phòng hành chính còn tài liệu nào khác cần in không?",
+                "answerChinese": "暂时没有别的了，这张纸跟刚才那张一样，打印十份就行。",
+                "answerPinyin": "Zànshí méiyǒu biéde le, zhè zhāng zhǐ gēn gāngcái nà zhāng yíyàng, dǎyìn shí fèn jiù xíng.",
+                "answerMeaning": "Tạm thời không còn cái nào khác nữa, tờ giấy này giống tờ vừa nãy, in mười bản là được."
+            },
+            {
+                "word": "一样",
+                "type": "adjective",
+                "pinyin": "yíyàng",
+                "meaning": "giống nhau, như nhau",
+                "example": "咱们车间新买的这台机器，跟去年那台一样好用吗？",
+                "examplePinyin": "Zánmen chējiān xīn mǎi de zhè tái jīqì, gēn qùnián nà tái yíyàng hǎoyòng ma?",
+                "exampleMeaning": "Chiếc máy phân xưởng mình mới mua này dùng có tốt như chiếc năm ngoái không?",
+                "answerChinese": "操作方法跟老机器不一样，不过效率高多了，一点儿毛病也没有。",
+                "answerPinyin": "Cāozuò fāngfǎ gēn lǎo jīqì bù yíyàng, búguò xiàolǜ gāo duō le, yìdiǎnr máobing yě méiyǒu.",
+                "answerMeaning": "Cách vận hành không giống máy cũ, nhưng hiệu suất cao hơn nhiều, chẳng có một lỗi nhỏ nào cả."
+            },
+            {
+                "word": "牛",
+                "type": "noun",
+                "pinyin": "niú",
+                "meaning": "bò, trâu",
+                "example": "刚才看你在手机上翻照片，草原上的牛多不多？",
+                "examplePinyin": "Gāngcái kàn nǐ zài shǒujī shàng fān zhàopiàn, cǎoyuán shàng de niú duō bu duō?",
+                "exampleMeaning": "Vừa nãy thấy bạn lướt ảnh trên điện thoại, trên thảo nguyên có nhiều bò không?",
+                "answerChinese": "除了牛以外，还有马和羊，我们一共拍了上百张，一张也没漏掉。",
+                "answerPinyin": "Chúle niú yǐwài, hái yǒu mǎ hé yáng, wǒmen yígòng pāi le shàng bǎi zhāng, yì zhāng yě méi lòudiào.",
+                "answerMeaning": "Ngoài bò ra còn có ngựa và cừu, chúng tôi chụp tổng cộng hơn trăm tấm, không bỏ sót một tấm nào."
+            },
+            {
+                "word": "相机",
+                "type": "noun",
+                "pinyin": "xiàngjī",
+                "meaning": "máy ảnh",
+                "example": "明天客户参观厂房时，咱们用手机拍还是用公司的相机拍？",
+                "examplePinyin": "Míngtiān kèhù cānguān chǎngfáng shí, zánmen yòng shǒujī pāi háishi yòng gōngsī de xiàngjī pāi?",
+                "exampleMeaning": "Ngày mai khi khách hàng tham quan nhà xưởng, chúng ta chụp bằng điện thoại hay máy ảnh công ty?",
+                "answerChinese": "用相机拍吧，新相机跟主管那台一样清楚，一张废片也没有。",
+                "answerPinyin": "Yòng xiàngjī pāi ba, xīn xiàngjī gēn zhǔguǎn nà tái yíyàng qīngchu, yì zhāng fèipiàn yě méiyǒu.",
+                "answerMeaning": "Chụp bằng máy ảnh đi, máy ảnh mới rõ nét ngang chiếc của trưởng nhóm, không có lấy một tấm hỏng nào."
+            },
+            {
+                "word": "欢迎",
+                "type": "verb",
+                "pinyin": "huānyíng",
+                "meaning": "hoan nghênh, chào đón",
+                "example": "明天新来的工程师们来工厂报到，咱们要准备欢迎仪式吗？",
+                "examplePinyin": "Míngtiān xīn lái de gōngchéngshīmen lái gōngchǎng bàodào, zánmen yào zhǔnbèi huānyíng yíshì ma?",
+                "exampleMeaning": "Ngày mai các kỹ sư mới tới nhà máy nhận việc, chúng ta có cần chuẩn bị lễ chào đón không?",
+                "answerChinese": "除了准备欢迎牌以外，行政部还订了蛋糕和饮料，跟上次接待客户一样热情。",
+                "answerPinyin": "Chúle zhǔnbèi huānyíngpái yǐwài, xíngzhèngbù hái dìng le dàngāo hé yǐnliào, gēn shàng cì jiēdài kèhù yíyàng rèqíng.",
+                "answerMeaning": "Ngoài chuẩn bị biển chào đón ra, phòng hành chính còn đặt bánh kem và nước uống, nhiệt tình y như lần trước tiếp khách."
+            },
+            {
+                "word": "晚点",
+                "type": "verb",
+                "pinyin": "wǎndiǎn",
+                "meaning": "trễ giờ, chậm chuyến",
+                "example": "客户原本下午三点到工厂，怎么现在还没看见人？",
+                "examplePinyin": "Kèhù yuánběn xiàwǔ sān diǎn dào gōngchǎng, zěnme xiànzài hái méi kànjiàn rén?",
+                "exampleMeaning": "Khách hàng vốn ba giờ chiều đến xưởng, sao giờ vẫn chưa thấy đâu?",
+                "answerChinese": "他的航班晚点了两个小时，除了发消息抱歉以外，他一句话也没多说。",
+                "answerPinyin": "Tā de hángbān wǎndiǎn le liǎng gè xiǎoshí, chúle fā xiāoxi bàoqiàn yǐwài, tā yí jù huà yě méi duō shuō.",
+                "answerMeaning": "Chuyến bay của anh ấy bị trễ hai tiếng, ngoài nhắn tin xin lỗi ra, anh ấy không nói thêm câu nào."
+            },
+            {
+                "word": "久",
+                "type": "adjective",
+                "pinyin": "jiǔ",
+                "meaning": "lâu",
+                "example": "你们在会议室等财务总监签字，是不是等了很久了？",
+                "examplePinyin": "Nǐmen zài huìyìshì děng cáiwù zǒngjiān qiānzì, shì bu shì děng le hěn jiǔ le?",
+                "exampleMeaning": "Mọi người đợi giám đốc tài chính ký tên trong phòng họp, có phải đợi rất lâu rồi không?",
+                "answerChinese": "没有很久，总监跟平时一样准时，一分钟也没让我们白等。",
+                "answerPinyin": "Méiyǒu hěn jiǔ, zǒngjiān gēn píngshí yíyàng zhǔnshí, yì fēnzhōng yě méi ràng wǒmen bái děng.",
+                "answerMeaning": "Không lâu lắm đâu, giám đốc đúng giờ y như mọi khi, không bắt chúng tôi đợi suông một phút nào."
+            },
+            {
+                "word": "除了",
+                "type": "preposition",
+                "pinyin": "chúle",
+                "meaning": "ngoài, trừ... ra",
+                "example": "除了维修设备以外，今天下午你们车间还有什么安排？",
+                "examplePinyin": "Chúle wéixiū shèbèi yǐwài, jīntiān xiàwǔ nǐmen chējiān hái yǒu shénme ānpái?",
+                "exampleMeaning": "Ngoài sửa chữa thiết bị ra, chiều nay phân xưởng bạn còn lịch trình gì khác?",
+                "answerChinese": "除了老李请假去海边玩以外，其他员工都要参加安全培训。",
+                "answerPinyin": "Chúle Lǎo Lǐ qǐngjià qù hǎibiān wán yǐwài, qítā yuángōng dōu yào cānjiā ānquán péixùn.",
+                "answerMeaning": "Trừ anh Lý xin nghỉ phép đi biển chơi ra, các nhân viên khác đều phải tham gia đào tạo an toàn."
+            },
+            {
+                "word": "意外",
+                "type": "noun",
+                "pinyin": "yìwài",
+                "meaning": "sự cố, điều ngoài ý muốn, bất ngờ",
+                "example": "听说昨天晚班仓库差点儿出意外，到底怎么回事？",
+                "examplePinyin": "Tīngshuō zuótiān wǎnbān cāngkù chàdiǎnr chū yìwài, dàodǐ zěnme huíshì?",
+                "exampleMeaning": "Nghe nói ca tối hôm qua ở kho suýt xảy ra sự cố, rốt cuộc là chuyện gì?",
+                "answerChinese": "还好师傅发现得早，一箱货也没摔坏，大家一点儿也没受伤。",
+                "answerPinyin": "Háihǎo shīfu fāxiàn de zǎo, yì xiāng huò yě méi shuāihuài, dàjiā yìdiǎnr yě méi shòushāng.",
+                "answerMeaning": "May là bác thợ phát hiện sớm, không một thùng hàng nào bị rơi vỡ, mọi người cũng chẳng ai bị thương chút nào."
+            },
+            {
+                "word": "先",
+                "type": "adverb",
+                "pinyin": "xiān",
+                "meaning": "trước, trước tiên",
+                "example": "客人马上就到厂门口了，咱们现在先做什么好？",
+                "examplePinyin": "Kèrén mǎshàng jiù dào chǎng ménkǒu le, zánmen xiànzài xiān zuò shénme hǎo?",
+                "exampleMeaning": "Khách sắp tới cổng xưởng rồi, bây giờ chúng ta làm gì trước thì tốt?",
+                "answerChinese": "先把样品摆整齐，别的什么都不用急，咱们一点儿也别乱。",
+                "answerPinyin": "Xiān bǎ yàngpǐn bǎi zhěngqí, biéde shénme dōu búyòng jí, zánmen yìdiǎnr yě bié luàn.",
+                "answerMeaning": "Xếp gọn hàng mẫu trước đi, những thứ khác đều không cần vội, chúng ta đừng cuống chút nào."
+            },
+            {
+                "word": "干净",
+                "type": "adjective",
+                "pinyin": "gānjìng",
+                "meaning": "sạch sẽ",
+                "example": "验收之前，新装修的办公室都打扫干净了吗？",
+                "examplePinyin": "Yànshōu zhīqián, xīn zhuāngxiū de bàngōngshì dōu dǎsǎo gānjìng le ma?",
+                "exampleMeaning": "Trước khi nghiệm thu, văn phòng mới sửa sang đã dọn dẹp sạch sẽ hết chưa?",
+                "answerChinese": "都打扫干净了，现在跟样板间一样亮堂，一点儿脏东西也没留下。",
+                "answerPinyin": "Dōu dǎsǎo gānjìng le, xiànzài gēn yàngbǎnjiān yíyàng liàngtang, yìdiǎnr zāng dōngxi yě méi liúxià.",
+                "answerMeaning": "Dọn sạch sẽ hết rồi, giờ sáng sủa y như phòng mẫu, chẳng để sót chút đồ bẩn nào."
+            },
+            {
+                "word": "组织",
+                "type": "verb",
+                "pinyin": "zǔzhī",
+                "meaning": "tổ chức"
+            },
+            {
+                "word": "值班",
+                "type": "verb",
+                "pinyin": "zhíbān",
+                "meaning": "trực ca"
+            },
+            {
+                "word": "投票",
+                "type": "verb",
+                "pinyin": "tóupiào",
+                "meaning": "bỏ phiếu, bình chọn"
+            },
+            {
+                "word": "同意",
+                "type": "verb",
+                "pinyin": "tóngyì",
+                "meaning": "đồng ý"
+            },
+            {
+                "word": "以外",
+                "type": "noun",
+                "pinyin": "yǐwài",
+                "meaning": "ngoài ra, ngoài... ra"
+            },
+            {
+                "word": "团建",
+                "type": "noun",
+                "pinyin": "tuánjiàn",
+                "meaning": "team building, gắn kết đội nhóm"
+            },
+            {
+                "word": "习惯",
+                "type": "verb",
+                "pinyin": "xíguàn",
+                "meaning": "quen, thói quen"
+            },
+            {
+                "word": "旅游",
+                "type": "verb",
+                "pinyin": "lǚyóu",
+                "meaning": "du lịch"
+            },
+            {
+                "word": "计划",
+                "type": "noun",
+                "pinyin": "jìhuà",
+                "meaning": "kế hoạch"
+            },
+            {
+                "word": "美",
+                "type": "adjective",
+                "pinyin": "měi",
+                "meaning": "đẹp"
+            },
+            {
+                "word": "搬运",
+                "type": "verb",
+                "pinyin": "bānyùn",
+                "meaning": "vận chuyển, bốc xếp"
+            },
+            {
+                "word": "安全",
+                "type": "noun",
+                "pinyin": "ānquán",
+                "meaning": "an toàn"
+            },
+            {
+                "word": "提醒",
+                "type": "verb",
+                "pinyin": "tíxǐng",
+                "meaning": "nhắc nhở"
+            },
+            {
+                "word": "戴",
+                "type": "verb",
+                "pinyin": "dài",
+                "meaning": "đội, đeo"
+            },
+            {
+                "word": "安全帽",
+                "type": "noun",
+                "pinyin": "ānquánmào",
+                "meaning": "mũ bảo hộ"
+            },
+            {
+                "word": "马虎",
+                "type": "adjective",
+                "pinyin": "mǎhu",
+                "meaning": "lơ là, cẩu thả"
+            },
+            {
+                "word": "而且",
+                "type": "conjunction",
+                "pinyin": "érqiě",
+                "meaning": "hơn nữa, vả lại"
+            },
+            {
+                "word": "敢",
+                "type": "verb",
+                "pinyin": "gǎn",
+                "meaning": "dám"
+            },
+            {
+                "word": "其他",
+                "type": "pronoun",
+                "pinyin": "qítā",
+                "meaning": "khác, những... khác"
+            },
+            {
+                "word": "试",
+                "type": "verb",
+                "pinyin": "shì",
+                "meaning": "thử"
+            },
+            {
+                "word": "匹",
+                "type": "measure word",
+                "pinyin": "pǐ",
+                "meaning": "con (lượng từ cho ngựa)"
+            },
+            {
+                "word": "云朵",
+                "type": "noun",
+                "pinyin": "yúnduǒ",
+                "meaning": "đám mây"
+            },
+            {
+                "word": "圆",
+                "type": "adjective",
+                "pinyin": "yuán",
+                "meaning": "tròn"
+            },
+            {
+                "word": "验厂",
+                "type": "verb",
+                "pinyin": "yànchǎng",
+                "meaning": "đánh giá xưởng, kiểm tra nhà máy"
+            },
+            {
+                "word": "当然",
+                "type": "adverb",
+                "pinyin": "dāngrán",
+                "meaning": "đương nhiên, tất nhiên"
+            },
+            {
+                "word": "灰尘",
+                "type": "noun",
+                "pinyin": "huīchén",
+                "meaning": "bụi bẩn"
+            },
+            {
+                "word": "来得及",
+                "type": "verb phrase",
+                "pinyin": "láidejí",
+                "meaning": "kịp, còn kịp"
+            },
+            {
+                "word": "停",
+                "type": "verb",
+                "pinyin": "tíng",
+                "meaning": "dừng, đỗ xe"
+            },
+            {
+                "word": "耽误",
+                "type": "verb",
+                "pinyin": "dānwu",
+                "meaning": "chậm trễ, lỡ việc"
+            },
+            {
+                "word": "安排",
+                "type": "verb",
+                "pinyin": "ānpái",
+                "meaning": "sắp xếp, bố trí"
+            },
+            {
+                "word": "原来",
+                "type": "adverb",
+                "pinyin": "yuánlái",
+                "meaning": "ban đầu, vốn dĩ; hóa ra"
+            },
+            {
+                "word": "架",
+                "type": "measure word",
+                "pinyin": "jià",
+                "meaning": "chiếc (lượng từ cho máy bay)"
+            },
+            {
+                "word": "按时",
+                "type": "adverb",
+                "pinyin": "ànshí",
+                "meaning": "đúng giờ, đúng hạn"
+            },
+            {
+                "word": "日本",
+                "type": "proper noun",
+                "pinyin": "Rìběn",
+                "meaning": "Nhật Bản"
+            },
+            {
+                "word": "间",
+                "type": "measure word",
+                "pinyin": "jiān",
+                "meaning": "căn, gian (lượng từ cho phòng, khách sạn)"
+            },
+            {
+                "word": "总部",
+                "type": "noun",
+                "pinyin": "zǒngbù",
+                "meaning": "trụ sở chính"
+            },
+            {
+                "word": "价格",
+                "type": "noun",
+                "pinyin": "jiàgé",
+                "meaning": "giá cả"
+            },
+            {
+                "word": "油",
+                "type": "adjective",
+                "pinyin": "yóu",
+                "meaning": "nhiều dầu mỡ, ngấy"
+            },
+            {
+                "word": "暂时",
+                "type": "adverb",
+                "pinyin": "zànshí",
+                "meaning": "tạm thời"
+            },
+            {
+                "word": "操作",
+                "type": "verb",
+                "pinyin": "cāozuò",
+                "meaning": "vận hành, thao tác"
+            },
+            {
+                "word": "方法",
+                "type": "noun",
+                "pinyin": "fāngfǎ",
+                "meaning": "phương pháp, cách thức"
+            },
+            {
+                "word": "效率",
+                "type": "noun",
+                "pinyin": "xiàolǜ",
+                "meaning": "hiệu suất"
+            },
+            {
+                "word": "毛病",
+                "type": "noun",
+                "pinyin": "máobing",
+                "meaning": "lỗi, khuyết điểm, trục trặc"
+            },
+            {
+                "word": "翻",
+                "type": "verb",
+                "pinyin": "fān",
+                "meaning": "lật, lướt (xem ảnh, trang)"
+            },
+            {
+                "word": "一共",
+                "type": "adverb",
+                "pinyin": "yígòng",
+                "meaning": "tổng cộng"
+            },
+            {
+                "word": "漏掉",
+                "type": "verb",
+                "pinyin": "lòudiào",
+                "meaning": "bỏ sót, sót mất"
+            },
+            {
+                "word": "参观",
+                "type": "verb",
+                "pinyin": "cānguān",
+                "meaning": "tham quan"
+            },
+            {
+                "word": "废片",
+                "type": "noun",
+                "pinyin": "fèipiàn",
+                "meaning": "tấm ảnh hỏng, ảnh mờ"
+            },
+            {
+                "word": "仪式",
+                "type": "noun",
+                "pinyin": "yíshì",
+                "meaning": "nghi lễ, buổi lễ"
+            },
+            {
+                "word": "迟到",
+                "type": "verb",
+                "pinyin": "chídào",
+                "meaning": "đến muộn, trễ giờ"
+            },
+            {
+                "word": "原本",
+                "type": "adverb",
+                "pinyin": "yuánběn",
+                "meaning": "vốn, ban đầu"
+            },
+            {
+                "word": "航班",
+                "type": "noun",
+                "pinyin": "hángbān",
+                "meaning": "chuyến bay"
+            },
+            {
+                "word": "消息",
+                "type": "noun",
+                "pinyin": "xiāoxi",
+                "meaning": "tin nhắn, tin tức"
+            },
+            {
+                "word": "抱歉",
+                "type": "verb",
+                "pinyin": "bàoqiàn",
+                "meaning": "xin lỗi, áy náy"
+            },
+            {
+                "word": "句",
+                "type": "measure word",
+                "pinyin": "jù",
+                "meaning": "câu (lượng từ cho lời nói, câu văn)"
+            },
+            {
+                "word": "总监",
+                "type": "noun",
+                "pinyin": "zǒngjiān",
+                "meaning": "giám đốc (cấp cao, giám đốc bộ phận)"
+            },
+            {
+                "word": "签字",
+                "type": "verb",
+                "pinyin": "qiānzì",
+                "meaning": "ký tên"
+            },
+            {
+                "word": "白等",
+                "type": "verb",
+                "pinyin": "báiděng",
+                "meaning": "đợi suông, chờ vô ích"
+            },
+            {
+                "word": "请假",
+                "type": "verb",
+                "pinyin": "qǐngjià",
+                "meaning": "xin nghỉ phép"
+            },
+            {
+                "word": "参加",
+                "type": "verb",
+                "pinyin": "cānjiā",
+                "meaning": "tham gia"
+            },
+            {
+                "word": "培训",
+                "type": "verb",
+                "pinyin": "péixùn",
+                "meaning": "đào tạo, tập huấn"
+            },
+            {
+                "word": "晚班",
+                "type": "noun",
+                "pinyin": "wǎnbān",
+                "meaning": "ca tối, ca đêm"
+            },
+            {
+                "word": "到底",
+                "type": "adverb",
+                "pinyin": "dàodǐ",
+                "meaning": "rốt cuộc, rút cuộc"
+            },
+            {
+                "word": "怎么回事",
+                "type": "phrase",
+                "pinyin": "zěnme huíshì",
+                "meaning": "có chuyện gì thế, sao vậy"
+            },
+            {
+                "word": "货",
+                "type": "noun",
+                "pinyin": "huò",
+                "meaning": "hàng, hàng hóa"
+            },
+            {
+                "word": "摔坏",
+                "type": "verb",
+                "pinyin": "shuāihuài",
+                "meaning": "rơi hỏng, rơi vỡ"
+            },
+            {
+                "word": "受伤",
+                "type": "verb",
+                "pinyin": "shòushāng",
+                "meaning": "bị thương"
+            },
+            {
+                "word": "样品",
+                "type": "noun",
+                "pinyin": "yàngpǐn",
+                "meaning": "hàng mẫu"
+            },
+            {
+                "word": "摆",
+                "type": "verb",
+                "pinyin": "bǎi",
+                "meaning": "bày, xếp"
+            },
+            {
+                "word": "乱",
+                "type": "adjective",
+                "pinyin": "luàn",
+                "meaning": "lộn xộn, cuống"
+            },
+            {
+                "word": "打不通",
+                "type": "verb phrase",
+                "pinyin": "dǎ bù tōng",
+                "meaning": "gọi không được, không liên lạc được"
+            },
+            {
+                "word": "验收",
+                "type": "verb",
+                "pinyin": "yànshōu",
+                "meaning": "nghiệm thu"
+            },
+            {
+                "word": "装修",
+                "type": "verb",
+                "pinyin": "zhuāngxiū",
+                "meaning": "sửa sang, trang trí nội thất"
+            },
+            {
+                "word": "样板间",
+                "type": "noun",
+                "pinyin": "yàngbǎnjiān",
+                "meaning": "phòng mẫu"
+            },
+            {
+                "word": "脏",
+                "type": "adjective",
+                "pinyin": "zāng",
+                "meaning": "bẩn"
+            },
+            {
+                "word": "批",
+                "type": "measure word",
+                "pinyin": "pī",
+                "meaning": "lô, đợt (hàng hóa)"
+            },
+            {
+                "word": "发货",
+                "type": "verb",
+                "pinyin": "fāhuò",
+                "meaning": "giao hàng, xuất hàng"
+            },
+            {
+                "word": "速度",
+                "type": "noun",
+                "pinyin": "sùdù",
+                "meaning": "tốc độ"
+            },
+            {
+                "word": "包装",
+                "type": "noun",
+                "pinyin": "bāozhuāng",
+                "meaning": "bao bì, đóng gói"
+            },
+            {
+                "word": "颜色",
+                "type": "noun",
+                "pinyin": "yánsè",
+                "meaning": "màu sắc"
+            },
+            {
+                "word": "质量",
+                "type": "noun",
+                "pinyin": "zhìliàng",
+                "meaning": "chất lượng"
+            },
+            {
+                "word": "意见",
+                "type": "noun",
+                "pinyin": "yìjiàn",
+                "meaning": "ý kiến, góp ý"
+            }
+        ]
+    },
+  {
+    "topic": "Lesson 5",
+    "words": [
+      {
+        "word": "总是",
+        "type": "adverb",
+        "pinyin": "zǒngshì",
+        "meaning": "luôn luôn, lúc nào cũng",
+        "example": "新来的技术员怎么总是晚上九点才走？",
+        "examplePinyin": "Xīn lái de jìshùyuán zěnme zǒngshì wǎnshang jiǔ diǎn cái zǒu?",
+        "exampleMeaning": "Sao nhân viên kỹ thuật mới tới lúc nào cũng mãi chín giờ tối mới về thế?",
+        "answerChinese": "他认真得很，天天都把当天的数据核对完了就整理报告，张张表格都清楚得很。",
+        "answerPinyin": "Tā rènzhēn de hěn, tiāntiān dōu bǎ dàngtiān de shùjù héduì wán le jiù zhěnglǐ bàogào, zhāngzhāng biǎogé dōu qīngchu de hěn.",
+        "answerMeaning": "Cậu ấy nghiêm túc lắm, ngày nào cũng đối chiếu xong số liệu trong ngày rồi mới tổng hợp báo cáo, bảng biểu nào cũng rõ ràng vô cùng."
+      },
+      {
+        "word": "终于",
+        "type": "adverb",
+        "pinyin": "zhōngyú",
+        "meaning": "cuối cùng cũng, rốt cuộc cũng",
+        "example": "咱们跟客户谈了三个月的大订单，今天终于签合同了吗？",
+        "examplePinyin": "Zánmen gēn kèhù tán le sān gè yuè de dà dìngdān, jīntiān zhōngyú qiān hétong le ma?",
+        "exampleMeaning": "Đơn hàng lớn chúng ta trao đổi với khách ba tháng nay, hôm nay cuối cùng cũng ký hợp đồng rồi à?",
+        "answerChinese": "签好了！大家高兴得很，主管看了邮件就通知车间马上开始生产。",
+        "answerPinyin": "Qiān hǎo le! Dàjiā gāoxìng de hěn, zhǔguǎn kàn le yóujiàn jiù tōngzhī chējiān mǎshàng kāishǐ shēngchǎn.",
+        "answerMeaning": "Ký xong rồi! Mọi người vui lắm, trưởng nhóm xem xong email liền thông báo phân xưởng bắt đầu sản xuất ngay."
+      },
+      {
+        "word": "爬",
+        "type": "verb",
+        "pinyin": "pá",
+        "meaning": "leo, trèo",
+        "example": "上周末厂里组织去爬山，车间里的同事都去了吗？",
+        "examplePinyin": "Shàng zhōumò chǎng lǐ zǔzhī qù páshān, chējiān lǐ de tóngshì dōu qù le ma?",
+        "exampleMeaning": "Cuối tuần trước xưởng tổ chức đi leo núi, các đồng nghiệp trong phân xưởng đều đi cả chứ?",
+        "answerChinese": "去了！山路上走过来一群年轻人，个个都精神得很，爬到了山顶就拍照留念了。",
+        "answerPinyin": "Qù le! Shānlù shàng zǒu guòlái yì qún niánqīngrén, gègè dōu jīngshen de hěn, pá dào le shāndǐng jiù pāizhào liúniàn le.",
+        "answerMeaning": "Đi chứ! Trên đường núi có một nhóm bạn trẻ đi tới, ai nấy đều tươi tỉnh lắm, leo tới đỉnh núi liền chụp ảnh lưu niệm."
+      },
+      {
+        "word": "山",
+        "type": "noun",
+        "pinyin": "shān",
+        "meaning": "núi",
+        "example": "听说咱们工厂后面那座山空气好得很，你常去吗？",
+        "examplePinyin": "Tīngshuō zánmen gōngchǎng hòumiàn nà zuò shān kōngqì hǎo de hěn, nǐ cháng qù ma?",
+        "exampleMeaning": "Nghe nói ngọn núi sau nhà máy mình không khí tốt lắm, bạn có hay đi không?",
+        "answerChinese": "我天天都去，早上爬完了山就回宿舍换工装上班，舒服得很。",
+        "answerPinyin": "Wǒ tiāntiān dōu qù, zǎoshang pá wán le shān jiù huí sùshè huàn gōngzhuāng shàngbān, shūfu de hěn.",
+        "answerMeaning": "Ngày nào tôi cũng đi, sáng leo núi xong là về ký túc xá thay đồng phục đi làm, thoải mái lắm."
+      },
+      {
+        "word": "锻炼",
+        "type": "verb",
+        "pinyin": "duànliàn",
+        "meaning": "rèn luyện, tập thể dục",
+        "example": "厂区广场上怎么每天晚上都热闹得很？大家在做什么？",
+        "examplePinyin": "Chǎngqū guǎngchǎng shàng zěnme měitiān wǎnshang dōu rènao de hěn? Dàjiā zài zuò shénme?",
+        "exampleMeaning": "Sao tối nào ngoài sân quảng trường nhà máy cũng náo nhiệt lắm thế? Mọi người đang làm gì vậy?",
+        "answerChinese": "下班后同事们吃了晚饭就出来锻炼，个个都积极得很，身体也结实多了。",
+        "answerPinyin": "Xiàbān hòu tóngshìmen chī le wǎnfàn jiù chūlái duànliàn, gègè dōu jījí de hěn, shēntǐ yě jiēshi duō le.",
+        "answerMeaning": "Sau giờ tan làm các đồng nghiệp ăn cơm tối xong là ra ngoài tập thể dục, ai nấy đều hăng hái lắm, sức khỏe cũng rắn rỏi hơn nhiều."
+      },
+      {
+        "word": "照",
+        "type": "verb",
+        "pinyin": "zhào",
+        "meaning": "chiếu, rọi; chụp (ảnh)",
+        "example": "今天早晨太阳出来了，车间靠窗那边是不是亮堂得很？",
+        "examplePinyin": "Jīntiān zǎochén tàiyáng chūlái le, chējiān kào chuāng nàbiān shì bu shì liàngtang de hěn?",
+        "exampleMeaning": "Sáng nay mặt trời lên rồi, phía gần cửa sổ trong xưởng sáng sủa lắm phải không?",
+        "answerChinese": "对啊，阳光照进来暖和得很，我看了时间就赶紧拿相机照了几张厂区照片。",
+        "answerPinyin": "Duì a, yángguāng zhào jìnlái nuǎnhuo de hěn, wǒ kàn le shíjiān jiù gǎnjǐn ná xiàngjī zhào le jǐ zhāng chǎngqū zhàopiàn.",
+        "answerMeaning": "Đúng rồi, ánh nắng chiếu vào ấm áp lắm, tôi xem giờ xong liền vội cầm máy ảnh chụp mấy tấm ảnh khuôn viên xưởng."
+      },
+      {
+        "word": "鞋",
+        "type": "noun",
+        "pinyin": "xié",
+        "meaning": "giày",
+        "example": "仓库刚送来几箱新劳保鞋，质量怎么样？",
+        "examplePinyin": "Cāngkù gāng sòng lái jǐ xiāng xīn láobǎoxié, zhìliàng zěnmeyàng?",
+        "exampleMeaning": "Kho vừa giao tới mấy thùng giày bảo hộ mới, chất lượng thế nào?",
+        "answerChinese": "好得很！双双鞋都结实得很，同事们领到了鞋就马上试穿了。",
+        "answerPinyin": "Hǎo de hěn! Shuāngshuāng xié dōu jiēshi de hěn, tóngshìmen lǐng dào le xié jiù mǎshàng shìchuān le.",
+        "answerMeaning": "Tốt lắm! Đôi giày nào cũng bền chắc vô cùng, đồng nghiệp nhận được giày liền đi thử ngay."
+      },
+      {
+        "word": "大衣",
+        "type": "noun",
+        "pinyin": "dàyī",
+        "meaning": "áo khoác dài, áo măng tô",
+        "example": "天气突然冷得很，你穿这件大衣去厂房冷不冷？",
+        "examplePinyin": "Tiānqì tūrán lěng de hěn, nǐ chuān zhè jiàn dàyī qù chǎngfáng lěng bu lěng?",
+        "exampleMeaning": "Thời tiết đột nhiên lạnh lắm, bạn mặc chiếc áo khoác dài này ra nhà xưởng có lạnh không?",
+        "answerChinese": "一点儿也不冷，暖和得很！我每天到了办公室就脱下大衣挂在衣架上。",
+        "answerPinyin": "Yìdiǎnr yě bù lěng, nuǎnhuo de hěn! Wǒ měitiān dào le bàngōngshì jiù tuōxià dàyī guà zài yījià shàng.",
+        "answerMeaning": "Chẳng lạnh chút nào, ấm áp lắm! Ngày nào đến văn phòng tôi cũng cởi áo khoác ra treo lên giá treo."
+      },
+      {
+        "word": "拍照",
+        "type": "verb",
+        "pinyin": "pāizhào",
+        "meaning": "chụp ảnh",
+        "example": "总公司领导明天来验厂，宣传部的同事需要拍照吗？",
+        "examplePinyin": "Zǒnggōngsī lǐngdǎo míngtiān lái yànchǎng, xuānchuánbù de tóngshì xūyào pāizhào ma?",
+        "exampleMeaning": "Ngày mai lãnh đạo tổng công ty qua đánh giá xưởng, đồng nghiệp phòng truyền thông có cần chụp ảnh không?",
+        "answerChinese": "要啊，他技术高得很，张张照片都拍得清楚得很，拍完了就发到公司群里。",
+        "answerPinyin": "Yào a, tā jìshù gāo de hěn, zhāngzhāng zhàopiàn dōu pāi de qīngchu de hěn, pāi wán le jiù fā dào gōngsīqún lǐ.",
+        "answerMeaning": "Cần chứ, tay nghề anh ấy cao lắm, tấm ảnh nào chụp cũng rõ nét vô cùng, chụp xong là gửi vào nhóm công ty ngay."
+      },
+      {
+        "word": "感兴趣",
+        "type": "verb phrase",
+        "pinyin": "gǎn xìngqù",
+        "meaning": "có hứng thú, quan tâm",
+        "example": "下周工厂开办新设备培训班，你们班组的员工感兴趣吗？",
+        "examplePinyin": "Xià zhōu gōngchǎng kāibàn xīn shèbèi péixùnbān, nǐmen bānzǔ de yuángōng gǎn xìngqù ma?",
+        "exampleMeaning": "Tuần sau nhà máy mở lớp đào tạo thiết bị mới, nhân viên tổ bạn có hứng thú không?",
+        "answerChinese": "大家积极得很，看了通知就报名了，个个都对这门新课程感兴趣。",
+        "answerPinyin": "Dàjiā jījí de hěn, kàn le tōngzhī jiù bàomíng le, gègè dōu duì zhè mén xīn kèchéng gǎn xìngqù.",
+        "answerMeaning": "Mọi người hăng hái lắm, xem thông báo xong liền đăng ký ngay, ai nấy đều có hứng thú với khóa học mới này."
+      },
+      {
+        "word": "照相",
+        "type": "verb",
+        "pinyin": "zhàoxiàng",
+        "meaning": "chụp ảnh",
+        "example": "年会结束以后，车间门口站起来一大群同事等着照相，怎么这么热闹？",
+        "examplePinyin": "Niánhuì jiéshù yǐhòu, chējiān ménkǒu zhàn qǐlái yí dà qún tóngshì děngzhe zhàoxiàng, zěnme zhème rènao?",
+        "exampleMeaning": "Sau khi tiệc tất niên kết thúc, cửa phân xưởng có cả một đám đông đồng nghiệp đứng chờ chụp ảnh, sao náo nhiệt thế?",
+        "answerChinese": "因为大家平时忙得很，今天难得穿得整齐，照完了相就一起去食堂聚餐了。",
+        "answerPinyin": "Yīnwèi dàjiā píngshí máng de hěn, jīntiān nándé chuān de zhěngqí, zhào wán le xiàng jiù yìqǐ qù shítáng jùcān le.",
+        "answerMeaning": "Vì ngày thường mọi người bận lắm, hôm nay hiếm khi ăn mặc gọn gàng chỉnh tề, chụp ảnh xong là cùng qua căng tin liên hoan."
+      },
+      {
+        "word": "难看",
+        "type": "adjective",
+        "pinyin": "nánkàn",
+        "meaning": "xấu, khó coi",
+        "example": "刚才你试穿的那件新工装颜色太暗了，是不是有点儿难看？",
+        "examplePinyin": "Gāngcái nǐ shìchuān de nà jiàn xīn gōngzhuāng yánsè tài àn le, shì bu shì yǒudiǎnr nánkàn?",
+        "exampleMeaning": "Chiếc đồng phục xưởng mới bạn mặc thử vừa nãy màu tối quá, có phải hơi xấu không?",
+        "answerChinese": "确实难看得很！我看了镜子就马上脱下来，换了一件蓝色的。",
+        "answerPinyin": "Quèshí nánkàn de hěn! Wǒ kàn le jìngzi jiù mǎshàng tuō xiàlái, huàn le yí jiàn lánsè de.",
+        "answerMeaning": "Đúng là xấu lắm! Tôi soi gương xong liền cởi ra ngay, đổi sang một chiếc màu xanh dương."
+      },
+      {
+        "word": "比较",
+        "type": "adverb",
+        "pinyin": "bǐjiào",
+        "meaning": "khá, tương đối",
+        "example": "最近厂里赶订单，是不是天天都比较累？",
+        "examplePinyin": "Zuìjìn chǎng lǐ gǎn dìngdān, shì bu shì tiāntiān dōu bǐjiào lèi?",
+        "exampleMeaning": "Dạo này xưởng chạy tiến độ đơn hàng, có phải ngày nào cũng khá mệt không?",
+        "answerChinese": "是啊，不过咱们班组效率高得很，做完了白天任务就能按时下班。",
+        "answerPinyin": "Shì a, búguò zánmen bānzǔ xiàolǜ gāo de hěn, zuò wán le báitiān rènwu jiù néng ànshí xiàbān.",
+        "answerMeaning": "Đúng vậy, nhưng tổ mình hiệu suất cao lắm, làm xong nhiệm vụ ban ngày là có thể tan làm đúng giờ."
+      },
+      {
+        "word": "水平",
+        "type": "noun",
+        "pinyin": "shuǐpíng",
+        "meaning": "trình độ, mức độ",
+        "example": "我觉得新来的翻译汉语水平高得很，你觉得呢？",
+        "examplePinyin": "Wǒ juéde xīn lái de fānyì Hànyǔ shuǐpíng gāo de hěn, nǐ juéde ne?",
+        "exampleMeaning": "Tôi thấy trình độ tiếng Trung của phiên dịch viên mới tới cao lắm, bạn thấy sao?",
+        "answerChinese": "她水平确实高，开会时听懂了客户的话就立刻翻译出来，个个领导都夸她。",
+        "answerPinyin": "Tā shuǐpíng quèshí gāo, kāihuì shí tīng dǒng le kèhù de huà jiù lìkè fānyì chūlái, gègè lǐngdǎo dōu kuā tā.",
+        "answerMeaning": "Trình độ cô ấy đúng là cao thật, lúc họp nghe hiểu lời khách hàng là dịch ra ngay lập tức, lãnh đạo nào cũng khen cô ấy."
+      },
+      {
+        "word": "太阳",
+        "type": "noun",
+        "pinyin": "tàiyáng",
+        "meaning": "mặt trời, ánh nắng",
+        "example": "下了两天雨，今天早晨太阳终于出来了，外面暖和吗？",
+        "examplePinyin": "Xià le liǎng tiān yǔ, jīntiān zǎochén tàiyáng zhōngyú chūlái le, wàimiàn nuǎnhuo ma?",
+        "exampleMeaning": "Mưa suốt hai ngày, sáng nay mặt trời cuối cùng cũng ló ra rồi, bên ngoài có ấm không?",
+        "answerChinese": "暖和得很！我洗完了工装就拿去阳台晒，不到下午就干了。",
+        "answerPinyin": "Nuǎnhuo de hěn! Wǒ xǐ wán le gōngzhuāng jiù ná qù yángtái shài, bú dào xiàwǔ jiù gān le.",
+        "answerMeaning": "Ấm áp lắm! Tôi giặt xong đồng phục liền mang ra ban công phơi, chưa đến chiều là khô rồi."
+      },
+      {
+        "word": "树",
+        "type": "noun",
+        "pinyin": "shù",
+        "meaning": "cây",
+        "example": "厂区路边怎么突然多出来十几棵大树？什么时候种的？",
+        "examplePinyin": "Chǎngqū lùbiān zěnme tūrán duō chūlái shíjǐ kē dàshù? Shénme shíhou zhòng de?",
+        "exampleMeaning": "Sao bên đường khuôn viên xưởng đột nhiên có thêm mười mấy cây to thế? Trồng khi nào vậy?",
+        "answerChinese": "昨天行政部刚找人种的，棵棵树都绿得很，午休时在下面散步凉快得很。",
+        "answerPinyin": "Zuótiān xíngzhèngbù gāng zhǎo rén zhòng de, kēkē shù dōu lǜ de hěn, wǔxiū shí zài xiàmiàn sànbù liángkuai de hěn.",
+        "answerMeaning": "Hôm qua phòng hành chính vừa thuê người trồng đấy, cây nào cây nấy xanh mướt lắm, giờ nghỉ trưa đi dạo bên dưới mát rượi luôn."
+      },
+      {
+        "word": "干",
+        "type": "adjective",
+        "pinyin": "gān",
+        "meaning": "khô, ráo",
+        "example": "昨天洗的那批样品布料，今天放在太阳下面晒干了吗？",
+        "examplePinyin": "Zuótiān xǐ de nà pī yàngpǐn bùliào, jīntiān fàng zài tàiyáng xiàmiàn shài gān le ma?",
+        "exampleMeaning": "Lô vải mẫu giặt hôm qua, hôm nay phơi dưới nắng đã khô chưa?",
+        "answerChinese": "干得很！张张布料都干透了，我收拾完了就送去检验室了。",
+        "answerPinyin": "Gān de hěn! Zhāngzhāng bùliào dōu gān tòu le, wǒ shōushi wán le jiù sòng qù jiǎnyànshì le.",
+        "answerMeaning": "Khô lắm rồi! Tấm vải nào cũng khô cong, tôi thu dọn xong là gửi sang phòng kiểm tra chất lượng luôn rồi."
+      },
+      {
+        "word": "电",
+        "type": "noun",
+        "pinyin": "diàn",
+        "meaning": "điện",
+        "example": "二号车间怎么突然黑了？是不是停电了？",
+        "examplePinyin": "Èr hào chējiān zěnme tūrán hēi le? Shì bu shì tíngdiàn le?",
+        "exampleMeaning": "Phân xưởng số hai sao đột nhiên tối thui thế? Mất điện rồi à?",
+        "answerChinese": "别慌，门口刚跑进来两位电工师傅，查完了线路就马上来电了。",
+        "answerPinyin": "Bié huāng, ménkǒu gāng pǎo jìnlái liǎng wèi diàngōng shīfu, chá wán le xiànlù jiù mǎshàng láidiàn le.",
+        "answerMeaning": "Đừng hoảng, ngoài cửa vừa chạy vào hai bác thợ điện, kiểm tra xong đường dây là có điện lại ngay."
+      },
+      {
+        "word": "收到",
+        "type": "verb",
+        "pinyin": "shōudào",
+        "meaning": "nhận được",
+        "example": "客户早上发过来的那份新图纸，技术部收到了吗？",
+        "examplePinyin": "Kèhù zǎoshang fā guòlái de nà fèn xīn túzhǐ, jìshùbù shōudào le ma?",
+        "exampleMeaning": "Bản vẽ mới khách hàng gửi qua sáng nay, phòng kỹ thuật đã nhận được chưa?",
+        "answerChinese": "收到了，邮箱里刚跳出来三封邮件，主管收到了就安排人核对尺寸。",
+        "answerPinyin": "Shōudào le, yóuxiāng lǐ gāng tiào chūlái sān fēng yóujiàn, zhǔguǎn shōudào le jiù ānpái rén héduì chǐcùn.",
+        "answerMeaning": "Nhận được rồi, trong hộp thư vừa nhảy ra ba bức email, trưởng nhóm nhận được liền bố trí người đối chiếu kích thước ngay."
+      },
+      {
+        "word": "封",
+        "type": "measure word",
+        "pinyin": "fēng",
+        "meaning": "bức, lá (lượng từ cho thư, email)",
+        "example": "今天怎么这么多工作邮件？你一上午看了几封？",
+        "examplePinyin": "Jīntiān zěnme zhème duō gōngzuò yóujiàn? Nǐ yí shàngwǔ kàn le jǐ fēng?",
+        "exampleMeaning": "Sao hôm nay nhiều email công việc thế? Cả buổi sáng bạn xem được mấy bức rồi?",
+        "answerChinese": "看了十几封，封封邮件都急得很，我处理完了这封就得回复下一封。",
+        "answerPinyin": "Kàn le shíjǐ fēng, fēngfēng yóujiàn dōu jí de hěn, wǒ chǔlǐ wán le zhè fēng jiù děi huífù xià yì fēng.",
+        "answerMeaning": "Xem được mười mấy bức rồi, bức nào cũng gấp lắm, tôi xử lý xong bức này là phải trả lời bức tiếp theo."
+      },
+      {
+        "word": "邮件",
+        "type": "noun",
+        "pinyin": "yóujiàn",
+        "meaning": "thư điện tử, email",
+        "example": "总公司发来的考核通知，大家都收到邮件了吗？",
+        "examplePinyin": "Zǒnggōngsī fā lái de kǎohé tōngzhī, dàjiā dōu shōudào yóujiàn le ma?",
+        "exampleMeaning": "Thông báo đánh giá tổng công ty gửi đến, mọi người đều nhận được email chưa?",
+        "answerChinese": "收到了！天天都有重要邮件，我早上到了工位就先打开电脑看邮件。",
+        "answerPinyin": "Shōudào le! Tiāntiān dōu yǒu zhòngyào yóujiàn, wǒ zǎoshang dào le gōngwèi jiù xiān dǎkāi diànnǎo kàn yóujiàn.",
+        "answerMeaning": "Nhận được rồi! Ngày nào cũng có email quan trọng, sáng tôi vừa tới chỗ ngồi làm việc là mở máy tính xem email trước."
+      },
+      {
+        "word": "难过",
+        "type": "adjective",
+        "pinyin": "nánguò",
+        "meaning": "buồn, đau lòng",
+        "example": "小王听说这批货出了质量问题，是不是难过得很？",
+        "examplePinyin": "Xiǎo Wáng tīngshuō zhè pī huò chū le zhìliàng wèntí, shì bu shì nánguò de hěn?",
+        "exampleMeaning": "Tiểu Vương nghe nói lô hàng này bị lỗi chất lượng, có phải buồn lắm không?",
+        "answerChinese": "对啊，不过车间里走过来几位老同事安慰他，他听了就高兴起来了。",
+        "answerPinyin": "Duì a, búguò chējiān lǐ zǒu guòlái jǐ wèi lǎo tóngshì ānwèi tā, tā tīng le jiù gāoxìng qǐlái le.",
+        "answerMeaning": "Đúng vậy, nhưng trong xưởng có mấy đồng nghiệp lâu năm đi tới an ủi cậu ấy, nghe xong cậu ấy vui lên rồi."
+      },
+      {
+        "word": "哈哈",
+        "type": "onomatopoeia",
+        "pinyin": "hāhā",
+        "meaning": "haha (tiếng cười)",
+        "example": "刚才财务室里传出来一阵笑声，大家怎么哈哈大笑起来了？",
+        "examplePinyin": "Gāngcái cáiwùshì lǐ chuán chūlái yí zhèn xiàoshēng, dàjiā zěnme hāhā dàxiào qǐlái le?",
+        "exampleMeaning": "Vừa nãy từ phòng kế toán vọng ra một tràng tiếng cười, sao mọi người lại cười phá lên haha thế?",
+        "answerChinese": "原来是老板发了奖金通知，个个员工都开心得很，看完了消息就哈哈笑个不停。",
+        "answerPinyin": "Yuánlái shì lǎobǎn fā le jiǎngjīn tōngzhī, gègè yuángōng dōu kāixīn de hěn, kàn wán le xiāoxi jiù hāhā xiào gè bù tíng.",
+        "answerMeaning": "Hóa ra là sếp gửi thông báo tiền thưởng, nhân viên nào cũng vui mừng khôn xiết, xem xong tin là cười haha không ngớt."
+      },
+      {
+        "word": "音乐",
+        "type": "noun",
+        "pinyin": "yīnyuè",
+        "meaning": "âm nhạc",
+        "example": "午休的时候食堂里放的音乐好听吗？",
+        "examplePinyin": "Wǔxiū de shíhou shítáng lǐ fàng de yīnyuè hǎotīng ma?",
+        "exampleMeaning": "Nhạc phát trong căng tin vào giờ nghỉ trưa có hay không?",
+        "answerChinese": "好听得很！同事们听到了轻快的音乐就放松多了，个个都休息得特别好。",
+        "answerPinyin": "Hǎotīng de hěn! Tóngshìmen tīng dào le qīngkuài de yīnyuè jiù fàngsōng duō le, gègè dōu xiūxi de tèbié hǎo.",
+        "answerMeaning": "Hay lắm! Đồng nghiệp nghe thấy nhạc vui tươi nhẹ nhàng liền thư giãn hẳn ra, ai nấy đều nghỉ ngơi rất tốt."
+      },
+      {
+        "word": "兴趣",
+        "type": "noun",
+        "pinyin": "xìngqù",
+        "meaning": "hứng thú, sở thích",
+        "example": "厂里新开的摄影兴趣班，你们部门有人报名吗？",
+        "examplePinyin": "Chǎng lǐ xīn kāi de shèyǐng xìngqùbān, nǐmen bùmén yǒu rén bàomíng ma?",
+        "exampleMeaning": "Câu lạc bộ nhiếp ảnh xưởng mới mở, bộ phận bạn có ai đăng ký không?",
+        "answerChinese": "好几个人报名了，大家都对拍照有兴趣，下班吃完了晚饭就一起去活动室练习。",
+        "answerPinyin": "Hǎojǐ gè rén bàomíng le, dàjiā dōu duì pāizhào yǒu xìngqù, xiàbān chī wán le wǎnfàn jiù yìqǐ qù huódòngshì liànxí.",
+        "answerMeaning": "Có mấy người đăng ký rồi, ai cũng có hứng thú với chụp ảnh, tan làm ăn tối xong là cùng qua phòng sinh hoạt chung luyện tập."
+      },
+      {
+        "word": "会",
+        "type": "noun",
+        "pinyin": "huì",
+        "meaning": "buổi, hội, tiệc, cuộc họp (vd: 年会, 总结会, 音乐会)",
+        "example": "今天下午的总结会几点开始？会议室都准备好了吗？",
+        "examplePinyin": "Jīntiān xiàwǔ de zǒngjiéhuì jǐ diǎn kāishǐ? Huìyìshì dōu zhǔnbèi hǎo le ma?",
+        "exampleMeaning": "Buổi họp tổng kết chiều nay mấy giờ bắt đầu? Phòng họp đã chuẩn bị xong hết chưa?",
+        "answerChinese": "两点准时开始，会议室门口刚走进来三位客户，开完了会就带他们去车间看看。",
+        "answerPinyin": "Liǎng diǎn zhǔnshí kāishǐ, huìyìshì ménkǒu gāng zǒu jìnlái sān wèi kèhù, kāi wán le huì jiù dài tāmen qù chējiān kànkan.",
+        "answerMeaning": "Hai giờ đúng bắt đầu, ngoài cửa phòng họp vừa bước vào ba vị khách hàng, họp xong là dẫn họ ra phân xưởng xem thử."
+      },
+      {
+        "word": "结束",
+        "type": "verb",
+        "pinyin": "jiéshù",
+        "meaning": "kết thúc",
+        "example": "今天的生产任务终于结束了吗？大家可以下班了吗？",
+        "examplePinyin": "Jīntiān de shēngchǎn rènwu zhōngyú jiéshù le ma? Dàjiā kěyǐ xiàbān le ma?",
+        "exampleMeaning": "Nhiệm vụ sản xuất hôm nay cuối cùng cũng kết thúc rồi à? Mọi người có thể tan làm chưa?",
+        "answerChinese": "结束了！大家忙得很，关好了机器和灯就高高兴兴地去坐班车了。",
+        "answerPinyin": "Jiéshù le! Dàjiā máng de hěn, guān hǎo le jīqì hé dēng jiù gāogāoxìngxìng de qù zuò bānchē le.",
+        "answerMeaning": "Kết thúc rồi! Mọi người bận lắm, tắt máy móc và đèn xong là vui vẻ ra đi xe đưa đón ngay."
+      },
+      {
+        "word": "核对",
+        "type": "verb",
+        "pinyin": "héduì",
+        "meaning": "đối chiếu, kiểm tra lại"
+      },
+      {
+        "word": "表格",
+        "type": "noun",
+        "pinyin": "biǎogé",
+        "meaning": "bảng biểu"
+      },
+      {
+        "word": "整理",
+        "type": "verb",
+        "pinyin": "zhěnglǐ",
+        "meaning": "sắp xếp, tổng hợp"
+      },
+      {
+        "word": "报告",
+        "type": "noun",
+        "pinyin": "bàogào",
+        "meaning": "báo cáo"
+      },
+      {
+        "word": "当天",
+        "type": "noun",
+        "pinyin": "dàngtiān",
+        "meaning": "ngay trong ngày, ngày hôm đó"
+      },
+      {
+        "word": "生产",
+        "type": "verb",
+        "pinyin": "shēngchǎn",
+        "meaning": "sản xuất"
+      },
+      {
+        "word": "群",
+        "type": "measure word",
+        "pinyin": "qún",
+        "meaning": "nhóm, đám, đàn"
+      },
+      {
+        "word": "山顶",
+        "type": "noun",
+        "pinyin": "shāndǐng",
+        "meaning": "đỉnh núi"
+      },
+      {
+        "word": "留念",
+        "type": "verb",
+        "pinyin": "liúniàn",
+        "meaning": "lưu niệm"
+      },
+      {
+        "word": "座",
+        "type": "measure word",
+        "pinyin": "zuò",
+        "meaning": "ngọn, tòa (lượng từ cho núi, công trình lớn)"
+      },
+      {
+        "word": "空气",
+        "type": "noun",
+        "pinyin": "kōngqì",
+        "meaning": "không khí"
+      },
+      {
+        "word": "广场",
+        "type": "noun",
+        "pinyin": "guǎngchǎng",
+        "meaning": "quảng trường, sân rộng"
+      },
+      {
+        "word": "热闹",
+        "type": "adjective",
+        "pinyin": "rènao",
+        "meaning": "náo nhiệt, nhộn nhịp"
+      },
+      {
+        "word": "晚饭",
+        "type": "noun",
+        "pinyin": "wǎnfàn",
+        "meaning": "cơm tối, bữa tối"
+      },
+      {
+        "word": "积极",
+        "type": "adjective",
+        "pinyin": "jījí",
+        "meaning": "tích cực, hăng hái"
+      },
+      {
+        "word": "结实",
+        "type": "adjective",
+        "pinyin": "jiēshi",
+        "meaning": "bền chắc, rắn rỏi"
+      },
+      {
+        "word": "早晨",
+        "type": "noun",
+        "pinyin": "zǎochén",
+        "meaning": "sáng sớm, buổi sáng"
+      },
+      {
+        "word": "靠",
+        "type": "verb",
+        "pinyin": "kào",
+        "meaning": "gần, sát, dựa"
+      },
+      {
+        "word": "阳光",
+        "type": "noun",
+        "pinyin": "yángguāng",
+        "meaning": "ánh nắng, ánh mặt trời"
+      },
+      {
+        "word": "暖和",
+        "type": "adjective",
+        "pinyin": "nuǎnhuo",
+        "meaning": "ấm áp"
+      },
+      {
+        "word": "劳保鞋",
+        "type": "noun",
+        "pinyin": "láobǎoxié",
+        "meaning": "giày bảo hộ lao động"
+      },
+      {
+        "word": "领",
+        "type": "verb",
+        "pinyin": "lǐng",
+        "meaning": "lĩnh, nhận"
+      },
+      {
+        "word": "脱下",
+        "type": "verb",
+        "pinyin": "tuōxià",
+        "meaning": "cởi ra"
+      },
+      {
+        "word": "挂",
+        "type": "verb",
+        "pinyin": "guà",
+        "meaning": "treo, móc"
+      },
+      {
+        "word": "衣架",
+        "type": "noun",
+        "pinyin": "yījià",
+        "meaning": "giá treo quần áo, mắc áo"
+      },
+      {
+        "word": "宣传部",
+        "type": "noun",
+        "pinyin": "xuānchuánbù",
+        "meaning": "phòng truyền thông"
+      },
+      {
+        "word": "技术",
+        "type": "noun",
+        "pinyin": "jìshù",
+        "meaning": "kỹ thuật, tay nghề"
+      },
+      {
+        "word": "开办",
+        "type": "verb",
+        "pinyin": "kāibàn",
+        "meaning": "mở, tổ chức (lớp học, cơ sở)"
+      },
+      {
+        "word": "班组",
+        "type": "noun",
+        "pinyin": "bānzǔ",
+        "meaning": "tổ sản xuất, nhóm làm việc"
+      },
+      {
+        "word": "报名",
+        "type": "verb",
+        "pinyin": "bàomíng",
+        "meaning": "đăng ký, ghi danh"
+      },
+      {
+        "word": "门",
+        "type": "measure word",
+        "pinyin": "mén",
+        "meaning": "môn, khóa (lượng từ cho môn học, khóa học)"
+      },
+      {
+        "word": "课程",
+        "type": "noun",
+        "pinyin": "kèchéng",
+        "meaning": "khóa học, môn học"
+      },
+      {
+        "word": "年会",
+        "type": "noun",
+        "pinyin": "niánhuì",
+        "meaning": "tiệc tất niên, hội nghị tổng kết năm"
+      },
+      {
+        "word": "难得",
+        "type": "adverb",
+        "pinyin": "nándé",
+        "meaning": "hiếm khi, ít khi"
+      },
+      {
+        "word": "暗",
+        "type": "adjective",
+        "pinyin": "àn",
+        "meaning": "tối, sẫm màu"
+      },
+      {
+        "word": "镜子",
+        "type": "noun",
+        "pinyin": "jìngzi",
+        "meaning": "gương"
+      },
+      {
+        "word": "赶",
+        "type": "verb",
+        "pinyin": "gǎn",
+        "meaning": "chạy tiến độ, gấp rút"
+      },
+      {
+        "word": "任务",
+        "type": "noun",
+        "pinyin": "rènwu",
+        "meaning": "nhiệm vụ"
+      },
+      {
+        "word": "立刻",
+        "type": "adverb",
+        "pinyin": "lìkè",
+        "meaning": "lập tức, ngay lập tức"
+      },
+      {
+        "word": "夸",
+        "type": "verb",
+        "pinyin": "kuā",
+        "meaning": "khen, khen ngợi"
+      },
+      {
+        "word": "晒",
+        "type": "verb",
+        "pinyin": "shài",
+        "meaning": "phơi nắng"
+      },
+      {
+        "word": "棵",
+        "type": "measure word",
+        "pinyin": "kē",
+        "meaning": "cây (lượng từ cho cây cối)"
+      },
+      {
+        "word": "种",
+        "type": "verb",
+        "pinyin": "zhòng",
+        "meaning": "trồng (cây)"
+      },
+      {
+        "word": "布料",
+        "type": "noun",
+        "pinyin": "bùliào",
+        "meaning": "vải, chất liệu vải"
+      },
+      {
+        "word": "收拾",
+        "type": "verb",
+        "pinyin": "shōushi",
+        "meaning": "thu dọn, dọn dẹp"
+      },
+      {
+        "word": "检验室",
+        "type": "noun",
+        "pinyin": "jiǎnyànshì",
+        "meaning": "phòng kiểm tra chất lượng"
+      },
+      {
+        "word": "停电",
+        "type": "verb",
+        "pinyin": "tíngdiàn",
+        "meaning": "mất điện"
+      },
+      {
+        "word": "慌",
+        "type": "verb",
+        "pinyin": "huāng",
+        "meaning": "hoảng, luống cuống"
+      },
+      {
+        "word": "线路",
+        "type": "noun",
+        "pinyin": "xiànlù",
+        "meaning": "đường dây điện"
+      },
+      {
+        "word": "来电",
+        "type": "verb",
+        "pinyin": "láidiàn",
+        "meaning": "có điện lại"
+      },
+      {
+        "word": "图纸",
+        "type": "noun",
+        "pinyin": "túzhǐ",
+        "meaning": "bản vẽ kỹ thuật"
+      },
+      {
+        "word": "邮箱",
+        "type": "noun",
+        "pinyin": "yóuxiāng",
+        "meaning": "hộp thư, email"
+      },
+      {
+        "word": "尺寸",
+        "type": "noun",
+        "pinyin": "chǐcùn",
+        "meaning": "kích thước"
+      },
+      {
+        "word": "处理",
+        "type": "verb",
+        "pinyin": "chǔlǐ",
+        "meaning": "xử lý"
+      },
+      {
+        "word": "回复",
+        "type": "verb",
+        "pinyin": "huífù",
+        "meaning": "phản hồi, trả lời"
+      },
+      {
+        "word": "考核",
+        "type": "noun",
+        "pinyin": "kǎohé",
+        "meaning": "đánh giá năng lực, sát hạch"
+      },
+      {
+        "word": "工位",
+        "type": "noun",
+        "pinyin": "gōngwèi",
+        "meaning": "vị trí làm việc, chỗ ngồi làm việc"
+      },
+      {
+        "word": "安慰",
+        "type": "verb",
+        "pinyin": "ānwèi",
+        "meaning": "an ủi, động viên"
+      },
+      {
+        "word": "传出来",
+        "type": "verb phrase",
+        "pinyin": "chuán chūlái",
+        "meaning": "vọng ra, truyền ra"
+      },
+      {
+        "word": "阵",
+        "type": "measure word",
+        "pinyin": "zhèn",
+        "meaning": "tràng, cơn"
+      },
+      {
+        "word": "笑声",
+        "type": "noun",
+        "pinyin": "xiàoshēng",
+        "meaning": "tiếng cười"
+      },
+      {
+        "word": "老板",
+        "type": "noun",
+        "pinyin": "lǎobǎn",
+        "meaning": "sếp, ông chủ"
+      },
+      {
+        "word": "奖金",
+        "type": "noun",
+        "pinyin": "jiǎngjīn",
+        "meaning": "tiền thưởng"
+      },
+      {
+        "word": "开心",
+        "type": "adjective",
+        "pinyin": "kāixīn",
+        "meaning": "vui vẻ"
+      },
+      {
+        "word": "好听",
+        "type": "adjective",
+        "pinyin": "hǎotīng",
+        "meaning": "hay, êm tai"
+      },
+      {
+        "word": "轻快",
+        "type": "adjective",
+        "pinyin": "qīngkuài",
+        "meaning": "nhẹ nhàng, tươi vui"
+      },
+      {
+        "word": "放松",
+        "type": "verb",
+        "pinyin": "fàngsōng",
+        "meaning": "thư giãn"
+      },
+      {
+        "word": "摄影",
+        "type": "noun",
+        "pinyin": "shèyǐng",
+        "meaning": "nhiếp ảnh"
+      },
+      {
+        "word": "活动室",
+        "type": "noun",
+        "pinyin": "huódòngshì",
+        "meaning": "phòng sinh hoạt chung"
+      },
+      {
+        "word": "练习",
+        "type": "verb",
+        "pinyin": "liànxí",
+        "meaning": "luyện tập"
+      },
+      {
+        "word": "总结会",
+        "type": "noun",
+        "pinyin": "zǒngjiéhuì",
+        "meaning": "buổi họp tổng kết"
+      }
+    ]
+  }
 ]
